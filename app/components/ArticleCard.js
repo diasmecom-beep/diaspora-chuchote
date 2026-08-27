@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Artwork } from "./Artwork";
+import { Cover } from "./Cover";
 import { voletName } from "@/app/lib/volets";
 import { formatDate } from "@/app/lib/content";
 
@@ -23,7 +23,7 @@ export function LeadCard({ a }) {
   return (
     <article className="group">
       <Link href={href(a)} className="block">
-        <Artwork seed={a.slug} ratio="16/9" className="mb-4 rounded-sm" label={a.city} />
+        <Cover slug={a.slug} ratio="16/9" className="mb-4 rounded-sm" priority alt={a.title} />
         <Kicker a={a} />
         <h2 className="text-[clamp(1.7rem,3.4vw,2.6rem)] font-semibold leading-[1.06] tracking-[-0.01em] group-hover:link-underline">
           {a.title}
@@ -39,7 +39,7 @@ export function MediumCard({ a }) {
   return (
     <article className="group">
       <Link href={href(a)} className="block">
-        <Artwork seed={a.slug} ratio="16/10" className="mb-3 rounded-sm" />
+        <Cover slug={a.slug} ratio="16/10" className="mb-3 rounded-sm" />
         <Kicker a={a} />
         <h3 className="text-xl font-semibold leading-snug group-hover:link-underline">{a.title}</h3>
         <p className="mt-2 text-[0.95rem] text-ink-soft">{a.standfirst}</p>

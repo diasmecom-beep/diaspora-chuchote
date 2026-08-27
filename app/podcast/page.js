@@ -1,4 +1,5 @@
 import { PODCASTS, formatDate } from "@/app/lib/content";
+import { Cover } from "@/app/components/Cover";
 
 export const metadata = {
   title: "Podcast",
@@ -22,16 +23,20 @@ export default function PodcastPage() {
         <ul className="divide-y divide-paper-rule border-y border-paper-rule">
           {PODCASTS.map((p) => (
             <li key={p.slug} id={p.slug} className="scroll-mt-24 py-8">
-              <div className="flex items-start gap-5">
-                <button
-                  type="button"
-                  aria-label={`Écouter : ${p.title}`}
-                  className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-signal text-paper"
-                >
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M8 5v14l11-7z" />
-                  </svg>
-                </button>
+              <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
+                <div className="relative w-full shrink-0 sm:w-44">
+                  <Cover slug={p.slug} ratio="16/10" className="rounded-sm" />
+                  <span className="absolute inset-0 grid place-items-center">
+                    <span
+                      aria-label={`Écouter : ${p.title}`}
+                      className="grid h-12 w-12 place-items-center rounded-full bg-signal text-paper"
+                    >
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M8 5v14l11-7z" />
+                      </svg>
+                    </span>
+                  </span>
+                </div>
                 <div>
                   <p className="font-sans text-[0.72rem] uppercase tracking-[0.1em] text-ink-faint">
                     Épisode {p.episode} · {p.duration} · {formatDate(p.date)}

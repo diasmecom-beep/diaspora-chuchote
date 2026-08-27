@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { LeadCard, MediumCard, BriefCard } from "./components/ArticleCard";
-import { Artwork } from "./components/Artwork";
+import { Cover } from "./components/Cover";
 import { AdSlot } from "./components/AdSlot";
 import { NewsletterCTA } from "./components/NewsletterCTA";
 import {
@@ -183,7 +183,7 @@ export default function Home() {
                 <article key={v.slug} className="group">
                   <Link href={`/video#${v.slug}`} className="block">
                     <div className="relative mb-3">
-                      <Artwork seed={v.slug} ratio="9/12" className="rounded-sm" />
+                      <Cover slug={v.slug} ratio="9/12" className="rounded-sm" />
                       <span className="absolute inset-0 grid place-items-center">
                         <span className="grid h-11 w-11 place-items-center rounded-full bg-paper/90 text-ink">
                           <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
@@ -216,7 +216,7 @@ export default function Home() {
             </h2>
             <p className="mt-4 max-w-xl text-paper/75">
               Nous ouvrons des piges et des collaborations régulières — reportage, enquête, vidéo,
-              son, photo — partout où vit la diaspora, en Europe, au Canada et sur le continent.
+              son, photo — partout où vivent les diasporas africaines et afrodescendantes, et sur le continent.
               Candidature en ligne, réponse sous dix jours.
             </p>
           </div>

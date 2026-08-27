@@ -23,11 +23,12 @@ export default function RegiePage() {
             Espace annonceurs
           </span>
           <h1 className="mt-3 max-w-3xl font-serif text-[clamp(2rem,4.6vw,3.2rem)] font-semibold leading-[1.08]">
-            Toucher les diasporas africaines francophones d'Europe et du Canada
+            Toucher les diasporas africaines et afrodescendantes
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-paper/75">
-            Une audience engagée, un contexte éditorial exigeant. Réservez votre espace en quelques
-            minutes : tout est automatisé, du devis à la facture.
+            Une audience engagée, des Caraïbes aux Amériques et à l'Europe, dans un contexte
+            éditorial exigeant. Réservez votre espace en quelques minutes : tout est automatisé,
+            du devis à la facture.
           </p>
         </div>
       </header>

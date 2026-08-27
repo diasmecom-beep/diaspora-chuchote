@@ -1,10 +1,154 @@
-// Veille éditoriale. Chaque article de veille cite ses sources (champ `sources`).
-// Le texte est une synthèse rédigée par la rédaction à partir des sources indiquées ;
-// il ne reproduit pas les articles d'origine. À terme, ce contenu viendra d'un CMS.
+// Veille éditoriale sur les diasporas africaines et afrodescendantes (Afrique, Caraïbes,
+// Amériques, Europe) et le continent. Chaque article de veille cite ses sources (champ
+// `sources`) : c'est une synthèse rédigée par la rédaction, qui ne reproduit pas les
+// articles d'origine. À terme, ce contenu viendra d'un CMS.
 
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
+  {
+    slug: "nahel-cassation-requalification-2026",
+    title: "Mort de Nahel : la Cour de cassation annule la requalification, le procès en suspens",
+    standfirst:
+      "Trois ans après la mort de l'adolescent tué à Nanterre lors d'un contrôle routier, la procédure connaît un nouveau rebondissement. Le débat sur les violences policières et leur traitement judiciaire reste vif.",
+    volet: "societe",
+    kind: "veille",
+    author: "La rédaction",
+    role: "Veille · Société",
+    date: "2026-08-26",
+    reading: 5,
+    featured: "top",
+    tags: ["Violences policières", "Justice", "France"],
+    sources: [
+      { name: "Wikipédia — « Mort de Nahel Merzouk » (chronologie judiciaire)", url: "https://fr.wikipedia.org/wiki/Mort_de_Nahel_Merzouk" },
+      { name: "franceinfo — « La Défenseure des droits demande une procédure disciplinaire contre les policiers »", url: "https://www.franceinfo.fr/faits-divers/adolescent-tue-par-un-policier-a-nanterre/mort-de-nahel-la-defenseure-des-droits-demande-une-procedure-disciplinaire-contre-les-policiers_8068850.html" },
+      { name: "The Conversation — « Mort de Nahel : cas emblématique d'une justice qui minore les violences policières ? »", url: "https://theconversation.com/mort-de-nahel-cas-emblematique-dune-justice-qui-minore-les-violences-policieres-278559" },
+    ],
+    body: [
+      P(`Le 5 mars 2026, la cour d'appel de Versailles avait ordonné le renvoi du policier pour « violences ayant entraîné la mort sans intention de la donner », écartant l'intention homicide. Le 12 juin 2026, la Cour de cassation a annulé cette requalification, jugeant la décision « non justifiée » — ce qui renvoie l'affaire devant une nouvelle juridiction et repousse encore la tenue d'un procès.`),
+      P(`La mort de l'adolescent, tué le 27 juin 2023 lors d'un contrôle routier à Nanterre, avait déclenché plusieurs nuits d'émeutes. La Défenseure des droits, Claire Hédon, a demandé au ministère de l'Intérieur d'engager une procédure disciplinaire contre les policiers impliqués.`),
+      P(`Au-delà du dossier, la séquence relance un débat récurrent : selon plusieurs travaux, la majorité des personnes tuées lors de refus d'obtempérer depuis 2017 étaient noires ou perçues comme arabes. Chercheurs et associations dénoncent une justice qui, selon eux, « minore » ces affaires ; les syndicats de police contestent cette lecture.`),
+      P(`Pour les familles concernées et les collectifs de quartier, l'enjeu dépasse la peine encourue : c'est la question de savoir si un contrôle qui tourne mal peut, un jour, être jugé comme tel.`),
+    ],
+  },
+  {
+    slug: "miss-univers-2025-polemiques-olivia-yace",
+    title: "Miss Univers 2025 : un concours miné par les polémiques, la 4e place d'Olivia Yacé qui claque la porte",
+    standfirst:
+      "Accusations de sélection truquée, démissions de jurés, propos humiliants d'un dirigeant : l'édition 2025 restera l'une des plus contestées. L'Ivoirienne Olivia Yacé, 4e, a renoncé à son titre continental.",
+    volet: "culture",
+    kind: "veille",
+    author: "La rédaction",
+    role: "Veille · Culture",
+    date: "2026-08-24",
+    reading: 4,
+    featured: "top",
+    tags: ["Miss Univers", "Côte d'Ivoire", "Polémique"],
+    sources: [
+      { name: "allAfrica — « Miss Univers 2025 : Olivia Yacé illumine la scène mondiale et décroche une brillante 4e place »", url: "https://fr.allafrica.com/stories/202511210513.html" },
+      { name: "FashionUnited — « Miss Mexique sacrée Miss Univers 2025 sur fond de polémique »", url: "https://fashionunited.fr/actualite/people/miss-mexique-sacree-miss-univers-2025-sur-fond-de-polemique-et-dune-vague-de-soutien-feministe/2025112140022" },
+      { name: "E! News — « Why Miss Universe 2025 Contestant Olivia Yacé Renounced Her Title »", url: "https://www.eonline.com/news/1425463/olivia-yace-renounces-miss-universe-title" },
+      { name: "Wikipedia — « Olivia Yacé »", url: "https://en.wikipedia.org/wiki/Olivia_Yac%C3%A9" },
+    ],
+    body: [
+      P(`Le sacre de la Mexicaine Fátima Bosch a été éclipsé par une cascade de controverses : un « jury alternatif » aurait présélectionné les 30 finalistes avant même les épreuves préliminaires ; deux jurés, dont l'ancien footballeur Claude Makélélé, ont démissionné en dénonçant un manque de transparence ; un dirigeant du concours a publiquement traité de « bête » la future gagnante lors d'une réunion.`),
+      P(`Dans ce contexte, la performance de l'Ivoirienne Olivia Yacé, classée 4e, a été saluée comme un temps fort pour l'Afrique. Quelques jours plus tard, la candidate de 27 ans a renoncé au titre de « Miss Univers Afrique et Océanie » qui lui avait été attribué, ainsi qu'à toute affiliation future au comité, invoquant la fidélité à ses valeurs : « respect, dignité, excellence et égalité des chances ».`),
+      P(`Ancienne 2e dauphine de Miss Monde 2021 et Miss Monde Afrique, Olivia Yacé devient, malgré elle, un symbole : celui d'une représentation africaine qui s'impose sur la scène mondiale tout en refusant d'en cautionner les dérives.`),
+    ],
+  },
+  {
+    slug: "ouragan-melissa-caraibes-reconstruction",
+    title: "Ouragan Melissa : deux mois après, les Caraïbes toujours dans l'urgence",
+    standfirst:
+      "La tempête de catégorie 5 qui a frappé la Jamaïque, Haïti et Cuba fin octobre 2025 a touché près de six millions de personnes. La reconstruction patine, faute de financement.",
+    volet: "societe",
+    kind: "veille",
+    author: "La rédaction",
+    role: "Veille · Société",
+    date: "2026-08-22",
+    reading: 4,
+    tags: ["Caraïbes", "Catastrophe climatique", "Haïti"],
+    sources: [
+      { name: "ONU Info — « Ouragan Melissa : l'ONU alerte sur l'ampleur de la dévastation en Haïti et en Jamaïque »", url: "https://news.un.org/fr/story/2025/11/1157806" },
+      { name: "la1ère / franceinfo — « Près de deux mois après l'ouragan Melissa, la faim et les abris de fortune persistent »", url: "https://la1ere.franceinfo.fr/guadeloupe/pres-de-deux-mois-apres-l-ouragan-melissa-la-faim-et-les-abris-de-fortune-persistent-dans-les-caraibes-1653740.html" },
+      { name: "UNICEF — « L'ouragan Melissa menace 1,6 million d'enfants dans les Caraïbes »", url: "https://www.unicef.fr/article/louragan-melissa-menace-16-million-denfants-dans-les-caraibes/" },
+    ],
+    body: [
+      P(`Le 28 octobre 2025, l'ouragan Melissa a touché le sud de la Jamaïque avec des vents dépassant 250 km/h, avant de balayer Haïti et Cuba. C'est l'un des ouragans atlantiques les plus puissants jamais enregistrés. Selon l'ONU, près de six millions de personnes ont été affectées et les dégâts dépassent huit milliards de dollars.`),
+      P(`Deux mois plus tard, la situation reste critique : des milliers de familles vivent sous des abris de fortune, l'accès à l'eau potable et aux soins est fragile, et les pertes agricoles compromettent la prochaine saison. Le plan de réponse humanitaire pour Haïti, chiffré à 908 millions de dollars, n'était financé qu'à 21 %.`),
+      P(`Les diasporas caribéennes d'Amérique du Nord et d'Europe se sont mobilisées — collectes, envois de matériel, pression sur les gouvernements. Comme après chaque catastrophe, elles jouent un rôle d'amortisseur que peu de bilans officiels comptabilisent.`),
+    ],
+  },
+  {
+    slug: "deuxieme-decennie-ascendance-africaine-reparations",
+    title: "Personnes d'ascendance africaine : la deuxième Décennie de l'ONU met les réparations au centre",
+    standfirst:
+      "Ouverte en 2025 pour dix ans, la nouvelle Décennie internationale a pour thème « considération, justice et développement ». L'Union africaine a fait de 2025 son « année des réparations ».",
+    volet: "politique",
+    kind: "veille",
+    author: "La rédaction",
+    role: "Veille · Politique",
+    date: "2026-08-20",
+    reading: 5,
+    tags: ["ONU", "Réparations", "Afrodescendants"],
+    sources: [
+      { name: "ONU — « L'Assemblée générale proclame la deuxième Décennie internationale des personnes d'ascendance africaine »", url: "https://press.un.org/fr/2024/ag12669.doc.htm" },
+      { name: "HCDH — « L'Instance permanente pour les personnes d'ascendance africaine met en lumière la justice réparatrice et la dignité »", url: "https://www.ohchr.org/fr/stories/2026/04/un-permanent-forum-people-african-descent-spotlights-reparatory-justice-and-dignity" },
+      { name: "Nations Unies — Forum permanent pour les personnes d'ascendance africaine", url: "https://www.un.org/fr/observances/decade-people-african-descent/permanent-forum" },
+    ],
+    body: [
+      P(`En décembre 2024, l'Assemblée générale des Nations unies a proclamé une deuxième Décennie internationale des personnes d'ascendance africaine, du 1er janvier 2025 au 31 décembre 2034, sur le thème « Personnes d'ascendance africaine : considération, justice et développement ». Elle prolonge une première décennie (2015-2024) jugée insuffisamment suivie d'effets.`),
+      P(`La question des réparations pour l'esclavage et la colonisation en est devenue le fil conducteur. L'Union africaine a désigné 2025 « année de la justice pour les Africains et les personnes d'ascendance africaine grâce aux réparations », et l'Instance permanente onusienne, réunie en 2026, a placé la « justice réparatrice » au cœur de ses recommandations.`),
+      P(`Le sujet reste politiquement explosif : plusieurs anciennes puissances coloniales refusent le principe même d'une réparation financière, quand d'autres acteurs plaident pour des formes non monétaires — mémoire, restitution, coopération, accès aux données. Pour les diasporas afrodescendantes, l'enjeu immédiat est aussi statistique : être comptées pour être prises en compte.`),
+    ],
+  },
+  {
+    slug: "afrodescendants-amerique-latine-invisibilite-statistique",
+    title: "Amérique latine : 130 millions d'afrodescendants, longtemps absents des statistiques",
+    standfirst:
+      "Le Brésil compte à lui seul quelque 105 millions de personnes se déclarant noires ou métisses. Ailleurs, l'absence de données raciales freine encore les politiques de lutte contre les inégalités.",
+    volet: "societe",
+    kind: "veille",
+    author: "La rédaction",
+    role: "Veille · Société",
+    date: "2026-08-18",
+    reading: 4,
+    tags: ["Amérique latine", "Brésil", "Données"],
+    sources: [
+      { name: "Nations Unies — « Race et pauvreté en Amérique latine : les besoins des descendants d'Africains »", url: "https://www.un.org/fr/chronicle/article/race-et-pauvrete-en-amerique-latine-les-besoins-des-descendants-dafricains-en-matiere-de" },
+      { name: "Éditions de l'IHEAL — « Dictionnaire politique de l'Amérique latine : Afrodescendance »", url: "https://books.openedition.org/iheal/14092?lang=en" },
+      { name: "Fondation Jean-Jaurès — « Les Afro-Américaines d'Amérique latine »", url: "https://www.jean-jaures.org/videos-podcasts/les-afro-americaines-damerique-latine/" },
+    ],
+    body: [
+      P(`L'Amérique latine comptait environ 133 millions d'afrodescendants au milieu des années 2010, soit près d'un quart de sa population, dont plus de 90 % au Brésil et au Venezuela. Le Brésil, qui publie régulièrement des statistiques raciales, recense autour de 105 millions de personnes noires ou métisses.`),
+      P(`Ailleurs, la situation est contrastée. Une douzaine de pays ont introduit ces dernières années une question sur la couleur, la « race » ou l'auto-identification afrodescendante dans leurs recensements ; mais beaucoup ne disposent toujours d'aucun décompte fiable, ce qui rend difficile toute politique ciblée en matière d'éducation, de santé ou d'emploi.`),
+      P(`Historiquement marginalisées dans l'accès aux services publics comme aux responsabilités politiques, ces populations gagnent en visibilité — quotas universitaires au Brésil, circonscriptions réservées en Colombie — mais partent de loin. La deuxième Décennie de l'ONU pourrait accélérer la collecte de données, préalable à toute mesure.`),
+    ],
+  },
+  {
+    slug: "africa-next-awards-2026-excellence-diaspora",
+    title: "Africa Next Awards : une nouvelle cérémonie pour célébrer l'excellence africaine et sa diaspora",
+    standfirst:
+      "La première édition se tient le 3 septembre 2026 aux Folies Bergère, à Paris. Cent personnalités de 35 pays y seront distinguées — entrepreneurs, chercheurs, artistes, dirigeants.",
+    volet: "culture",
+    kind: "veille",
+    author: "La rédaction",
+    role: "Veille · Culture",
+    date: "2026-08-16",
+    reading: 3,
+    tags: ["Diaspora", "Distinctions", "Paris"],
+    sources: [
+      { name: "allAfrica — « Africa Next Awards veut célébrer l'excellence africaine à Paris »", url: "https://fr.allafrica.com/stories/202608050702.html" },
+      { name: "Fraternité Matin — « Distinction des leaders africains et de la diaspora : Africa Next Awards »", url: "https://www.fratmat.info/article/2643720/culture/distinction-des-leaders-africains-et-de-la-diaspora-africa-next-awards-veut-celebrer-lexcellence-africaine-a-paris" },
+    ],
+    body: [
+      P(`Le 3 septembre 2026, le théâtre des Folies Bergère accueille la première édition des Africa Next Awards, une cérémonie qui entend distinguer chaque année les femmes et les hommes contribuant au rayonnement du continent et de sa diaspora.`),
+      P(`Pour ce lancement, cent personnalités issues de 35 pays africains doivent être honorées : entrepreneurs, innovateurs, artistes, dirigeants, chercheurs, investisseurs et acteurs de la société civile.`),
+      P(`L'initiative rejoint une série de rendez-vous — Baobab Awards, Prix Fonds Afro-Entrepreneurs, Prix d'Excellence de l'Étudiant Africain — qui, depuis Paris, Angers ou Montréal, cherchent à rendre visibles des parcours de réussite trop peu médiatisés.`),
+    ],
+  },
+
   // ─────────────────────────────  ÉCONOMIE  ─────────────────────────────
   {
     slug: "commerce-intra-africain-230-milliards-2026",

@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { LeadCard, MediumCard } from "@/app/components/ArticleCard";
-import { Artwork } from "@/app/components/Artwork";
+import { Cover } from "@/app/components/Cover";
 import { AdSlot } from "@/app/components/AdSlot";
 import { VOLETS, getVolet } from "@/app/lib/volets";
 import { articlesByVolet, eventRange, formatDate } from "@/app/lib/content";
@@ -77,7 +77,7 @@ export default function VoletPage({ params }) {
             {items.map((a) => (
               <article key={a.slug} className="group">
                 <Link href={`/article/${a.slug}`}>
-                  <Artwork seed={a.slug} ratio="4/3" className="mb-4 rounded-sm" label={a.city} />
+                  <Cover slug={a.slug} ratio="4/3" className="mb-4 rounded-sm" />
                   {a.subject && <p className="eyebrow eyebrow-accent">{a.subject}</p>}
                   <h2 className="mt-1 font-serif text-2xl font-semibold leading-snug group-hover:link-underline">
                     {a.title}

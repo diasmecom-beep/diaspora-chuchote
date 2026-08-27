@@ -1,10 +1,10 @@
 // Volets éditoriaux. « topic » = rubrique, « format » = format.
 
 export const VOLETS = [
-  { slug: "societe", name: "Société", kind: "topic", blurb: "Ce qui traverse nos vies ici et là-bas : familles, quartiers, papiers, écoles, croyances." },
+  { slug: "societe", name: "Société", kind: "topic", blurb: "Ce qui traverse nos vies, des Caraïbes aux Amériques et à l'Europe : familles, quartiers, papiers, écoles, discriminations, catastrophes, réussites." },
   { slug: "economie", name: "Économie", kind: "topic", blurb: "Croissance, commerce, investissement, transferts : l'argent qui circule entre les deux rives et les ponts qui se construisent." },
   { slug: "emploi", name: "Emploi", kind: "topic", blurb: "Métiers en tension, recrutement international, mobilité, formation : les opportunités de travail entre l'Afrique, l'Europe et le Canada." },
-  { slug: "politique", name: "Politique", kind: "topic", blurb: "Décisions, élections et débats, en Europe, au Canada comme sur le continent, qui engagent les diasporas." },
+  { slug: "politique", name: "Politique", kind: "topic", blurb: "Décisions, élections, débats et controverses qui engagent les diasporas africaines et afrodescendantes, ici comme sur le continent." },
   { slug: "culture", name: "Culture", kind: "topic", blurb: "Musique, cinéma, lettres, cuisine, mode : les récits que les diasporas écrivent et font circuler." },
   { slug: "sport", name: "Sport", kind: "topic", blurb: "Des sélections nationales aux clubs de quartier, le sport comme appartenance." },
   { slug: "innovation", name: "Innovation", kind: "topic", blurb: "Tech, sciences, énergie, santé : celles et ceux qui construisent, entre les continents." },

@@ -26,8 +26,9 @@ export const metadata = {
     default: "La Diaspora Chuchote — Le média qui vous parle et parle de vous",
     template: "%s — La Diaspora Chuchote",
   },
+  keywords: ["diaspora africaine", "afrodescendants", "Caraïbes", "Afrique", "veille", "actualité"],
   description:
-    "Information indépendante des diasporas africaines et du continent, en français : société, économie, politique, culture, sport, innovation, portraits, agenda, podcast et vidéo.",
+    "Veille et information indépendantes sur les diasporas africaines et afrodescendantes, des Caraïbes aux Amériques et à l'Europe, et sur le continent : société, économie, emploi, politique, culture, sport, innovation.",
   openGraph: {
     type: "website",
     locale: "fr_FR",

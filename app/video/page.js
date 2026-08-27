@@ -1,5 +1,5 @@
 import { VIDEOS, formatDate } from "@/app/lib/content";
-import { Artwork } from "@/app/components/Artwork";
+import { Cover } from "@/app/components/Cover";
 
 export const metadata = {
   title: "Vidéo",
@@ -24,7 +24,7 @@ export default function VideoPage() {
           {VIDEOS.map((v) => (
             <article key={v.slug} id={v.slug} className="group scroll-mt-24">
               <div className="relative mb-3">
-                <Artwork seed={v.slug} ratio="9/13" className="rounded-sm" />
+                <Cover slug={v.slug} ratio="9/13" className="rounded-sm" />
                 <span className="absolute inset-0 grid place-items-center">
                   <span className="grid h-14 w-14 place-items-center rounded-full bg-paper/90 text-ink transition group-hover:scale-105">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

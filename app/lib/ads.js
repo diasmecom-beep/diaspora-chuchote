@@ -81,7 +81,7 @@ export function houseAds(slot) {
       id: "house-newsletter",
       house: true,
       title: "Le brief de la diaspora, chaque matin",
-      text: "L'essentiel de l'actualité qui compte pour les diasporas africaines d'Europe et du Canada.",
+      text: "L'essentiel de l'actualité qui compte pour les diasporas africaines et afrodescendantes.",
       ctaLabel: "S'abonner à la newsletter",
       href: "/#newsletter",
     },

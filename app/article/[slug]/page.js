@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { Artwork } from "@/app/components/Artwork";
+import { Cover } from "@/app/components/Cover";
 import { Byline } from "@/app/components/Byline";
 import { MediumCard } from "@/app/components/ArticleCard";
 import { AdSlot } from "@/app/components/AdSlot";
@@ -76,7 +76,9 @@ export default function ArticlePage({ params }) {
             </dl>
           )}
 
-          <Artwork seed={a.slug} ratio="16/9" className="my-8 rounded-sm" label={a.city || voletName(a.volet)} />
+          <div className="my-8">
+            <Cover slug={a.slug} ratio="16/9" className="rounded-sm" alt={a.title} priority credit />
+          </div>
 
           <div className="prose-article">
             {a.body.map((para, i) => (

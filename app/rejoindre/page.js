@@ -3,7 +3,7 @@ import { RejoindreForm } from "./RejoindreForm";
 export const metadata = {
   title: "Rejoindre la rédaction — JRI, journalistes, photographes",
   description:
-    "La Diaspora Chuchote recrute des JRI, journalistes, pigistes, photographes et preneurs de son — reportage, enquête, vidéo, son — en Europe, au Canada et sur le continent.",
+    "La Diaspora Chuchote recrute des JRI, journalistes, pigistes, photographes et preneurs de son — reportage, enquête, vidéo, son — partout où vivent les diasporas africaines et afrodescendantes, et sur le continent.",
 };
 
 const ATTENTES = [
@@ -13,7 +13,7 @@ const ATTENTES = [
   },
   {
     t: "Une ligne claire",
-    d: "Parler aux gens et parler d'eux : les diasporas africaines francophones d'Europe et du Canada, et le continent, sans condescendance ni entre-soi.",
+    d: "Parler aux gens et parler d'eux : les diasporas africaines et afrodescendantes, des Caraïbes à l'Europe, et le continent, sans condescendance ni entre-soi.",
   },
   {
     t: "De l'indépendance",
@@ -39,8 +39,8 @@ export default function RejoindrePage() {
           <p className="mt-4 max-w-2xl text-lg text-paper/75">
             La Diaspora Chuchote se construit. Nous cherchons des journalistes reporters d'images,
             des rédacteurs, des photographes, des preneurs de son et des monteurs, en pige ou en
-            collaboration régulière, pour couvrir la vie des diasporas africaines francophones et
-            l'actualité du continent.
+            collaboration régulière, pour couvrir la vie des diasporas africaines et afrodescendantes
+            et l'actualité du continent.
           </p>
         </div>
       </header>

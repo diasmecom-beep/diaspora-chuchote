@@ -3,7 +3,7 @@ import Link from "next/link";
 export const metadata = {
   title: "À propos",
   description:
-    "La Diaspora Chuchote : un média de veille et d'information indépendant pour les diasporas africaines francophones d'Europe et du Canada.",
+    "La Diaspora Chuchote : un média de veille et d'information indépendant pour les diasporas africaines et afrodescendantes, des Caraïbes aux Amériques et à l'Europe, et pour le continent.",
 };
 
 export default function AProposPage() {
@@ -15,9 +15,10 @@ export default function AProposPage() {
       <div className="prose-article mt-8">
         <p>
           La Diaspora Chuchote est un média d'information et de veille en français, consacré aux
-          diasporas africaines francophones d'Europe et du Canada, et à l'actualité du continent qui
-          les concerne. Il est né d'une communauté réunie sur les réseaux sociaux et se dote d'une
-          plateforme qui lui appartient : page d'accueil, archives, formats longs, son et vidéo.
+          diasporas africaines et aux communautés afrodescendantes — des Caraïbes aux Amériques et à
+          l'Europe — et à l'actualité du continent qui les concerne. Il est né d'une communauté
+          réunie sur les réseaux sociaux et se dote d'une plateforme qui lui appartient : page
+          d'accueil, archives, formats longs, son et vidéo.
         </p>
         <h2>Notre ligne</h2>
         <p>
