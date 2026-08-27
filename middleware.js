@@ -31,6 +31,6 @@ export function middleware(request) {
 
   return new NextResponse("Authentification requise", {
     status: 401,
-    headers: { "WWW-Authenticate": 'Basic realm="Diaspora Chuchote — Admin", charset="UTF-8"' },
+    headers: { "WWW-Authenticate": 'Basic realm="Diaspora Chuchote - Admin", charset="UTF-8"' },
   });
 }

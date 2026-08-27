@@ -43,7 +43,7 @@ function VoletColumn({ slug, name }) {
           <li key={a.slug} className="group py-3 first:pt-0">
             <Link href={`/article/${a.slug}`} className="block">
               <p className="font-sans text-[0.68rem] uppercase tracking-[0.08em] text-ink-faint">
-                {formatDateShort(a.date)} · {a.role || name}
+                {formatDateShort(a.date)} . {a.role || name}
               </p>
               <p className="mt-0.5 font-serif text-[1.02rem] font-semibold leading-snug group-hover:link-underline">
                 {a.title}
@@ -140,7 +140,7 @@ export default function Home() {
 
       {/* Économie & Emploi */}
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-        <RuleHead>Économie &amp; Emploi — les ponts entre les deux rives</RuleHead>
+        <RuleHead>Économie &amp; Emploi - les ponts entre les deux rives</RuleHead>
         <div className="grid gap-10 md:grid-cols-3">
           <VoletColumn slug="economie" name="Économie" />
           <VoletColumn slug="emploi" name="Emploi" />
@@ -165,7 +165,7 @@ export default function Home() {
                   </div>
                   <div>
                     <p className="font-sans text-[0.7rem] uppercase tracking-[0.1em] text-ink-faint">
-                      Épisode {p.episode} · {p.duration}
+                      Épisode {p.episode} . {p.duration}
                     </p>
                     <h3 className="font-serif text-lg font-semibold leading-snug group-hover:link-underline">
                       <Link href={`/podcast#${p.slug}`}>{p.title}</Link>
@@ -215,8 +215,8 @@ export default function Home() {
               JRI, journalistes, photographes : ce média s'écrit avec vous.
             </h2>
             <p className="mt-4 max-w-xl text-paper/75">
-              Nous ouvrons des piges et des collaborations régulières — reportage, enquête, vidéo,
-              son, photo — partout où vivent les diasporas africaines et afrodescendantes, et sur le continent.
+              Nous ouvrons des piges et des collaborations régulières - reportage, enquête, vidéo,
+              son, photo - partout où vivent les diasporas africaines et afrodescendantes, et sur le continent.
               Candidature en ligne, réponse sous dix jours.
             </p>
           </div>

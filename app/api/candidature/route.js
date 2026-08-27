@@ -46,7 +46,7 @@ export async function POST(request) {
   }
 
   const key = process.env.RESEND_API_KEY;
-  const to = process.env.REDACTION_EMAIL || "redaction@diaspora-chuchote.fr";
+  const to = process.env.REDACTION_EMAIL || "redaction@ladiasporachuchote.com";
 
   if (key) {
     try {
@@ -54,10 +54,10 @@ export async function POST(request) {
         method: "POST",
         headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
         body: JSON.stringify({
-          from: process.env.RESEND_FROM || "Site <site@diaspora-chuchote.fr>",
+          from: process.env.RESEND_FROM || "Site <contact@ladiasporachuchote.com>",
           to,
           reply_to: email,
-          subject: `Candidature — ${nom} (${payload.profil || "profil non précisé"})`,
+          subject: `Candidature - ${nom} (${payload.profil || "profil non précisé"})`,
           text:
             `Nouvelle candidature\n\n` +
             `Nom : ${nom}\nE-mail : ${email}\nVille : ${payload.ville}\n` +

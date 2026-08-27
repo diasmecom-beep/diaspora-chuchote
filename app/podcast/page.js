@@ -39,7 +39,7 @@ export default function PodcastPage() {
                 </div>
                 <div>
                   <p className="font-sans text-[0.72rem] uppercase tracking-[0.1em] text-ink-faint">
-                    Épisode {p.episode} · {p.duration} · {formatDate(p.date)}
+                    Épisode {p.episode} . {p.duration} . {formatDate(p.date)}
                   </p>
                   <h2 className="mt-1 font-serif text-2xl font-semibold leading-snug">{p.title}</h2>
                   <p className="mt-2 text-ink-soft">{p.standfirst}</p>

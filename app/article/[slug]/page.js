@@ -138,7 +138,7 @@ export default function ArticlePage({ params }) {
           <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
             <div className="rule-head mb-6">
               <h2 className="font-sans text-[0.82rem] font-bold uppercase tracking-[0.16em]">
-                À lire aussi · {voletName(a.volet)}
+                À lire aussi . {voletName(a.volet)}
               </h2>
             </div>
             <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">

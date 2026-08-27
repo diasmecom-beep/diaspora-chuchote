@@ -91,8 +91,8 @@ export async function POST(request) {
               currency: "eur",
               unit_amount: q.ttc * 100,
               product_data: {
-                name: `Espace publicitaire — ${SLOTS[slot].name}`,
-                description: `${weeks} semaine(s) à partir du ${startDate} · TVA 20 % incluse`,
+                name: `Espace publicitaire - ${SLOTS[slot].name}`,
+                description: `${weeks} semaine(s) à partir du ${startDate} . TVA 20 % incluse`,
               },
             },
           },

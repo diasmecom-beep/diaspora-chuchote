@@ -1,4 +1,4 @@
-// Régie publicitaire — configuration des emplacements, grille tarifaire, publicités « maison ».
+// Régie publicitaire - configuration des emplacements, grille tarifaire, publicités « maison ».
 
 export const SLOTS = {
   leaderboard: {

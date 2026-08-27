@@ -11,7 +11,7 @@ export default function MentionsPage() {
       </h1>
       <div className="prose-article mt-8">
         <p>
-          <strong>Éditeur.</strong> La Diaspora Chuchote — média d'information en ligne. Coordonnées
+          <strong>Éditeur.</strong> La Diaspora Chuchote - média d'information en ligne. Coordonnées
           de l'éditeur et du directeur de la publication à compléter avant la mise en production.
         </p>
         <p>
@@ -19,7 +19,7 @@ export default function MentionsPage() {
         </p>
         <p>
           <strong>Contact rédaction.</strong>{" "}
-          <a href="mailto:redaction@diaspora-chuchote.fr" className="link-underline">redaction@diaspora-chuchote.fr</a>
+          <a href="mailto:redaction@ladiasporachuchote.com" className="link-underline">redaction@ladiasporachuchote.com</a>
         </p>
         <p>
           <strong>Données personnelles.</strong> Les informations transmises via le formulaire de
@@ -31,7 +31,7 @@ export default function MentionsPage() {
           sont protégés. Toute reprise doit être accompagnée d'un crédit et d'un lien.
         </p>
         <p className="text-ink-faint">
-          Document type — maquette de démonstration. À adapter avec les informations réelles de la
+          Document type - maquette de démonstration. À adapter avec les informations réelles de la
           structure éditrice.
         </p>
       </div>

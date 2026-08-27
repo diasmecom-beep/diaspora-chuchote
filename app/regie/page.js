@@ -2,7 +2,7 @@ import { RegieForm } from "./RegieForm";
 import { SLOTS, SLOT_KEYS, euro } from "@/app/lib/ads";
 
 export const metadata = {
-  title: "Espace annonceurs — réserver une publicité",
+  title: "Espace annonceurs - réserver une publicité",
   description:
     "Réservez un espace publicitaire sur La Diaspora Chuchote en ligne : emplacement, format, période, durée, paiement sécurisé et facture automatique.",
 };
@@ -26,9 +26,8 @@ export default function RegiePage() {
             Toucher les diasporas africaines et afrodescendantes
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-paper/75">
-            Une audience engagée, des Caraïbes aux Amériques et à l'Europe, dans un contexte
-            éditorial exigeant. Réservez votre espace en quelques minutes : tout est automatisé,
-            du devis à la facture.
+            Réservez votre espace en quelques minutes et touchez une audience engagée, des Caraïbes
+            aux Amériques et à l'Europe, dans un contexte éditorial exigeant.
           </p>
         </div>
       </header>
@@ -63,7 +62,18 @@ export default function RegiePage() {
                 </tbody>
               </table>
               <p className="mt-2 font-sans text-[0.78rem] text-ink-faint">
-                Remises : −10 % dès 4 semaines, −15 % dès 8, −20 % dès 12. Prix hors taxes, TVA 20 % en sus.
+                Remises : -10 % dès 4 semaines, -15 % dès 8, -20 % dès 12. Prix hors taxes, TVA 20 % en sus.
+              </p>
+            </div>
+
+            <div className="mt-6 border-t border-paper-rule pt-6">
+              <h3 className="font-serif text-lg font-semibold">Diffusion</h3>
+              <p className="mt-1 text-[0.95rem] text-ink-soft">
+                Votre espace s'affiche sur le site pendant toute la période retenue.{" "}
+                <strong className="text-ink">
+                  Chaque mois, la publicité et l'agenda sont également repris dans la newsletter
+                </strong>{" "}
+                envoyée à nos abonnés - une visibilité supplémentaire sans surcoût.
               </p>
             </div>
 
@@ -73,6 +83,15 @@ export default function RegiePage() {
                 Publicités identifiées comme telles, jamais dans un sujet lié à l'annonceur. Nous
                 refusons les contenus trompeurs, discriminatoires ou contraires à la ligne du média.
                 Le visuel est validé avant toute mise en ligne.
+              </p>
+            </div>
+
+            <div className="mt-6 border-t border-paper-rule pt-6">
+              <h3 className="font-serif text-lg font-semibold">Un événement à annoncer&nbsp;?</h3>
+              <p className="mt-1 text-[0.95rem] text-ink-soft">
+                Publiez-le vous-même dans l'agenda pour <strong className="text-ink">25&nbsp;€</strong>,
+                repris lui aussi dans la newsletter mensuelle.{" "}
+                <a href="/agenda/publier" className="link-underline">Ajouter un événement</a>.
               </p>
             </div>
           </div>

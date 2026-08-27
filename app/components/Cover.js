@@ -40,7 +40,7 @@ export function Cover({
         <figcaption className="mt-1.5 font-sans text-[0.7rem] text-ink-faint">
           Photo :{" "}
           <a href={p.sourceUrl} target="_blank" rel="noopener noreferrer" className="hover:text-ink">
-            {p.credit} — {p.source}, {p.license}
+            {p.credit} - {p.source}, {p.license}
           </a>
         </figcaption>
       )}

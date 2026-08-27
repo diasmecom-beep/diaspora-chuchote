@@ -1,9 +1,9 @@
 import { RejoindreForm } from "./RejoindreForm";
 
 export const metadata = {
-  title: "Rejoindre la rédaction — JRI, journalistes, photographes",
+  title: "Rejoindre la rédaction - JRI, journalistes, photographes",
   description:
-    "La Diaspora Chuchote recrute des JRI, journalistes, pigistes, photographes et preneurs de son — reportage, enquête, vidéo, son — partout où vivent les diasporas africaines et afrodescendantes, et sur le continent.",
+    "La Diaspora Chuchote recrute des JRI, journalistes, pigistes, photographes et preneurs de son - reportage, enquête, vidéo, son - partout où vivent les diasporas africaines et afrodescendantes, et sur le continent.",
 };
 
 const ATTENTES = [
@@ -21,7 +21,7 @@ const ATTENTES = [
   },
   {
     t: "Des voix d'ici et de là-bas",
-    d: "Nous cherchons des signatures de Dakar, Bruxelles, Abidjan, Montréal, Paris, Douala, Genève — et d'ailleurs.",
+    d: "Nous cherchons des signatures de Dakar, Bruxelles, Abidjan, Montréal, Paris, Douala, Genève - et d'ailleurs.",
   },
 ];
 
@@ -63,9 +63,9 @@ export default function RejoindrePage() {
             <div className="mt-10 border-t border-paper-rule pt-6">
               <h3 className="font-serif text-lg font-semibold">Les conditions</h3>
               <p className="mt-1 text-[0.98rem] text-ink-soft">
-                Piges rémunérées au barème de la profession, droits d'auteur respectés, frais de
-                reportage pris en charge sur devis. Matériel JRI : le vôtre, ou fourni selon les
-                sujets. Étudiant·es en journalisme bienvenu·es pour des stages encadrés.
+                Piges rémunérées, droits d'auteur respectés, frais de reportage pris en charge sur
+                devis. Matériel JRI : le vôtre, ou fourni selon les sujets. Les étudiantes et
+                étudiants en journalisme sont les bienvenus pour des stages encadrés.
               </p>
             </div>
           </div>
@@ -77,7 +77,7 @@ export default function RejoindrePage() {
             <RejoindreForm />
             <p className="mt-4 font-sans text-[0.8rem] text-ink-faint">
               Vous préférez l'e-mail&nbsp;? Écrivez à{" "}
-              <a href="mailto:redaction@diaspora-chuchote.fr" className="link-underline">redaction@diaspora-chuchote.fr</a>{" "}
+              <a href="mailto:redaction@ladiasporachuchote.com" className="link-underline">redaction@ladiasporachuchote.com</a>{" "}
               avec « Candidature » en objet.
             </p>
           </div>

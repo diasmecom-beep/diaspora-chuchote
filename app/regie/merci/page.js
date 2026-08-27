@@ -23,7 +23,7 @@ export default async function MerciPage({ searchParams }) {
 
       {c ? (
         <div className="mt-5 border border-paper-rule bg-paper-warm p-5 font-sans text-[0.9rem]">
-          <p><strong>{c.advertiser_company}</strong> — {SLOTS[c.slot]?.name || c.slot}</p>
+          <p><strong>{c.advertiser_company}</strong> - {SLOTS[c.slot]?.name || c.slot}</p>
           <p className="text-ink-soft">{c.weeks} semaine(s), du {c.start_date} au {c.end_date}</p>
           <p className="text-ink-soft">{euro(c.price_ttc)} TTC</p>
           <p className="mt-1 text-ink-soft">Statut : {c.status}</p>

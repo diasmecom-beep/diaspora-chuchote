@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="250" viewBox="0 0 970 250">
+  <rect width="970" height="250" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="969" height="249" fill="none" stroke="#152731" stroke-width="1"/>
+  <rect x="15" y="15" width="940" height="220" fill="none" stroke="#E9331C" stroke-width="1" stroke-dasharray="6 5"/>
+  <g stroke="#152731" stroke-width="1">
+    <path d="M0 14 H14 V0"/><path d="M970 14 H956 V0"/>
+    <path d="M0 236 H14 V250"/><path d="M970 236 H956 V250"/>
+  </g>
+  <text x="485" y="119" text-anchor="middle" font-family="Arial, sans-serif" font-size="27.5" font-weight="700" fill="#152731">970 × 250 px</text>
+  <text x="485" y="141" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#41525B">Banniere haute — trait rouge = zone de sécurité</text>
+  <text x="15" y="242" font-family="Arial, sans-serif" font-size="9" fill="#7C8A91">Gabarit La Diaspora Chuchote — leaderboard — export JPG ou PNG, &lt; 5 Mo, sans texte hors zone de sécurité</text>
+</svg>

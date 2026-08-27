@@ -15,7 +15,7 @@ export default function AProposPage() {
       <div className="prose-article mt-8">
         <p>
           La Diaspora Chuchote est un média d'information en français, consacré aux diasporas
-          africaines et aux communautés afrodescendantes — des Caraïbes aux Amériques et à l'Europe —
+          africaines et aux communautés afrodescendantes - des Caraïbes aux Amériques et à l'Europe -
           et à l'actualité du continent qui les concerne. Il est né d'une communauté réunie sur les
           réseaux sociaux et se dote d'une plateforme qui lui appartient : page d'accueil, archives,
           formats longs, son et vidéo.

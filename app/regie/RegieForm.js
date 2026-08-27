@@ -94,7 +94,7 @@ export function RegieForm() {
     <form onSubmit={onSubmit} className="grid gap-6">
       {/* 1. Emplacement */}
       <fieldset className="grid gap-3">
-        <legend className="label mb-1">1 · Emplacement</legend>
+        <legend className="label mb-1">1 . Emplacement</legend>
         <div className="grid gap-2 sm:grid-cols-2">
           {SLOT_KEYS.map((k) => (
             <label
@@ -107,7 +107,7 @@ export function RegieForm() {
               </span>
               <span className="mt-1 block font-sans text-[0.78rem] text-ink-soft">{SLOTS[k].desc}</span>
               <span className="mt-1 block font-sans text-[0.75rem] text-ink-faint">
-                {SLOTS[k].dims} · {euro(SLOTS[k].pricePerWeek)} / semaine
+                {SLOTS[k].dims} . {euro(SLOTS[k].pricePerWeek)} / semaine
               </span>
             </label>
           ))}
@@ -116,7 +116,7 @@ export function RegieForm() {
 
       {/* 2. Période & durée */}
       <fieldset className="grid gap-3">
-        <legend className="label mb-1">2 · Période et durée</legend>
+        <legend className="label mb-1">2 . Période et durée</legend>
         <div className="grid gap-4 sm:grid-cols-2">
           <label className="grid gap-1.5">
             <span className="label">Début de diffusion</span>
@@ -134,7 +134,7 @@ export function RegieForm() {
               {DURATIONS.map((w) => (
                 <option key={w} value={w}>
                   {w} semaine{w > 1 ? "s" : ""}
-                  {durationDiscount(w) > 0 ? ` — remise ${Math.round(durationDiscount(w) * 100)} %` : ""}
+                  {durationDiscount(w) > 0 ? ` - remise ${Math.round(durationDiscount(w) * 100)} %` : ""}
                 </option>
               ))}
             </select>
@@ -148,7 +148,7 @@ export function RegieForm() {
         <p className="label mb-2">Devis</p>
         <div className="flex justify-between"><span className="text-ink-soft">{euro(q.pricePerWeek)} × {q.weeks} semaines</span><span className="tabular-nums">{euro(q.gross)}</span></div>
         {q.discountRate > 0 && (
-          <div className="flex justify-between text-ink-soft"><span>Remise durée ({Math.round(q.discountRate * 100)} %)</span><span className="tabular-nums">− {euro(q.discountAmount)}</span></div>
+          <div className="flex justify-between text-ink-soft"><span>Remise durée ({Math.round(q.discountRate * 100)} %)</span><span className="tabular-nums">- {euro(q.discountAmount)}</span></div>
         )}
         <div className="mt-1 flex justify-between border-t border-paper-rule pt-1"><span className="text-ink-soft">Total HT</span><span className="tabular-nums">{euro(q.ht)}</span></div>
         <div className="flex justify-between text-ink-soft"><span>TVA 20 %</span><span className="tabular-nums">{euro(q.vat)}</span></div>
@@ -157,7 +157,7 @@ export function RegieForm() {
 
       {/* 4. Annonceur */}
       <fieldset className="grid gap-4">
-        <legend className="label mb-1">3 · Vos coordonnées</legend>
+        <legend className="label mb-1">3 . Vos coordonnées</legend>
         <div className="grid gap-4 sm:grid-cols-2">
           <label className="grid gap-1.5"><span className="label">Société *</span><input name="company" required className="field" /></label>
           <label className="grid gap-1.5"><span className="label">Contact *</span><input name="contact" required className="field" /></label>
@@ -171,10 +171,20 @@ export function RegieForm() {
 
       {/* 5. Visuel */}
       <fieldset className="grid gap-3">
-        <legend className="label mb-1">4 · Visuel (facultatif à ce stade)</legend>
+        <legend className="label mb-1">4 . Visuel (facultatif à ce stade)</legend>
         <p className="font-sans text-[0.82rem] text-ink-soft">
           Format attendu : {SLOTS[slot].dims}. Le visuel sera validé par la rédaction avant toute mise en ligne.
         </p>
+        <a
+          href={`/gabarits/${slot}.svg`}
+          download={`gabarit-${slot}.svg`}
+          className="inline-flex w-fit items-center gap-1.5 border border-paper-rule px-3 py-1.5 font-sans text-[0.78rem] font-semibold uppercase tracking-[0.06em] hover:bg-paper-warm"
+        >
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" />
+          </svg>
+          Télécharger le gabarit ({SLOTS[slot].name})
+        </a>
         <input type="file" accept="image/*" onChange={onFile} className="font-sans text-[0.85rem]" />
         {uploading && <p className="font-sans text-[0.82rem] text-ink-soft">Téléversement…</p>}
         <label className="grid gap-1.5">
@@ -196,7 +206,7 @@ export function RegieForm() {
           {status === "sending" ? "…" : "Réserver et payer"}
         </button>
         <span className="font-sans text-[0.8rem] text-ink-faint">
-          Paiement sécurisé Stripe · facture automatique après validation du visuel
+          Paiement sécurisé Stripe . facture automatique après validation du visuel
         </span>
       </div>
     </form>

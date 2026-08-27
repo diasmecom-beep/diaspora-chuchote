@@ -3,14 +3,14 @@
 import { useState } from "react";
 
 const PROFILS = [
-  "JRI — journaliste reporter d'images",
-  "Reporter / rédacteur",
-  "Grand reporter / enquête",
-  "Journaliste radio / podcast · preneur de son",
+  "JRI, journaliste reporter d'images",
+  "Reporter, rédacteur",
+  "Grand reporter, enquête",
+  "Journaliste radio / podcast, preneur de son",
   "Photographe",
-  "Monteur · monteuse",
-  "Éditeur / secrétaire de rédaction",
-  "Dessin de presse / infographie",
+  "Monteur, monteuse",
+  "Éditeur, secrétaire de rédaction",
+  "Dessin de presse, infographie",
 ];
 
 const DISPOS = [
@@ -53,7 +53,7 @@ export function RejoindreForm() {
         <p className="mt-2 text-ink-soft">
           Merci. La rédaction lit chaque proposition et revient vers vous sous une dizaine de jours.
           En cas d'actualité urgente, écrivez directement à{" "}
-          <a href="mailto:redaction@diaspora-chuchote.fr" className="link-underline">redaction@diaspora-chuchote.fr</a>.
+          <a href="mailto:redaction@ladiasporachuchote.com" className="link-underline">redaction@ladiasporachuchote.com</a>.
         </p>
       </div>
     );
@@ -74,7 +74,7 @@ export function RejoindreForm() {
 
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="grid gap-1.5">
-          <span className="label">Où êtes-vous basé·e&nbsp;?</span>
+          <span className="label">Votre ville, votre pays</span>
           <input name="ville" placeholder="Ville, pays" className="field" />
         </label>
         <label className="grid gap-1.5">
@@ -116,7 +116,7 @@ export function RejoindreForm() {
         {status === "error" && (
           <p className="font-sans text-[0.85rem] text-signal-ink">
             {error} Vous pouvez aussi écrire à{" "}
-            <a href="mailto:redaction@diaspora-chuchote.fr" className="link-underline">redaction@diaspora-chuchote.fr</a>.
+            <a href="mailto:redaction@ladiasporachuchote.com" className="link-underline">redaction@ladiasporachuchote.com</a>.
           </p>
         )}
       </div>

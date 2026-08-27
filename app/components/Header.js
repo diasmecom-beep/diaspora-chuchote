@@ -27,7 +27,8 @@ export function Header() {
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-1.5 font-sans text-[0.68rem] uppercase tracking-[0.12em] text-paper/70 sm:px-6">
           <span className="first-letter:uppercase" suppressHydrationWarning>{today || " "}</span>
           <div className="flex items-center gap-4">
-            <Link href="/rejoindre" className="hover:text-paper">Rejoindre la rédaction</Link>
+            <Link href="/soutenir" className="text-signal hover:text-paper">Soutenir</Link>
+            <Link href="/rejoindre" className="hidden hover:text-paper sm:inline">Rejoindre la rédaction</Link>
             <Link href="/regie" className="hidden hover:text-paper sm:inline">Annonceurs</Link>
           </div>
         </div>
@@ -73,6 +74,9 @@ export function Header() {
               {f.name}
             </Link>
           ))}
+          <Link href="/soutenir" className="py-1.5 hover:text-signal md:py-0" style={{ color: "var(--accent-ink)" }}>
+            Soutenir
+          </Link>
         </div>
       </nav>
     </header>

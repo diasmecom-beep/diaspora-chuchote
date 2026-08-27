@@ -21,12 +21,12 @@ export const ARTICLES = [
     featured: "top",
     tags: ["Violences policières", "Justice", "France"],
     sources: [
-      { name: "Wikipédia — « Mort de Nahel Merzouk » (chronologie judiciaire)", url: "https://fr.wikipedia.org/wiki/Mort_de_Nahel_Merzouk" },
-      { name: "franceinfo — « La Défenseure des droits demande une procédure disciplinaire contre les policiers »", url: "https://www.franceinfo.fr/faits-divers/adolescent-tue-par-un-policier-a-nanterre/mort-de-nahel-la-defenseure-des-droits-demande-une-procedure-disciplinaire-contre-les-policiers_8068850.html" },
-      { name: "The Conversation — « Mort de Nahel : cas emblématique d'une justice qui minore les violences policières ? »", url: "https://theconversation.com/mort-de-nahel-cas-emblematique-dune-justice-qui-minore-les-violences-policieres-278559" },
+      { name: "Wikipédia - « Mort de Nahel Merzouk » (chronologie judiciaire)", url: "https://fr.wikipedia.org/wiki/Mort_de_Nahel_Merzouk" },
+      { name: "franceinfo - « La Défenseure des droits demande une procédure disciplinaire contre les policiers »", url: "https://www.franceinfo.fr/faits-divers/adolescent-tue-par-un-policier-a-nanterre/mort-de-nahel-la-defenseure-des-droits-demande-une-procedure-disciplinaire-contre-les-policiers_8068850.html" },
+      { name: "The Conversation - « Mort de Nahel : cas emblématique d'une justice qui minore les violences policières ? »", url: "https://theconversation.com/mort-de-nahel-cas-emblematique-dune-justice-qui-minore-les-violences-policieres-278559" },
     ],
     body: [
-      P(`Le 5 mars 2026, la cour d'appel de Versailles avait ordonné le renvoi du policier pour « violences ayant entraîné la mort sans intention de la donner », écartant l'intention homicide. Le 12 juin 2026, la Cour de cassation a annulé cette requalification, jugeant la décision « non justifiée » — ce qui renvoie l'affaire devant une nouvelle juridiction et repousse encore la tenue d'un procès.`),
+      P(`Le 5 mars 2026, la cour d'appel de Versailles avait ordonné le renvoi du policier pour « violences ayant entraîné la mort sans intention de la donner », écartant l'intention homicide. Le 12 juin 2026, la Cour de cassation a annulé cette requalification, jugeant la décision « non justifiée » - ce qui renvoie l'affaire devant une nouvelle juridiction et repousse encore la tenue d'un procès.`),
       P(`La mort de l'adolescent, tué le 27 juin 2023 lors d'un contrôle routier à Nanterre, avait déclenché plusieurs nuits d'émeutes. La Défenseure des droits, Claire Hédon, a demandé au ministère de l'Intérieur d'engager une procédure disciplinaire contre les policiers impliqués.`),
       P(`Au-delà du dossier, la séquence relance un débat récurrent : selon plusieurs travaux, la majorité des personnes tuées lors de refus d'obtempérer depuis 2017 étaient noires ou perçues comme arabes. Chercheurs et associations dénoncent une justice qui, selon eux, « minore » ces affaires ; les syndicats de police contestent cette lecture.`),
       P(`Pour les familles concernées et les collectifs de quartier, l'enjeu dépasse la peine encourue : c'est la question de savoir si un contrôle qui tourne mal peut, un jour, être jugé comme tel.`),
@@ -46,10 +46,10 @@ export const ARTICLES = [
     featured: "top",
     tags: ["Miss Univers", "Côte d'Ivoire", "Polémique"],
     sources: [
-      { name: "allAfrica — « Miss Univers 2025 : Olivia Yacé illumine la scène mondiale et décroche une brillante 4e place »", url: "https://fr.allafrica.com/stories/202511210513.html" },
-      { name: "FashionUnited — « Miss Mexique sacrée Miss Univers 2025 sur fond de polémique »", url: "https://fashionunited.fr/actualite/people/miss-mexique-sacree-miss-univers-2025-sur-fond-de-polemique-et-dune-vague-de-soutien-feministe/2025112140022" },
-      { name: "E! News — « Why Miss Universe 2025 Contestant Olivia Yacé Renounced Her Title »", url: "https://www.eonline.com/news/1425463/olivia-yace-renounces-miss-universe-title" },
-      { name: "Wikipedia — « Olivia Yacé »", url: "https://en.wikipedia.org/wiki/Olivia_Yac%C3%A9" },
+      { name: "allAfrica - « Miss Univers 2025 : Olivia Yacé illumine la scène mondiale et décroche une brillante 4e place »", url: "https://fr.allafrica.com/stories/202511210513.html" },
+      { name: "FashionUnited - « Miss Mexique sacrée Miss Univers 2025 sur fond de polémique »", url: "https://fashionunited.fr/actualite/people/miss-mexique-sacree-miss-univers-2025-sur-fond-de-polemique-et-dune-vague-de-soutien-feministe/2025112140022" },
+      { name: "E! News - « Why Miss Universe 2025 Contestant Olivia Yacé Renounced Her Title »", url: "https://www.eonline.com/news/1425463/olivia-yace-renounces-miss-universe-title" },
+      { name: "Wikipedia - « Olivia Yacé »", url: "https://en.wikipedia.org/wiki/Olivia_Yac%C3%A9" },
     ],
     body: [
       P(`Le sacre de la Mexicaine Fátima Bosch a été éclipsé par une cascade de controverses : un « jury alternatif » aurait présélectionné les 30 finalistes avant même les épreuves préliminaires ; deux jurés, dont l'ancien footballeur Claude Makélélé, ont démissionné en dénonçant un manque de transparence ; un dirigeant du concours a publiquement traité de « bête » la future gagnante lors d'une réunion.`),
@@ -70,14 +70,14 @@ export const ARTICLES = [
     reading: 4,
     tags: ["Caraïbes", "Catastrophe climatique", "Haïti"],
     sources: [
-      { name: "ONU Info — « Ouragan Melissa : l'ONU alerte sur l'ampleur de la dévastation en Haïti et en Jamaïque »", url: "https://news.un.org/fr/story/2025/11/1157806" },
-      { name: "la1ère / franceinfo — « Près de deux mois après l'ouragan Melissa, la faim et les abris de fortune persistent »", url: "https://la1ere.franceinfo.fr/guadeloupe/pres-de-deux-mois-apres-l-ouragan-melissa-la-faim-et-les-abris-de-fortune-persistent-dans-les-caraibes-1653740.html" },
-      { name: "UNICEF — « L'ouragan Melissa menace 1,6 million d'enfants dans les Caraïbes »", url: "https://www.unicef.fr/article/louragan-melissa-menace-16-million-denfants-dans-les-caraibes/" },
+      { name: "ONU Info - « Ouragan Melissa : l'ONU alerte sur l'ampleur de la dévastation en Haïti et en Jamaïque »", url: "https://news.un.org/fr/story/2025/11/1157806" },
+      { name: "la1ère / franceinfo - « Près de deux mois après l'ouragan Melissa, la faim et les abris de fortune persistent »", url: "https://la1ere.franceinfo.fr/guadeloupe/pres-de-deux-mois-apres-l-ouragan-melissa-la-faim-et-les-abris-de-fortune-persistent-dans-les-caraibes-1653740.html" },
+      { name: "UNICEF - « L'ouragan Melissa menace 1,6 million d'enfants dans les Caraïbes »", url: "https://www.unicef.fr/article/louragan-melissa-menace-16-million-denfants-dans-les-caraibes/" },
     ],
     body: [
       P(`Le 28 octobre 2025, l'ouragan Melissa a touché le sud de la Jamaïque avec des vents dépassant 250 km/h, avant de balayer Haïti et Cuba. C'est l'un des ouragans atlantiques les plus puissants jamais enregistrés. Selon l'ONU, près de six millions de personnes ont été affectées et les dégâts dépassent huit milliards de dollars.`),
       P(`Deux mois plus tard, la situation reste critique : des milliers de familles vivent sous des abris de fortune, l'accès à l'eau potable et aux soins est fragile, et les pertes agricoles compromettent la prochaine saison. Le plan de réponse humanitaire pour Haïti, chiffré à 908 millions de dollars, n'était financé qu'à 21 %.`),
-      P(`Les diasporas caribéennes d'Amérique du Nord et d'Europe se sont mobilisées — collectes, envois de matériel, pression sur les gouvernements. Comme après chaque catastrophe, elles jouent un rôle d'amortisseur que peu de bilans officiels comptabilisent.`),
+      P(`Les diasporas caribéennes d'Amérique du Nord et d'Europe se sont mobilisées - collectes, envois de matériel, pression sur les gouvernements. Comme après chaque catastrophe, elles jouent un rôle d'amortisseur que peu de bilans officiels comptabilisent.`),
     ],
   },
   {
@@ -93,14 +93,14 @@ export const ARTICLES = [
     reading: 5,
     tags: ["ONU", "Réparations", "Afrodescendants"],
     sources: [
-      { name: "ONU — « L'Assemblée générale proclame la deuxième Décennie internationale des personnes d'ascendance africaine »", url: "https://press.un.org/fr/2024/ag12669.doc.htm" },
-      { name: "HCDH — « L'Instance permanente pour les personnes d'ascendance africaine met en lumière la justice réparatrice et la dignité »", url: "https://www.ohchr.org/fr/stories/2026/04/un-permanent-forum-people-african-descent-spotlights-reparatory-justice-and-dignity" },
-      { name: "Nations Unies — Forum permanent pour les personnes d'ascendance africaine", url: "https://www.un.org/fr/observances/decade-people-african-descent/permanent-forum" },
+      { name: "ONU - « L'Assemblée générale proclame la deuxième Décennie internationale des personnes d'ascendance africaine »", url: "https://press.un.org/fr/2024/ag12669.doc.htm" },
+      { name: "HCDH - « L'Instance permanente pour les personnes d'ascendance africaine met en lumière la justice réparatrice et la dignité »", url: "https://www.ohchr.org/fr/stories/2026/04/un-permanent-forum-people-african-descent-spotlights-reparatory-justice-and-dignity" },
+      { name: "Nations Unies - Forum permanent pour les personnes d'ascendance africaine", url: "https://www.un.org/fr/observances/decade-people-african-descent/permanent-forum" },
     ],
     body: [
       P(`En décembre 2024, l'Assemblée générale des Nations unies a proclamé une deuxième Décennie internationale des personnes d'ascendance africaine, du 1er janvier 2025 au 31 décembre 2034, sur le thème « Personnes d'ascendance africaine : considération, justice et développement ». Elle prolonge une première décennie (2015-2024) jugée insuffisamment suivie d'effets.`),
       P(`La question des réparations pour l'esclavage et la colonisation en est devenue le fil conducteur. L'Union africaine a désigné 2025 « année de la justice pour les Africains et les personnes d'ascendance africaine grâce aux réparations », et l'Instance permanente onusienne, réunie en 2026, a placé la « justice réparatrice » au cœur de ses recommandations.`),
-      P(`Le sujet reste politiquement explosif : plusieurs anciennes puissances coloniales refusent le principe même d'une réparation financière, quand d'autres acteurs plaident pour des formes non monétaires — mémoire, restitution, coopération, accès aux données. Pour les diasporas afrodescendantes, l'enjeu immédiat est aussi statistique : être comptées pour être prises en compte.`),
+      P(`Le sujet reste politiquement explosif : plusieurs anciennes puissances coloniales refusent le principe même d'une réparation financière, quand d'autres acteurs plaident pour des formes non monétaires - mémoire, restitution, coopération, accès aux données. Pour les diasporas afrodescendantes, l'enjeu immédiat est aussi statistique : être comptées pour être prises en compte.`),
     ],
   },
   {
@@ -116,21 +116,21 @@ export const ARTICLES = [
     reading: 4,
     tags: ["Amérique latine", "Brésil", "Données"],
     sources: [
-      { name: "Nations Unies — « Race et pauvreté en Amérique latine : les besoins des descendants d'Africains »", url: "https://www.un.org/fr/chronicle/article/race-et-pauvrete-en-amerique-latine-les-besoins-des-descendants-dafricains-en-matiere-de" },
-      { name: "Éditions de l'IHEAL — « Dictionnaire politique de l'Amérique latine : Afrodescendance »", url: "https://books.openedition.org/iheal/14092?lang=en" },
-      { name: "Fondation Jean-Jaurès — « Les Afro-Américaines d'Amérique latine »", url: "https://www.jean-jaures.org/videos-podcasts/les-afro-americaines-damerique-latine/" },
+      { name: "Nations Unies - « Race et pauvreté en Amérique latine : les besoins des descendants d'Africains »", url: "https://www.un.org/fr/chronicle/article/race-et-pauvrete-en-amerique-latine-les-besoins-des-descendants-dafricains-en-matiere-de" },
+      { name: "Éditions de l'IHEAL - « Dictionnaire politique de l'Amérique latine : Afrodescendance »", url: "https://books.openedition.org/iheal/14092?lang=en" },
+      { name: "Fondation Jean-Jaurès - « Les Afro-Américaines d'Amérique latine »", url: "https://www.jean-jaures.org/videos-podcasts/les-afro-americaines-damerique-latine/" },
     ],
     body: [
       P(`L'Amérique latine comptait environ 133 millions d'afrodescendants au milieu des années 2010, soit près d'un quart de sa population, dont plus de 90 % au Brésil et au Venezuela. Le Brésil, qui publie régulièrement des statistiques raciales, recense autour de 105 millions de personnes noires ou métisses.`),
       P(`Ailleurs, la situation est contrastée. Une douzaine de pays ont introduit ces dernières années une question sur la couleur, la « race » ou l'auto-identification afrodescendante dans leurs recensements ; mais beaucoup ne disposent toujours d'aucun décompte fiable, ce qui rend difficile toute politique ciblée en matière d'éducation, de santé ou d'emploi.`),
-      P(`Historiquement marginalisées dans l'accès aux services publics comme aux responsabilités politiques, ces populations gagnent en visibilité — quotas universitaires au Brésil, circonscriptions réservées en Colombie — mais partent de loin. La deuxième Décennie de l'ONU pourrait accélérer la collecte de données, préalable à toute mesure.`),
+      P(`Historiquement marginalisées dans l'accès aux services publics comme aux responsabilités politiques, ces populations gagnent en visibilité - quotas universitaires au Brésil, circonscriptions réservées en Colombie - mais partent de loin. La deuxième Décennie de l'ONU pourrait accélérer la collecte de données, préalable à toute mesure.`),
     ],
   },
   {
     slug: "africa-next-awards-2026-excellence-diaspora",
     title: "Africa Next Awards : une nouvelle cérémonie pour célébrer l'excellence africaine et sa diaspora",
     standfirst:
-      "La première édition se tient le 3 septembre 2026 aux Folies Bergère, à Paris. Cent personnalités de 35 pays y seront distinguées — entrepreneurs, chercheurs, artistes, dirigeants.",
+      "La première édition se tient le 3 septembre 2026 aux Folies Bergère, à Paris. Cent personnalités de 35 pays y seront distinguées - entrepreneurs, chercheurs, artistes, dirigeants.",
     volet: "culture",
     kind: "info",
     author: "La rédaction",
@@ -139,13 +139,13 @@ export const ARTICLES = [
     reading: 3,
     tags: ["Diaspora", "Distinctions", "Paris"],
     sources: [
-      { name: "allAfrica — « Africa Next Awards veut célébrer l'excellence africaine à Paris »", url: "https://fr.allafrica.com/stories/202608050702.html" },
-      { name: "Fraternité Matin — « Distinction des leaders africains et de la diaspora : Africa Next Awards »", url: "https://www.fratmat.info/article/2643720/culture/distinction-des-leaders-africains-et-de-la-diaspora-africa-next-awards-veut-celebrer-lexcellence-africaine-a-paris" },
+      { name: "allAfrica - « Africa Next Awards veut célébrer l'excellence africaine à Paris »", url: "https://fr.allafrica.com/stories/202608050702.html" },
+      { name: "Fraternité Matin - « Distinction des leaders africains et de la diaspora : Africa Next Awards »", url: "https://www.fratmat.info/article/2643720/culture/distinction-des-leaders-africains-et-de-la-diaspora-africa-next-awards-veut-celebrer-lexcellence-africaine-a-paris" },
     ],
     body: [
       P(`Le 3 septembre 2026, le théâtre des Folies Bergère accueille la première édition des Africa Next Awards, une cérémonie qui entend distinguer chaque année les femmes et les hommes contribuant au rayonnement du continent et de sa diaspora.`),
       P(`Pour ce lancement, cent personnalités issues de 35 pays africains doivent être honorées : entrepreneurs, innovateurs, artistes, dirigeants, chercheurs, investisseurs et acteurs de la société civile.`),
-      P(`L'initiative rejoint une série de rendez-vous — Baobab Awards, Prix Fonds Afro-Entrepreneurs, Prix d'Excellence de l'Étudiant Africain — qui, depuis Paris, Angers ou Montréal, cherchent à rendre visibles des parcours de réussite trop peu médiatisés.`),
+      P(`L'initiative rejoint une série de rendez-vous - Baobab Awards, Prix Fonds Afro-Entrepreneurs, Prix d'Excellence de l'Étudiant Africain - qui, depuis Paris, Angers ou Montréal, cherchent à rendre visibles des parcours de réussite trop peu médiatisés.`),
     ],
   },
 
@@ -164,15 +164,15 @@ export const ARTICLES = [
     featured: "lead",
     tags: ["ZLECAf", "Commerce", "PAPSS"],
     sources: [
-      { name: "Agence Ecofin — « Le commerce intra-africain devrait croître de 10 % en 2026, à 230 milliards $ »", url: "https://www.agenceecofin.com/actualites/1104-137455-le-commerce-intra-africain-devrait-croitre-de-10-en-2026-a-230-milliards-afreximbank" },
-      { name: "Managers.tn — Biashara Afrika 2026, déclaration du secrétaire général de la ZLECAf", url: "https://managers.tn/2026/05/18/biashara-afrika-2026-le-secretaire-general-de-la-zlecaf-annonce-une-hausse-du-commerce-intra-africain-a-230-milliards-de-dollars-dici-2027/" },
-      { name: "Africa24 TV — « La ZLECAf enregistre 230 milliards USD d'échanges intra-africains en 2026 »", url: "https://africa24tv.com/afrique-la-zlecaf-enregistre-230-milliards-usd-dechanges-intra-africains-en-2026/" },
+      { name: "Agence Ecofin - « Le commerce intra-africain devrait croître de 10 % en 2026, à 230 milliards $ »", url: "https://www.agenceecofin.com/actualites/1104-137455-le-commerce-intra-africain-devrait-croitre-de-10-en-2026-a-230-milliards-afreximbank" },
+      { name: "Managers.tn - Biashara Afrika 2026, déclaration du secrétaire général de la ZLECAf", url: "https://managers.tn/2026/05/18/biashara-afrika-2026-le-secretaire-general-de-la-zlecaf-annonce-une-hausse-du-commerce-intra-africain-a-230-milliards-de-dollars-dici-2027/" },
+      { name: "Africa24 TV - « La ZLECAf enregistre 230 milliards USD d'échanges intra-africains en 2026 »", url: "https://africa24tv.com/afrique-la-zlecaf-enregistre-230-milliards-usd-dechanges-intra-africains-en-2026/" },
     ],
     body: [
       P(`Le commerce entre pays africains devrait s'établir à 230 milliards de dollars en 2026, contre 210 milliards un an plus tôt, d'après les projections d'Afreximbank relayées par l'Agence Ecofin. Sa part dans les échanges totaux du continent passerait de 15 % à 16 %.`),
       P(`Trois leviers expliquent cette accélération. D'abord l'entrée en service du Système panafricain de paiement et de règlement (PAPSS), censé réduire de 20 à 30 % les coûts de change en permettant aux entreprises de régler leurs factures en monnaies locales. Ensuite la suppression progressive de barrières non tarifaires sur les principaux corridors. Enfin l'adoption du protocole de la Zone de libre-échange continentale africaine (ZLECAf) sur le commerce numérique.`),
       P(`La mise en œuvre tarifaire avance, avec l'objectif d'éliminer 90 % des droits de douane sur les échanges internes. La ZLECAf regroupe 54 pays et 1,3 milliard de consommateurs, ce qui en fait la plus vaste zone de libre-échange du monde par le nombre d'États.`),
-      P(`Pour les entrepreneurs de la diaspora, l'enjeu est concret : une marque montée à Paris ou à Montréal peut viser un marché continental plutôt qu'un seul pays, à condition que la logistique suive — ce qui reste, de l'aveu des industriels, le maillon faible.`),
+      P(`Pour les entrepreneurs de la diaspora, l'enjeu est concret : une marque montée à Paris ou à Montréal peut viser un marché continental plutôt qu'un seul pays, à condition que la logistique suive - ce qui reste, de l'aveu des industriels, le maillon faible.`),
     ],
   },
   {
@@ -189,9 +189,9 @@ export const ARTICLES = [
     featured: "top",
     tags: ["Croissance", "BAD", "AFD"],
     sources: [
-      { name: "Banque africaine de développement — « Perspectives économiques en Afrique 2026 »", url: "https://www.afdb.org/fr/news-and-events/press-releases/la-croissance-africaine-resiste-face-aux-turbulences-mondiales-selon-le-rapport-perspectives-economiques-en-afrique-2026-93627" },
-      { name: "Agence française de développement — « L'Économie africaine 2026 »", url: "https://www.afd.fr/fr/commmuniques-de-presse/publication-de-leconomie-africaine-2026-par-lagence-francaise-de" },
-      { name: "Regard d'Afrique (Paul Derreumaux) — « Croissance économique 2026 : l'Afrique en tête ? »", url: "https://www.paul-derreumaux.com/croissance-economique-2026-lafrique-en-tete/" },
+      { name: "Banque africaine de développement - « Perspectives économiques en Afrique 2026 »", url: "https://www.afdb.org/fr/news-and-events/press-releases/la-croissance-africaine-resiste-face-aux-turbulences-mondiales-selon-le-rapport-perspectives-economiques-en-afrique-2026-93627" },
+      { name: "Agence française de développement - « L'Économie africaine 2026 »", url: "https://www.afd.fr/fr/commmuniques-de-presse/publication-de-leconomie-africaine-2026-par-lagence-francaise-de" },
+      { name: "Regard d'Afrique (Paul Derreumaux) - « Croissance économique 2026 : l'Afrique en tête ? »", url: "https://www.paul-derreumaux.com/croissance-economique-2026-lafrique-en-tete/" },
     ],
     body: [
       P(`La croissance du continent africain devrait atteindre 4,2 % en 2026, contre 4,4 % en 2025, avant de remonter à 4,4 % en 2027, selon le rapport « Perspectives économiques en Afrique 2026 » de la Banque africaine de développement (BAD). L'institution souligne une résilience « persistante » face aux tensions géopolitiques, au resserrement financier mondial et aux perturbations des chaînes d'approvisionnement.`),
@@ -213,14 +213,14 @@ export const ARTICLES = [
     featured: "top",
     tags: ["Diaspora bond", "Épargne", "Burkina Faso"],
     sources: [
-      { name: "Agence Ecofin — « Diaspora bonds : le Burkina Faso lance une levée de 224 millions $ »", url: "https://www.agenceecofin.com/actualites-finance/0705-138219-diaspora-bonds-le-burkina-faso-lance-une-levee-de-224-millions-pour-les-infrastructures" },
-      { name: "Quotidien Sidwaya — lancement officiel de la souscription", url: "https://www.sidwaya.info/renforcement-des-investissements-de-la-diaspora-le-burkina-faso-lance-officiellement-la-souscription-a-lemprunt-obligataire-patriotique-diaspora-bond/" },
-      { name: "leFaso.net — « L'emprunt obligataire Diaspora Bonds ouvert du 6 mai au 6 juin 2026 »", url: "https://lefaso.net/spip.php?article146289=" },
-      { name: "Connectionivoirienne — « La Côte d'Ivoire peut compter sur les émissions de Diaspora Bonds »", url: "https://connectionivoirienne.net/2026/05/31/pour-financer-son-developpement-la-cote-divoire-peut-compter-sur-les-emissions-de-diaspora-bonds/" },
+      { name: "Agence Ecofin - « Diaspora bonds : le Burkina Faso lance une levée de 224 millions $ »", url: "https://www.agenceecofin.com/actualites-finance/0705-138219-diaspora-bonds-le-burkina-faso-lance-une-levee-de-224-millions-pour-les-infrastructures" },
+      { name: "Quotidien Sidwaya - lancement officiel de la souscription", url: "https://www.sidwaya.info/renforcement-des-investissements-de-la-diaspora-le-burkina-faso-lance-officiellement-la-souscription-a-lemprunt-obligataire-patriotique-diaspora-bond/" },
+      { name: "leFaso.net - « L'emprunt obligataire Diaspora Bonds ouvert du 6 mai au 6 juin 2026 »", url: "https://lefaso.net/spip.php?article146289=" },
+      { name: "Connectionivoirienne - « La Côte d'Ivoire peut compter sur les émissions de Diaspora Bonds »", url: "https://connectionivoirienne.net/2026/05/31/pour-financer-son-developpement-la-cote-divoire-peut-compter-sur-les-emissions-de-diaspora-bonds/" },
     ],
     body: [
       P(`Le Burkina Faso a ouvert le 6 mai 2026 la première phase de son programme de « Diaspora Bonds », avec l'objectif de mobiliser 125 milliards de FCFA (environ 224 millions de dollars). Le programme global porte sur 240 milliards de FCFA étalés sur 2026-2027.`),
-      P(`Deux tranches ont été proposées : une émission à cinq ans rémunérée à 6,75 % pour 45 milliards de FCFA, et une émission à sept ans à 6,85 % pour 80 milliards. La souscription, ouverte jusqu'au 6 juin, était accessible dès 10 000 FCFA — un seuil pensé pour toucher largement les Burkinabè de l'étranger.`),
+      P(`Deux tranches ont été proposées : une émission à cinq ans rémunérée à 6,75 % pour 45 milliards de FCFA, et une émission à sept ans à 6,85 % pour 80 milliards. La souscription, ouverte jusqu'au 6 juin, était accessible dès 10 000 FCFA - un seuil pensé pour toucher largement les Burkinabè de l'étranger.`),
       P(`Les fonds doivent financer l'énergie, l'agro-industrie, le logement et la transformation économique du pays. Le principe : l'État mobilise l'épargne de la diaspora en échange d'une garantie de remboursement et d'un rendement.`),
       P(`D'autres pays de la région suivent la même voie. Le Sénégal avait émis un « Diaspora Bond » via la BHS dès 2019 (20 milliards de FCFA, 6,25 %, avantages fiscaux au-delà de cinq ans), et la Côte d'Ivoire étudie le mécanisme. Le Mali a par ailleurs accueilli du 16 au 18 juillet 2026 la deuxième édition de son Forum international des diasporas.`),
     ],
@@ -239,15 +239,15 @@ export const ARTICLES = [
     featured: "brief",
     tags: ["Transferts", "Banque mondiale", "Fintech"],
     sources: [
-      { name: "Djangui — « Transfert d'argent diaspora : crypto, mobile money ou tontine ? Guide comparatif 2026 » (données Banque mondiale Q3 2025)", url: "https://djangui.net/blog/transfert-argent-diaspora-crypto-mobile-money-2026" },
-      { name: "Moneco — « Transferts d'argent vers l'Afrique : petit état des lieux en 4 points clés »", url: "https://www.moneco.app/blog/transferts-d-argent-vers-l-afrique-petit-etat-des-lieux-en-4-points-cles/" },
-      { name: "Ipsos — « Banque et transferts d'argent : les usages des membres des diasporas africaines »", url: "https://www.ipsos.com/fr-fr/banque-et-transferts-dargent-les-usages-des-membres-des-diasporas-africaines" },
-      { name: "allAfrica — « Sénégal : les transferts d'argent de la diaspora s'élèvent à 2 211 milliards de FCFA en 2024 »", url: "https://fr.allafrica.com/stories/202512170478.html" },
+      { name: "Djangui - « Transfert d'argent diaspora : crypto, mobile money ou tontine ? Guide comparatif 2026 » (données Banque mondiale Q3 2025)", url: "https://djangui.net/blog/transfert-argent-diaspora-crypto-mobile-money-2026" },
+      { name: "Moneco - « Transferts d'argent vers l'Afrique : petit état des lieux en 4 points clés »", url: "https://www.moneco.app/blog/transferts-d-argent-vers-l-afrique-petit-etat-des-lieux-en-4-points-cles/" },
+      { name: "Ipsos - « Banque et transferts d'argent : les usages des membres des diasporas africaines »", url: "https://www.ipsos.com/fr-fr/banque-et-transferts-dargent-les-usages-des-membres-des-diasporas-africaines" },
+      { name: "allAfrica - « Sénégal : les transferts d'argent de la diaspora s'élèvent à 2 211 milliards de FCFA en 2024 »", url: "https://fr.allafrica.com/stories/202512170478.html" },
     ],
     body: [
       P(`La diaspora africaine envoie plus de 100 milliards de dollars par an vers le continent ; l'Afrique subsaharienne en reçoit à elle seule plus de 50 milliards. Ces montants dépassent, pour de nombreux pays, l'aide publique au développement et les investissements directs étrangers.`),
       P(`Le coût reste élevé. Selon les données de la Banque mondiale pour le troisième trimestre 2025, envoyer 200 euros vers l'Afrique subsaharienne revient en moyenne à 8,46 % de frais. Sur l'ensemble des flux, cela représente plus de 8 milliards de dollars prélevés chaque année. Les opérateurs historiques facturent souvent 7 à 10 %.`),
-      P(`Des alternatives se développent : services spécialisés diaspora (souvent sous 1 à 2 % sur les corridors France–UEMOA), mobile money international, stablecoins et tontines numériques. Reste que les publics les plus âgés continuent de privilégier l'agence physique, gage de confiance et de maillage jusqu'au village.`),
+      P(`Des alternatives se développent : services spécialisés diaspora (souvent sous 1 à 2 % sur les corridors France-UEMOA), mobile money international, stablecoins et tontines numériques. Reste que les publics les plus âgés continuent de privilégier l'agence physique, gage de confiance et de maillage jusqu'au village.`),
     ],
   },
   {
@@ -264,10 +264,10 @@ export const ARTICLES = [
     featured: "top",
     tags: ["Immobilier", "Investissement", "Diaspora"],
     sources: [
-      { name: "Agence Ecofin — « UBA lance une plateforme bancaire et d'investissement dédiée à la diaspora africaine »", url: "https://www.agenceecofin.com/actualites-finance/1702-135874-uba-lance-une-plateforme-bancaire-et-d-investissement-dediee-a-la-diaspora-africaine" },
-      { name: "Les Afriques — « Immobilier, business, agriculture : où la diaspora investit-elle ? »", url: "https://lesafriques.com/2026/05/immobilier-business-agriculture-diaspora-africaine/" },
-      { name: "Radiance Immobilier — « SIIMEA 2026 : ce que révèle le marché immobilier africain »", url: "https://radianceimmobilier.com/siimea-2026-ce-que-revele-reellement-le-marche-immobilier-africain-et-les-nouvelles-attentes-des-investisseurs-de-la-diaspora/" },
-      { name: "Residomia — « Immobilier en Afrique : les attentes des investisseurs de la diaspora »", url: "https://residomia.com/immobilier-en-afrique-les-attentes-des-investisseurs-de-la-diaspora/" },
+      { name: "Agence Ecofin - « UBA lance une plateforme bancaire et d'investissement dédiée à la diaspora africaine »", url: "https://www.agenceecofin.com/actualites-finance/1702-135874-uba-lance-une-plateforme-bancaire-et-d-investissement-dediee-a-la-diaspora-africaine" },
+      { name: "Les Afriques - « Immobilier, business, agriculture : où la diaspora investit-elle ? »", url: "https://lesafriques.com/2026/05/immobilier-business-agriculture-diaspora-africaine/" },
+      { name: "Radiance Immobilier - « SIIMEA 2026 : ce que révèle le marché immobilier africain »", url: "https://radianceimmobilier.com/siimea-2026-ce-que-revele-reellement-le-marche-immobilier-africain-et-les-nouvelles-attentes-des-investisseurs-de-la-diaspora/" },
+      { name: "Residomia - « Immobilier en Afrique : les attentes des investisseurs de la diaspora »", url: "https://residomia.com/immobilier-en-afrique-les-attentes-des-investisseurs-de-la-diaspora/" },
     ],
     body: [
       P(`« Aujourd'hui, un acteur majeur dicte la cadence du marché : la diaspora », résume Les Afriques. L'immobilier reste le placement préféré des Africains de l'étranger, devant le commerce et l'agriculture, mais c'est aussi celui où la distance amplifie le plus les risques : intermédiaire défaillant, titre foncier flou, coûts cachés, absence de suivi.`),
@@ -288,14 +288,14 @@ export const ARTICLES = [
     reading: 4,
     tags: ["Entrepreneuriat", "Réseaux", "France"],
     sources: [
-      { name: "Ambassade Afrique — « Les entrepreneurs des diasporas francophones s'invitent au cœur de la République »", url: "https://ambassade-afrique.fr/les-entrepreneurs-des-diasporas-francophones-sinvitent-au-coeur-de-la-republique/" },
-      { name: "Les Afriques — « Diaspora africaine en France : emploi et mobilité professionnelle »", url: "https://lesafriques.com/2026/06/diaspora-africaine-france-professions-emploi-mobilite-professionnelle/" },
-      { name: "Proparco (AFD) — « Entrepreneurs from the diaspora are ramping up innovation-led development in Africa »", url: "https://www.proparco.fr/en/article/entrepreneurs-diaspora-are-ramping-innovation-led-development-africa" },
-      { name: "REDA — Réseau des Entrepreneurs de la Diaspora Africaine", url: "https://fr.linkedin.com/company/reda-r%C3%A9seau-des-entrepreneurs-de-la-diaspora-africaine" },
+      { name: "Ambassade Afrique - « Les entrepreneurs des diasporas francophones s'invitent au cœur de la République »", url: "https://ambassade-afrique.fr/les-entrepreneurs-des-diasporas-francophones-sinvitent-au-coeur-de-la-republique/" },
+      { name: "Les Afriques - « Diaspora africaine en France : emploi et mobilité professionnelle »", url: "https://lesafriques.com/2026/06/diaspora-africaine-france-professions-emploi-mobilite-professionnelle/" },
+      { name: "Proparco (AFD) - « Entrepreneurs from the diaspora are ramping up innovation-led development in Africa »", url: "https://www.proparco.fr/en/article/entrepreneurs-diaspora-are-ramping-innovation-led-development-africa" },
+      { name: "REDA - Réseau des Entrepreneurs de la Diaspora Africaine", url: "https://fr.linkedin.com/company/reda-r%C3%A9seau-des-entrepreneurs-de-la-diaspora-africaine" },
     ],
     body: [
       P(`On estime à plus de 80 000 le nombre d'entreprises créées ou codirigées en France en 2026 par des entrepreneurs d'origine africaine, du petit commerce de quartier à la start-up panafricaine, avec une concentration dans la fintech, la restauration et le commerce international.`),
-      P(`Le 9 avril 2026, le Conseil économique, social et environnemental (CESE) a accueilli des entrepreneurs issus des diasporas francophones de plusieurs continents — une reconnaissance institutionnelle inédite d'un rôle économique longtemps resté dans l'angle mort.`),
+      P(`Le 9 avril 2026, le Conseil économique, social et environnemental (CESE) a accueilli des entrepreneurs issus des diasporas francophones de plusieurs continents - une reconnaissance institutionnelle inédite d'un rôle économique longtemps resté dans l'angle mort.`),
       P(`Ce mouvement s'appuie sur des réseaux structurés : REDA (Réseau des Entrepreneurs de la Diaspora Africaine), Club Efficience, le programme MEET Africa financé par l'AFD, ou encore les rendez-vous Business Africa, dont l'édition récente a réuni près de 300 exposants et 4 500 participants entre Paris et Dakar.`),
     ],
   },
@@ -315,13 +315,13 @@ export const ARTICLES = [
     featured: "top",
     tags: ["Métiers en tension", "UE", "Mobilité"],
     sources: [
-      { name: "allAfrica — « Décrochez un emploi en Europe via le réservoir de talents de l'UE »", url: "https://fr.allafrica.com/stories/202603160031.html" },
-      { name: "ManpowerGroup — « La pénurie mondiale de talents atteint un niveau critique »", url: "https://newsroom.manpowergroup.fr/la-penurie-mondiale-de-talents-atteint-un-niveau-critique-competence-ia/?lang=fr" },
-      { name: "afri-carrieres — « Comment trouver un travail en Europe depuis l'Afrique francophone en 2026 »", url: "https://afri-carrieres.com/2026/05/comment-trouver-un-travail-en-europe.html" },
-      { name: "Juritravail — « Liste des métiers en tension 2026 »", url: "https://www.juritravail.com/Actualite/difficultes-a-recruter-comment-faire-face-au-manque-de-main-d-oeuvre/Id/376042" },
+      { name: "allAfrica - « Décrochez un emploi en Europe via le réservoir de talents de l'UE »", url: "https://fr.allafrica.com/stories/202603160031.html" },
+      { name: "ManpowerGroup - « La pénurie mondiale de talents atteint un niveau critique »", url: "https://newsroom.manpowergroup.fr/la-penurie-mondiale-de-talents-atteint-un-niveau-critique-competence-ia/?lang=fr" },
+      { name: "afri-carrieres - « Comment trouver un travail en Europe depuis l'Afrique francophone en 2026 »", url: "https://afri-carrieres.com/2026/05/comment-trouver-un-travail-en-europe.html" },
+      { name: "Juritravail - « Liste des métiers en tension 2026 »", url: "https://www.juritravail.com/Actualite/difficultes-a-recruter-comment-faire-face-au-manque-de-main-d-oeuvre/Id/376042" },
     ],
     body: [
-      P(`L'Union européenne comptait environ deux millions de postes vacants début 2026 (Eurostat), et 72 % des employeurs déclarent des difficultés d'embauche. Les tensions les plus fortes concernent la santé, l'informatique — les compétences en intelligence artificielle sont devenues les plus recherchées et les plus difficiles à pourvoir — l'ingénierie et la logistique.`),
+      P(`L'Union européenne comptait environ deux millions de postes vacants début 2026 (Eurostat), et 72 % des employeurs déclarent des difficultés d'embauche. Les tensions les plus fortes concernent la santé, l'informatique - les compétences en intelligence artificielle sont devenues les plus recherchées et les plus difficiles à pourvoir - l'ingénierie et la logistique.`),
       P(`Pour y répondre, la Commission européenne déploie le « Talent Pool » (réserve de talents) : une plateforme en ligne gratuite où les employeurs des États membres pourront publier leurs offres dans les métiers en pénurie et être mis en relation avec des candidats de pays hors UE.`),
       P(`Concrètement, la France recherche surtout des infirmiers et des aides-soignants, la Belgique des profils de conduite et de logistique, les Pays-Bas de la santé et de l'IT. Les accompagnateurs spécialisés estiment qu'un dossier solide (CV aux normes locales, LinkedIn, agence sérieuse) aboutit généralement en trois à six mois.`),
     ],
@@ -339,10 +339,10 @@ export const ARTICLES = [
     reading: 4,
     tags: ["Santé", "Recrutement", "Belgique"],
     sources: [
-      { name: "Agence Recrutement Médical — « Recrutement infirmier international Belgique »", url: "https://agencerecrutementmedical.com/recrutement-infirmier-international-belgique-sante/" },
-      { name: "afri-carrieres — « Comment trouver un travail en Europe depuis l'Afrique francophone en 2026 »", url: "https://afri-carrieres.com/2026/05/comment-trouver-un-travail-en-europe.html" },
-      { name: "ManpowerGroup — pénurie de talents 2026", url: "https://newsroom.manpowergroup.fr/la-penurie-mondiale-de-talents-atteint-un-niveau-critique-competence-ia/?lang=fr" },
-      { name: "Medination — offres d'emploi infirmier en Belgique", url: "https://medination.be/en/job-offers/nursing" },
+      { name: "Agence Recrutement Médical - « Recrutement infirmier international Belgique »", url: "https://agencerecrutementmedical.com/recrutement-infirmier-international-belgique-sante/" },
+      { name: "afri-carrieres - « Comment trouver un travail en Europe depuis l'Afrique francophone en 2026 »", url: "https://afri-carrieres.com/2026/05/comment-trouver-un-travail-en-europe.html" },
+      { name: "ManpowerGroup - pénurie de talents 2026", url: "https://newsroom.manpowergroup.fr/la-penurie-mondiale-de-talents-atteint-un-niveau-critique-competence-ia/?lang=fr" },
+      { name: "Medination - offres d'emploi infirmier en Belgique", url: "https://medination.be/en/job-offers/nursing" },
     ],
     body: [
       P(`Le secteur santé et action sociale concentre déjà près de 18 % des actifs d'origine subsaharienne en France. La demande ne faiblit pas : établissements publics et privés cherchent des infirmiers diplômés d'État et des aides-soignants, en France comme en Belgique, où plusieurs centaines de postes hospitaliers restent ouverts.`),
@@ -363,14 +363,14 @@ export const ARTICLES = [
     reading: 4,
     tags: ["Compétences", "Numérique", "Formation"],
     sources: [
-      { name: "Talenteum — « L'avenir du travail en Afrique : construire des écosystèmes de talents »", url: "https://talenteum.com/fr/lavenir-du-travail-en-afrique-construire-ecosystemes-talents-resilients-inclusifs-sans-frontieres/" },
-      { name: "afri-carrieres — marché de l'emploi Afrique francophone 2026", url: "https://afri-carrieres.com/2026/05/comment-trouver-un-travail-en-europe.html" },
-      { name: "TechCabal — « Ce que les investisseurs attendent de l'Afrique francophone en 2026 »", url: "https://techcabal.com/fr/2026/01/14/Les-investisseurs-francophones-africains-recherchent-des-investissements-en-profondeur./" },
+      { name: "Talenteum - « L'avenir du travail en Afrique : construire des écosystèmes de talents »", url: "https://talenteum.com/fr/lavenir-du-travail-en-afrique-construire-ecosystemes-talents-resilients-inclusifs-sans-frontieres/" },
+      { name: "afri-carrieres - marché de l'emploi Afrique francophone 2026", url: "https://afri-carrieres.com/2026/05/comment-trouver-un-travail-en-europe.html" },
+      { name: "TechCabal - « Ce que les investisseurs attendent de l'Afrique francophone en 2026 »", url: "https://techcabal.com/fr/2026/01/14/Les-investisseurs-francophones-africains-recherchent-des-investissements-en-profondeur./" },
     ],
     body: [
-      P(`« L'Afrique fait face à un paradoxe : un chômage élevé coexiste avec une pénurie de talents dans des secteurs clés — informatique, santé, finance, logistique, service client », résume Talenteum. En Afrique francophone, un poste numérique sur trois reste non pourvu pendant plus de 90 jours.`),
+      P(`« L'Afrique fait face à un paradoxe : un chômage élevé coexiste avec une pénurie de talents dans des secteurs clés - informatique, santé, finance, logistique, service client », résume Talenteum. En Afrique francophone, un poste numérique sur trois reste non pourvu pendant plus de 90 jours.`),
       P(`Ce décalage nourrit deux dynamiques opposées : d'un côté l'émigration de profils qualifiés vers l'Europe et le Canada ; de l'autre le développement du travail à distance pour des employeurs étrangers, qui permet à des ingénieurs de Dakar ou d'Abidjan de rester tout en accédant à des salaires internationaux.`),
-      P(`Les acteurs de la formation — écoles de code, bootcamps, programmes d'alternance — se multiplient, mais peinent encore à absorber la demande. Plusieurs fonds d'investissement conditionnent désormais leur soutien aux start-up à un volet formation.`),
+      P(`Les acteurs de la formation - écoles de code, bootcamps, programmes d'alternance - se multiplient, mais peinent encore à absorber la demande. Plusieurs fonds d'investissement conditionnent désormais leur soutien aux start-up à un volet formation.`),
     ],
   },
 
@@ -389,13 +389,13 @@ export const ARTICLES = [
     featured: "top",
     tags: ["Études", "Visa", "France"],
     sources: [
-      { name: "Africa Radio — « Visa étudiant : la France relève à 877,50 € les ressources exigées »", url: "https://www.africaradio.com/actualite-116052-visa-etudiant-la-france-releve-a-877-50-par-mois-les-ressources-exigees" },
-      { name: "Le360 — « Étudiants africains en France : l'exigence minimale grimpe à 877 euros par mois »", url: "https://fr.le360.ma/societe/etudiants-africains-en-france-pour-le-visa-lexigence-minimale-grimpe-a-877-euros-par-mois_E3EHFO2KFJGZFDP2EJVHOWSAZY/" },
-      { name: "Thotis — « Frais d'inscription en France pour les étudiants non-européens en 2026 »", url: "https://thotismedia.com/frais-dinscription-en-france-pour-les-etudiants-non-europeens-en-2026-voici-ce-quil-faut-savoir/" },
-      { name: "La Nouvelle Tribune — « Les étudiants africains devront réunir jusqu'à 25 000 € pour l'obtention du visa »", url: "https://lanouvelletribune.info/2026/07/france-les-etudiants-africains-devront-reunir-jusqua-25-000-e-pour-lobtention-du-visa/" },
+      { name: "Africa Radio - « Visa étudiant : la France relève à 877,50 € les ressources exigées »", url: "https://www.africaradio.com/actualite-116052-visa-etudiant-la-france-releve-a-877-50-par-mois-les-ressources-exigees" },
+      { name: "Le360 - « Étudiants africains en France : l'exigence minimale grimpe à 877 euros par mois »", url: "https://fr.le360.ma/societe/etudiants-africains-en-france-pour-le-visa-lexigence-minimale-grimpe-a-877-euros-par-mois_E3EHFO2KFJGZFDP2EJVHOWSAZY/" },
+      { name: "Thotis - « Frais d'inscription en France pour les étudiants non-européens en 2026 »", url: "https://thotismedia.com/frais-dinscription-en-france-pour-les-etudiants-non-europeens-en-2026-voici-ce-quil-faut-savoir/" },
+      { name: "La Nouvelle Tribune - « Les étudiants africains devront réunir jusqu'à 25 000 € pour l'obtention du visa »", url: "https://lanouvelletribune.info/2026/07/france-les-etudiants-africains-devront-reunir-jusqua-25-000-e-pour-lobtention-du-visa/" },
     ],
     body: [
-      P(`Depuis le 1er août 2026, le montant minimum de ressources exigé pour une demande de séjour étudiant en France est passé de 615 à 877,50 euros par mois, soit 10 530 euros sur l'année, contre 7 380 auparavant — une hausse de 3 150 euros.`),
+      P(`Depuis le 1er août 2026, le montant minimum de ressources exigé pour une demande de séjour étudiant en France est passé de 615 à 877,50 euros par mois, soit 10 530 euros sur l'année, contre 7 380 auparavant - une hausse de 3 150 euros.`),
       P(`À cela s'ajoutent des frais d'inscription différenciés pour les non-Européens (2 770 euros en licence, 3 969 en master, plus 105 euros de CVEC) et un logement de 400 à 900 euros mensuels selon la ville. Certains consulats demandent désormais des justificatifs de ressources pouvant atteindre 25 000 euros pour une première année.`),
       P(`Autre changement, entré en vigueur le 1er janvier 2026 : la première délivrance d'une carte de séjour pluriannuelle exige la réussite d'un examen civique (score minimum de 80 %) et la justification d'un niveau A2 en français.`),
       P(`Les associations étudiantes alertent sur un effet de tri social : à barème constant, ce sont les familles les plus modestes, souvent celles qui comptent sur la réussite d'un enfant à l'étranger, qui se retrouvent exclues.`),
@@ -415,10 +415,10 @@ export const ARTICLES = [
     featured: "top",
     tags: ["Canada", "Immigration", "Francophonie"],
     sources: [
-      { name: "IRCC / Canada.ca — « CIMM : Francophone Immigration, 23 mars 2026 »", url: "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/transparency/committees/cimm-mar-23-2026/francophone-immigration.html" },
-      { name: "Canada.ca — « Canada exceeded its Francophone immigration target for 2025 »", url: "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/01/canada-exceeded-its-francophone-immigration-target-for-2025.html" },
-      { name: "ircc.com — « Immigration au Canada depuis l'Afrique francophone »", url: "https://ircc.com/fr/news/immigration-canada-afrique-francophone" },
-      { name: "TCF Canada Formation — « Immigrer au Canada depuis l'Afrique francophone : guide 2025-2026 »", url: "https://www.tcf-canada-formation.com/blog/immigration-canada-depuis-afrique-guide-complet-2025" },
+      { name: "IRCC / Canada.ca - « CIMM : Francophone Immigration, 23 mars 2026 »", url: "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/transparency/committees/cimm-mar-23-2026/francophone-immigration.html" },
+      { name: "Canada.ca - « Canada exceeded its Francophone immigration target for 2025 »", url: "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/01/canada-exceeded-its-francophone-immigration-target-for-2025.html" },
+      { name: "ircc.com - « Immigration au Canada depuis l'Afrique francophone »", url: "https://ircc.com/fr/news/immigration-canada-afrique-francophone" },
+      { name: "TCF Canada Formation - « Immigrer au Canada depuis l'Afrique francophone : guide 2025-2026 »", url: "https://www.tcf-canada-formation.com/blog/immigration-canada-depuis-afrique-guide-complet-2025" },
     ],
     body: [
       P(`Le Plan des niveaux d'immigration 2026-2028 du Canada fixe des cibles de résidents permanents francophones hors Québec de 9 % en 2026, 9,5 % en 2027 et 10,5 % en 2028, avec un objectif de 12 % en 2029. En 2025, Immigration, Réfugiés et Citoyenneté Canada (IRCC) a atteint 8,9 %, dépassant sa cible.`),
@@ -441,19 +441,19 @@ export const ARTICLES = [
     reading: 4,
     tags: ["Élections", "Représentation", "France"],
     sources: [
-      { name: "allAfrica — « Municipales 2026 en France : la diaspora africaine, un acteur désormais incontournable de la vie locale »", url: "https://fr.allafrica.com/stories/202604020141.html" },
-      { name: "Jeune Afrique — rubrique Diasporas", url: "https://www.jeuneafrique.com/rubriques/diasporas/" },
-      { name: "Observatoire de l'immigration et de la démographie — « L'immigration subsaharienne : une spécificité française en pleine croissance »", url: "https://observatoire-immigration.fr/immigration-subsaharienne/" },
+      { name: "allAfrica - « Municipales 2026 en France : la diaspora africaine, un acteur désormais incontournable de la vie locale »", url: "https://fr.allafrica.com/stories/202604020141.html" },
+      { name: "Jeune Afrique - rubrique Diasporas", url: "https://www.jeuneafrique.com/rubriques/diasporas/" },
+      { name: "Observatoire de l'immigration et de la démographie - « L'immigration subsaharienne : une spécificité française en pleine croissance »", url: "https://observatoire-immigration.fr/immigration-subsaharienne/" },
     ],
     body: [
       P(`Aux élections municipales françaises des 15 et 22 mars 2026, la présence de candidats et d'élus issus des diasporas africaines s'est confirmée. La seule diaspora congolaise comptait plus d'une trentaine d'élus à travers le pays, signe d'un ancrage progressif dans la vie politique locale.`),
-      P(`Ce mouvement accompagne une réalité démographique : plus de 1,5 million de ressortissants africains résident en France en 2026, et la diaspora y est de plus en plus visible dans la santé, l'éducation, la technologie et l'entrepreneuriat — loin du cliché des emplois peu qualifiés.`),
+      P(`Ce mouvement accompagne une réalité démographique : plus de 1,5 million de ressortissants africains résident en France en 2026, et la diaspora y est de plus en plus visible dans la santé, l'éducation, la technologie et l'entrepreneuriat - loin du cliché des emplois peu qualifiés.`),
       P(`Le 8 janvier 2026, lors de son discours aux ambassadeurs, Emmanuel Macron a affirmé vouloir « mobiliser nos diasporas encore davantage », en qualifiant « le partenariat africain » de « clé ». Reste à savoir, pour les intéressés, si cette mobilisation se traduira par des droits et des moyens, ou seulement par des discours.`),
     ],
   },
   {
     slug: "canada-cote-ivoire-corridor-commercial-2026",
-    title: "Canada–Côte d'Ivoire : un protocole pour structurer un corridor commercial à 1,2 milliard",
+    title: "Canada-Côte d'Ivoire : un protocole pour structurer un corridor commercial à 1,2 milliard",
     standfirst:
       "Signé le 6 août 2026 entre chambres de commerce, l'accord s'inscrit dans la première Stratégie du Canada pour l'Afrique, dont Ottawa a marqué le premier anniversaire en mars.",
     volet: "politique",
@@ -464,13 +464,13 @@ export const ARTICLES = [
     reading: 4,
     tags: ["Canada", "Commerce", "Côte d'Ivoire"],
     sources: [
-      { name: "notreafrik — « Commerce Canada–Côte d'Ivoire : un accord signé sur fond de record à 1,2 milliard »", url: "https://notreafrik.com/commerce-canada-cote-divoire-protocole-entente-record-bilateral/" },
-      { name: "Affaires mondiales Canada — « Stratégie du Canada pour l'Afrique »", url: "https://www.international.gc.ca/gac-amc/publications/transparency-transparence/canada-africa-strategy-strategie-afrique.aspx?lang=fra" },
-      { name: "Le Devoir — « Le Canada et l'Afrique doivent passer du dialogue à l'action »", url: "https://www.ledevoir.com/opinion/idees/982529/canada-afrique-doivent-passer-dialogue-action" },
-      { name: "Excellence industrielle — « L'Afrique : une nouvelle priorité dans la stratégie économique du Canada »", url: "https://excellence-industrielle.ca/nouvelles/lafrique-priorite-strategie-economique/" },
+      { name: "notreafrik - « Commerce Canada-Côte d'Ivoire : un accord signé sur fond de record à 1,2 milliard »", url: "https://notreafrik.com/commerce-canada-cote-divoire-protocole-entente-record-bilateral/" },
+      { name: "Affaires mondiales Canada - « Stratégie du Canada pour l'Afrique »", url: "https://www.international.gc.ca/gac-amc/publications/transparency-transparence/canada-africa-strategy-strategie-afrique.aspx?lang=fra" },
+      { name: "Le Devoir - « Le Canada et l'Afrique doivent passer du dialogue à l'action »", url: "https://www.ledevoir.com/opinion/idees/982529/canada-afrique-doivent-passer-dialogue-action" },
+      { name: "Excellence industrielle - « L'Afrique : une nouvelle priorité dans la stratégie économique du Canada »", url: "https://excellence-industrielle.ca/nouvelles/lafrique-priorite-strategie-economique/" },
     ],
     body: [
-      P(`La Chambre de commerce Canada-Afrique et la Chambre de commerce Canada–Côte d'Ivoire ont signé le 6 août 2026 un protocole d'entente destiné à structurer leur collaboration et à dynamiser un corridor commercial qui a atteint 1,2 milliard de dollars d'échanges bilatéraux.`),
+      P(`La Chambre de commerce Canada-Afrique et la Chambre de commerce Canada-Côte d'Ivoire ont signé le 6 août 2026 un protocole d'entente destiné à structurer leur collaboration et à dynamiser un corridor commercial qui a atteint 1,2 milliard de dollars d'échanges bilatéraux.`),
       P(`L'accord s'inscrit dans la première Stratégie du Canada pour l'Afrique, dont le gouvernement a souligné le premier anniversaire en mars 2026. Ottawa entend développer les liaisons aériennes, le commerce et les projets de sécurité, et s'appuie sur un Service des délégués commerciaux fort de 53 agents répartis dans 20 bureaux sur le continent.`),
       P(`La présence à Ottawa du président de la Banque africaine de développement et du secrétaire général de la ZLECAf a illustré, ces derniers mois, un dialogue qui « gagne en profondeur ». Les critiques, dont Le Devoir, appellent toutefois le Canada à « passer du dialogue à l'action ».`),
     ],
@@ -490,10 +490,10 @@ export const ARTICLES = [
     reading: 4,
     tags: ["Start-up", "Fintech", "Financement"],
     sources: [
-      { name: "Ocean's News — « Startups africaines : top 5 des plus grandes levées de fonds au T1 2026 »", url: "https://oceans-news.com/levees-de-fonds-startups-africaines-t1-2026/" },
-      { name: "Tech in Africa — « Les investisseurs d'Afrique francophone souhaitent approfondir l'écosystème en 2026 »", url: "https://www.techinafrica.fr/apres-dimportants-cycles-de-financement-les-investisseurs-dafrique-francophone-souhaitent-approfondir-lecosysteme-en-2026/" },
-      { name: "Les Afriques — « Startups en Afrique francophone : pays, secteurs et financements »", url: "https://lesafriques.com/2026/05/startups-afrique-francophone-pays-secteurs-financements/" },
-      { name: "afri-carrieres — « Digital Africa Seed Fund 2026 »", url: "https://afri-carrieres.com/opportunites/digital-africa-seed-fund/" },
+      { name: "Ocean's News - « Startups africaines : top 5 des plus grandes levées de fonds au T1 2026 »", url: "https://oceans-news.com/levees-de-fonds-startups-africaines-t1-2026/" },
+      { name: "Tech in Africa - « Les investisseurs d'Afrique francophone souhaitent approfondir l'écosystème en 2026 »", url: "https://www.techinafrica.fr/apres-dimportants-cycles-de-financement-les-investisseurs-dafrique-francophone-souhaitent-approfondir-lecosysteme-en-2026/" },
+      { name: "Les Afriques - « Startups en Afrique francophone : pays, secteurs et financements »", url: "https://lesafriques.com/2026/05/startups-afrique-francophone-pays-secteurs-financements/" },
+      { name: "afri-carrieres - « Digital Africa Seed Fund 2026 »", url: "https://afri-carrieres.com/opportunites/digital-africa-seed-fund/" },
     ],
     body: [
       P(`Les start-up d'Afrique francophone ont levé au moins 450 millions de dollars sur l'ensemble de 2025, principalement en fintech, mobilité et services liés au climat. Au premier trimestre 2026, la fintech concentre 20 des 59 opérations recensées, pour environ 208 millions de dollars.`),
@@ -516,15 +516,15 @@ export const ARTICLES = [
     reading: 3,
     tags: ["Arts", "Cinéma", "Festivals"],
     sources: [
-      { name: "Africlap — Village des Arts Africains, Toulouse-Occitanie", url: "https://www.africlap.fr/" },
-      { name: "Mondafrique — « Notre semaine culturelle débute avec le Panorama des cinémas à Paris »", url: "https://mondafrique.com/loisirs-culture/notre-semaine-culturelle-debute-avec-le-panorama-des-cinemas-a-paris/" },
-      { name: "Africultures — Les mondes en relations", url: "https://africultures.com/" },
-      { name: "Coalition française pour la diversité culturelle — Prix de la diversité culturelle 2026", url: "https://www.coalitionfrancaise.org/appel-a-candidatures-prix-de-la-diversite-culturelle-2026" },
+      { name: "Africlap - Village des Arts Africains, Toulouse-Occitanie", url: "https://www.africlap.fr/" },
+      { name: "Mondafrique - « Notre semaine culturelle débute avec le Panorama des cinémas à Paris »", url: "https://mondafrique.com/loisirs-culture/notre-semaine-culturelle-debute-avec-le-panorama-des-cinemas-a-paris/" },
+      { name: "Africultures - Les mondes en relations", url: "https://africultures.com/" },
+      { name: "Coalition française pour la diversité culturelle - Prix de la diversité culturelle 2026", url: "https://www.coalitionfrancaise.org/appel-a-candidatures-prix-de-la-diversite-culturelle-2026" },
     ],
     body: [
-      P(`Pour sa 13e édition, du 19 au 23 août 2026, le Village des Arts Africains de Toulouse a réuni artistes, chercheurs, musiciens, écrivains et artisans autour du thème « Archipels africains » — une invitation à penser les mondes insulaires et diasporiques ensemble.`),
+      P(`Pour sa 13e édition, du 19 au 23 août 2026, le Village des Arts Africains de Toulouse a réuni artistes, chercheurs, musiciens, écrivains et artisans autour du thème « Archipels africains » - une invitation à penser les mondes insulaires et diasporiques ensemble.`),
       P(`À Paris, l'Institut du monde arabe a tenu la 21e édition de son Panorama des cinémas du Maghreb et du Moyen-Orient, du 25 mars au 12 avril, autour de films de voix émergentes et confirmées.`),
-      P(`La création africaine et ses diasporas gagnent en visibilité par la littérature, le cinéma, la musique et les festivals, sur des sujets contemporains qui articulent mémoire coloniale, traditions orales et reconnaissance internationale. Plusieurs prix — dont le Prix de la diversité culturelle 2026 — ont ouvert leurs candidatures.`),
+      P(`La création africaine et ses diasporas gagnent en visibilité par la littérature, le cinéma, la musique et les festivals, sur des sujets contemporains qui articulent mémoire coloniale, traditions orales et reconnaissance internationale. Plusieurs prix - dont le Prix de la diversité culturelle 2026 - ont ouvert leurs candidatures.`),
     ],
   },
 
@@ -542,21 +542,21 @@ export const ARTICLES = [
     reading: 4,
     tags: ["Débat", "Diaspora", "Économie"],
     sources: [
-      { name: "Afrique Renouveau (ONU) — « Les transferts d'argent de la diaspora : une source de développement ? »", url: "https://africarenewal.un.org/fr/magazine/les-transferts-dargent-de-la-diaspora-une-source-de-developpement" },
-      { name: "Ambassade Afrique — entrepreneurs des diasporas francophones au CESE", url: "https://ambassade-afrique.fr/les-entrepreneurs-des-diasporas-francophones-sinvitent-au-coeur-de-la-republique/" },
-      { name: "Confidentiel Afrique — « Mali : le pari de faire de l'investissement structurant avec l'argent de sa diaspora »", url: "https://confidentielafrique.com/mali-le-pari-de-faire-de-linvestissement-structurant-avec-largent-de-sa-diaspora-confidentiel-afrique/" },
+      { name: "Afrique Renouveau (ONU) - « Les transferts d'argent de la diaspora : une source de développement ? »", url: "https://africarenewal.un.org/fr/magazine/les-transferts-dargent-de-la-diaspora-une-source-de-developpement" },
+      { name: "Ambassade Afrique - entrepreneurs des diasporas francophones au CESE", url: "https://ambassade-afrique.fr/les-entrepreneurs-des-diasporas-francophones-sinvitent-au-coeur-de-la-republique/" },
+      { name: "Confidentiel Afrique - « Mali : le pari de faire de l'investissement structurant avec l'argent de sa diaspora »", url: "https://confidentielafrique.com/mali-le-pari-de-faire-de-linvestissement-structurant-avec-largent-de-sa-diaspora-confidentiel-afrique/" },
     ],
     body: [
       P(`Pendant des décennies, l'argent de la diaspora a été traité comme une manne : régulier, silencieux, sans contrepartie. On mesurait les milliards reçus ; on ne mesurait jamais ce qu'ils coûtaient à ceux qui les envoyaient.`),
       P(`2026 marque un tournant de vocabulaire. Le Burkina Faso émet un « Diaspora Bond », UBA lance une plateforme d'investissement dédiée, le CESE français reçoit les entrepreneurs des diasporas, le Mali tient son forum. La diaspora devient « partenaire », « investisseur », « levier ».`),
-      P(`Très bien. Mais un investisseur exige des garanties : un cadre juridique lisible, des titres fonciers sécurisés, une fiscalité stable, et une voix — au conseil d'administration comme dans l'isoloir. Tant que l'on demandera à la diaspora de financer sans décider, on lui parlera encore comme à un guichet.`),
+      P(`Très bien. Mais un investisseur exige des garanties : un cadre juridique lisible, des titres fonciers sécurisés, une fiscalité stable, et une voix - au conseil d'administration comme dans l'isoloir. Tant que l'on demandera à la diaspora de financer sans décider, on lui parlera encore comme à un guichet.`),
     ],
   },
 
   // ─────────────────────────────  AGENDA  ─────────────────────────────
   {
     slug: "agenda-conference-economique-africaine-abidjan",
-    title: "Conférence économique africaine 2026 — Abidjan",
+    title: "Conférence économique africaine 2026 - Abidjan",
     standfirst:
       "La BAD, le PNUD et l'OCDE réunissent les principaux dirigeants économiques du continent autour du thème « Renforcer l'autonomie géopolitique et la résilience commerciale de l'Afrique ».",
     volet: "agenda",
@@ -571,7 +571,7 @@ export const ARTICLES = [
     price: "Sur inscription",
     tags: ["Forum", "BAD", "Abidjan"],
     sources: [
-      { name: "Banque africaine de développement — « Abidjan accueille la Conférence économique africaine 2026 »", url: "https://www.afdb.org/fr/news-and-events/press-releases/la-conference-economique-africaine-2026-souvre-abidjan-pour-explorer-les-voies-dune-afrique-plus-influente-dans-un-monde-multipolaire-95369" },
+      { name: "Banque africaine de développement - « Abidjan accueille la Conférence économique africaine 2026 »", url: "https://www.afdb.org/fr/news-and-events/press-releases/la-conference-economique-africaine-2026-souvre-abidjan-pour-explorer-les-voies-dune-afrique-plus-influente-dans-un-monde-multipolaire-95369" },
     ],
     body: [
       P(`Organisée conjointement par la BAD, le PNUD et l'OCDE, la Conférence économique africaine est l'un des grands rendez-vous d'analyse du continent. L'édition 2026 accueille aussi le lancement du Réseau africain des économistes en chef (ACE-Network).`),
@@ -579,7 +579,7 @@ export const ARTICLES = [
   },
   {
     slug: "agenda-african-digital-week-abidjan",
-    title: "African Digital Week 2026 — Abidjan",
+    title: "African Digital Week 2026 - Abidjan",
     standfirst:
       "Un rendez-vous phare pour positionner l'Afrique francophone dans la course aux technologies émergentes : IA, cloud souverain, cybersécurité, financement.",
     volet: "agenda",
@@ -594,7 +594,7 @@ export const ARTICLES = [
     price: "Pass à partir de 50 000 FCFA",
     tags: ["Numérique", "IA", "Abidjan"],
     sources: [
-      { name: "Digital Africa — « African Digital Week 2026 : l'Afrique francophone à la conquête des technologies émergentes »", url: "https://digital-africa.tech/african-digital-week-2026-abidjan-veut-imposer-l-afrique-francophone-dans-la-course-aux-technologies-emergentes/" },
+      { name: "Digital Africa - « African Digital Week 2026 : l'Afrique francophone à la conquête des technologies émergentes »", url: "https://digital-africa.tech/african-digital-week-2026-abidjan-veut-imposer-l-afrique-francophone-dans-la-course-aux-technologies-emergentes/" },
     ],
     body: [
       P(`L'African Digital Week entend faire d'Abidjan une place forte du numérique francophone. Au programme : conférences, hackathons, rencontres investisseurs et démonstrations autour de l'intelligence artificielle et des infrastructures souveraines.`),
@@ -617,7 +617,7 @@ export const ARTICLES = [
     price: "Sur invitation / inscription",
     tags: ["Industrie", "Investissement", "Dakar"],
     sources: [
-      { name: "allAfrica — « DIIF 2026 : Dakar au cœur de la promotion de l'investissement industriel »", url: "https://fr.allafrica.com/stories/202603310715.html" },
+      { name: "allAfrica - « DIIF 2026 : Dakar au cœur de la promotion de l'investissement industriel »", url: "https://fr.allafrica.com/stories/202603310715.html" },
     ],
     body: [
       P(`Le DIIF réunit à Dakar les acteurs de la chaîne industrielle : promoteurs, banques de développement, fonds, agences de promotion des investissements et ministères. Objectif : accélérer la concrétisation de projets manufacturiers.`),
@@ -625,7 +625,7 @@ export const ARTICLES = [
   },
   {
     slug: "agenda-forum-affaires-ue-corridors-afrique-ouest",
-    title: "Forum d'affaires UE — corridors stratégiques de l'Afrique de l'Ouest",
+    title: "Forum d'affaires UE - corridors stratégiques de l'Afrique de l'Ouest",
     standfirst:
       "Transport, logistique, intégration régionale, infrastructures : trois jours pour rapprocher investisseurs européens et ouest-africains autour des grands axes commerciaux.",
     volet: "agenda",
@@ -640,10 +640,10 @@ export const ARTICLES = [
     price: "Sur inscription",
     tags: ["UE", "Infrastructures", "Logistique"],
     sources: [
-      { name: "Agence Ivoirienne de Presse — « Le forum d'affaires UE sur les corridors stratégiques de l'Afrique de l'Ouest »", url: "https://www.aip.ci/324667/cote-divoire-aip-le-forum-daffaires-ue-sur-les-corridors-strategiques-de-lafrique-de-louest-prevue-du-30-mars-au-1%E1%B5%89%CA%B3-avril-2026-a-abidjan/" },
+      { name: "Agence Ivoirienne de Presse - « Le forum d'affaires UE sur les corridors stratégiques de l'Afrique de l'Ouest »", url: "https://www.aip.ci/324667/cote-divoire-aip-le-forum-daffaires-ue-sur-les-corridors-strategiques-de-lafrique-de-louest-prevue-du-30-mars-au-1%E1%B5%89%CA%B3-avril-2026-a-abidjan/" },
     ],
     body: [
-      P(`Ce forum vise à stimuler les investissements entre l'Union européenne et l'Afrique de l'Ouest dans les transports, la logistique, l'intégration régionale et les infrastructures stratégiques — autant de maillons qui conditionnent la réussite de la ZLECAf.`),
+      P(`Ce forum vise à stimuler les investissements entre l'Union européenne et l'Afrique de l'Ouest dans les transports, la logistique, l'intégration régionale et les infrastructures stratégiques - autant de maillons qui conditionnent la réussite de la ZLECAf.`),
     ],
   },
 
@@ -652,7 +652,7 @@ export const ARTICLES = [
     slug: "portrait-boulanger-filiere-fonio",
     title: "De Montreuil à Bougouni : un boulanger monte sa filière fonio",
     standfirst:
-      "Portrait — illustratif. Comment un artisan de Seine-Saint-Denis a bâti une chaîne d'approvisionnement avec des coopératives maliennes pour ses pains vendus en région parisienne.",
+      "Portrait - illustratif. Comment un artisan de Seine-Saint-Denis a bâti une chaîne d'approvisionnement avec des coopératives maliennes pour ses pains vendus en région parisienne.",
     volet: "portrait",
     kind: "portrait",
     author: "La rédaction",
@@ -708,7 +708,7 @@ export const PODCASTS = [
     date: "2026-07-23",
     guests: "Avec des recruteurs et des candidats des deux rives",
     body: [
-      P(`Métiers en tension, reconnaissance des diplômes, travail à distance : comment circulent — ou pas — les compétences entre les continents.`),
+      P(`Métiers en tension, reconnaissance des diplômes, travail à distance : comment circulent - ou pas - les compétences entre les continents.`),
     ],
   },
 ];
@@ -799,5 +799,5 @@ export function eventRange(item) {
     return s.toLocaleDateString("fr-FR", { ...opts, year: "numeric" });
   }
   const e = new Date(item.eventEnd);
-  return `${s.toLocaleDateString("fr-FR", opts)} – ${e.toLocaleDateString("fr-FR", { ...opts, year: "numeric" })}`;
+  return `${s.toLocaleDateString("fr-FR", opts)} - ${e.toLocaleDateString("fr-FR", { ...opts, year: "numeric" })}`;
 }

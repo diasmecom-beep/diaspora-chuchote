@@ -1,8 +1,11 @@
 import "./globals.css";
 import { Source_Serif_4, Archivo } from "next/font/google";
+import { Suspense } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { Header } from "./components/Header";
 import { Footer } from "./components/Footer";
 import { BackToTop } from "./components/BackToTop";
+import { Track } from "./components/Track";
 
 const serif = Source_Serif_4({
   subsets: ["latin"],
@@ -24,8 +27,8 @@ const SITE = "https://diaspora-chuchote.vercel.app";
 export const metadata = {
   metadataBase: new URL(SITE),
   title: {
-    default: "La Diaspora Chuchote — Le média qui vous parle et parle de vous",
-    template: "%s — La Diaspora Chuchote",
+    default: "La Diaspora Chuchote - Le média qui vous parle et parle de vous",
+    template: "%s - La Diaspora Chuchote",
   },
   keywords: ["diaspora africaine", "afrodescendants", "Caraïbes", "Afrique", "actualité", "information"],
   description:
@@ -54,6 +57,10 @@ export default function RootLayout({ children }) {
         <main id="contenu">{children}</main>
         <Footer />
         <BackToTop />
+        <Suspense fallback={null}>
+          <Track />
+        </Suspense>
+        <Analytics />
       </body>
     </html>
   );

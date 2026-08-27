@@ -11,10 +11,10 @@ export const metadata = {
 
 const EDITEUR = {
   nom: "La Diaspora Chuchote",
-  adresse: "Adresse de l'éditeur — à compléter",
-  siret: "SIRET — à compléter",
-  tva: "TVA intracommunautaire — à compléter",
-  email: "regie@diaspora-chuchote.fr",
+  adresse: "Adresse de l'éditeur - à compléter",
+  siret: "SIRET - à compléter",
+  tva: "TVA intracommunautaire - à compléter",
+  email: "regie@ladiasporachuchote.com",
 };
 
 export default async function FacturePage({ params }) {
@@ -80,10 +80,10 @@ export default async function FacturePage({ params }) {
           <tbody>
             <tr className="border-b border-paper-rule">
               <td className="py-3 pr-2">
-                Espace publicitaire — {conf.name}
+                Espace publicitaire - {conf.name}
                 <span className="block text-ink-soft">
                   Diffusion du {c.start_date} au {c.end_date}
-                  {disc > 0 && <> · remise durée {Math.round(disc * 100)} %</>}
+                  {disc > 0 && <> . remise durée {Math.round(disc * 100)} %</>}
                 </span>
               </td>
               <td className="py-3 px-2 text-right tabular-nums">{c.weeks} sem.</td>
@@ -114,7 +114,7 @@ export default async function FacturePage({ params }) {
           Facture générée automatiquement après validation du visuel.
         </p>
         <p className="mt-1 font-sans text-[0.75rem] text-ink-faint">
-          Document type — les coordonnées de l'éditeur sont à compléter avant mise en production.
+          Document type - les coordonnées de l'éditeur sont à compléter avant mise en production.
         </p>
       </div>
     </div>

@@ -18,5 +18,5 @@ export function photo(slug) {
 export function creditLine(slug) {
   const p = photo(slug);
   if (!p) return null;
-  return `Photo : ${p.credit} · ${p.source} · ${p.license}`;
+  return `Photo : ${p.credit} . ${p.source} . ${p.license}`;
 }

@@ -1,5 +1,5 @@
 // Motif d'illustration génératif : arcs concentriques repris de l'onde du logo.
-// Déterministe (à partir d'une graine) — aucune image externe.
+// Déterministe (à partir d'une graine) - aucune image externe.
 
 function hash(str) {
   let h = 2166136261;

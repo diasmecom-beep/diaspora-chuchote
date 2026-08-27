@@ -21,19 +21,24 @@ export async function POST(request) {
     return new Response(`signature invalide: ${e.message}`, { status: 400 });
   }
 
-  if (event.type === "checkout.session.completed") {
+  if (event.type === "checkout.session.completed" && hasDB()) {
     const s = event.data.object;
-    const id = s.metadata?.campaign_id;
-    if (id && hasDB()) {
-      try {
+    const campaignId = s.metadata?.campaign_id;
+    const agendaId = s.metadata?.agenda_id;
+    try {
+      if (campaignId) {
         await sql()`
           update ad_campaigns
-          set status = 'pending_review',
-              stripe_payment_intent = ${s.payment_intent || null}
-          where id = ${id} and status in ('draft', 'pending_review')`;
-      } catch (e) {
-        console.error("[stripe/webhook]", e.message);
+          set status = 'pending_review', stripe_payment_intent = ${s.payment_intent || null}
+          where id = ${campaignId} and status in ('draft', 'pending_review')`;
+      } else if (agendaId) {
+        await sql()`
+          update agenda_submissions
+          set status = 'pending_review', stripe_payment_intent = ${s.payment_intent || null}
+          where id = ${agendaId} and status in ('draft', 'pending_review')`;
       }
+    } catch (e) {
+      console.error("[stripe/webhook]", e.message);
     }
   }
 

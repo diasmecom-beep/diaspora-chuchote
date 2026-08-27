@@ -62,6 +62,38 @@ export async function initSchema() {
       key text primary key,
       value int not null default 0
     )`;
+  await s`
+    create table if not exists agenda_submissions (
+      id text primary key,
+      created_at timestamptz not null default now(),
+      status text not null default 'draft',
+      title text not null,
+      category text,
+      event_start date not null,
+      event_end date,
+      place text,
+      description text,
+      link text,
+      organizer_email text,
+      price_ttc int not null default 25,
+      stripe_session_id text,
+      stripe_payment_intent text,
+      invoice_number text,
+      review_note text
+    )`;
+  await s`
+    create table if not exists pageviews (
+      id bigserial primary key,
+      ts timestamptz not null default now(),
+      path text not null,
+      kind text,
+      slug text,
+      ref_host text,
+      country text,
+      device text
+    )`;
+  await s`create index if not exists pageviews_ts_idx on pageviews (ts)`;
+  await s`create index if not exists pageviews_path_idx on pageviews (path)`;
 }
 
 export async function nextInvoiceNumber() {
@@ -93,6 +125,26 @@ export async function getCampaign(id) {
   if (!hasDB()) return null;
   const rows = await sql()`select * from ad_campaigns where id = ${id} limit 1`;
   return rows[0] || null;
+}
+
+export async function getAgendaSubmission(id) {
+  if (!hasDB()) return null;
+  const rows = await sql()`select * from agenda_submissions where id = ${id} limit 1`;
+  return rows[0] || null;
+}
+
+// Événements publiés par le public, validés, encore à venir.
+export async function publishedAgenda() {
+  if (!hasDB()) return [];
+  try {
+    return await sql()`
+      select * from agenda_submissions
+      where status = 'published' and (event_end >= now() or event_start >= now())
+      order by event_start asc limit 50`;
+  } catch (e) {
+    console.error("publishedAgenda:", e.message);
+    return [];
+  }
 }
 
 export function shortId(prefix = "c") {
