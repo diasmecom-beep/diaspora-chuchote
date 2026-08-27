@@ -1,7 +1,7 @@
-// Veille éditoriale sur les diasporas africaines et afrodescendantes (Afrique, Caraïbes,
-// Amériques, Europe) et le continent. Chaque article de veille cite ses sources (champ
-// `sources`) : c'est une synthèse rédigée par la rédaction, qui ne reproduit pas les
-// articles d'origine. À terme, ce contenu viendra d'un CMS.
+// Contenu éditorial sur les diasporas africaines et afrodescendantes (Afrique, Caraïbes,
+// Amériques, Europe) et le continent. Chaque synthèse cite ses sources (champ `sources`) :
+// elle est rédigée par la rédaction et ne reproduit pas les articles d'origine.
+// À terme, ce contenu viendra d'un CMS.
 
 const P = (s) => s.trim();
 
@@ -13,9 +13,9 @@ export const ARTICLES = [
     standfirst:
       "Trois ans après la mort de l'adolescent tué à Nanterre lors d'un contrôle routier, la procédure connaît un nouveau rebondissement. Le débat sur les violences policières et leur traitement judiciaire reste vif.",
     volet: "societe",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Société",
+    role: "Société",
     date: "2026-08-26",
     reading: 5,
     featured: "top",
@@ -38,9 +38,9 @@ export const ARTICLES = [
     standfirst:
       "Accusations de sélection truquée, démissions de jurés, propos humiliants d'un dirigeant : l'édition 2025 restera l'une des plus contestées. L'Ivoirienne Olivia Yacé, 4e, a renoncé à son titre continental.",
     volet: "culture",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Culture",
+    role: "Culture",
     date: "2026-08-24",
     reading: 4,
     featured: "top",
@@ -63,9 +63,9 @@ export const ARTICLES = [
     standfirst:
       "La tempête de catégorie 5 qui a frappé la Jamaïque, Haïti et Cuba fin octobre 2025 a touché près de six millions de personnes. La reconstruction patine, faute de financement.",
     volet: "societe",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Société",
+    role: "Société",
     date: "2026-08-22",
     reading: 4,
     tags: ["Caraïbes", "Catastrophe climatique", "Haïti"],
@@ -86,9 +86,9 @@ export const ARTICLES = [
     standfirst:
       "Ouverte en 2025 pour dix ans, la nouvelle Décennie internationale a pour thème « considération, justice et développement ». L'Union africaine a fait de 2025 son « année des réparations ».",
     volet: "politique",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Politique",
+    role: "Politique",
     date: "2026-08-20",
     reading: 5,
     tags: ["ONU", "Réparations", "Afrodescendants"],
@@ -109,9 +109,9 @@ export const ARTICLES = [
     standfirst:
       "Le Brésil compte à lui seul quelque 105 millions de personnes se déclarant noires ou métisses. Ailleurs, l'absence de données raciales freine encore les politiques de lutte contre les inégalités.",
     volet: "societe",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Société",
+    role: "Société",
     date: "2026-08-18",
     reading: 4,
     tags: ["Amérique latine", "Brésil", "Données"],
@@ -132,9 +132,9 @@ export const ARTICLES = [
     standfirst:
       "La première édition se tient le 3 septembre 2026 aux Folies Bergère, à Paris. Cent personnalités de 35 pays y seront distinguées — entrepreneurs, chercheurs, artistes, dirigeants.",
     volet: "culture",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Culture",
+    role: "Culture",
     date: "2026-08-16",
     reading: 3,
     tags: ["Diaspora", "Distinctions", "Paris"],
@@ -156,9 +156,9 @@ export const ARTICLES = [
     standfirst:
       "Porté par le système de paiement panafricain PAPSS et la baisse des barrières douanières, l'échange intra-continental progresse de 10 % sur un an, selon Afreximbank.",
     volet: "economie",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Économie",
+    role: "Économie",
     date: "2026-08-25",
     reading: 4,
     featured: "lead",
@@ -181,9 +181,9 @@ export const ARTICLES = [
     standfirst:
       "La Banque africaine de développement table sur une croissance de 4,2 % cette année, en léger repli, avant un rebond à 4,4 % en 2027. La transformation locale prend le pas sur l'extraction.",
     volet: "economie",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Économie",
+    role: "Économie",
     date: "2026-08-24",
     reading: 5,
     featured: "top",
@@ -205,9 +205,9 @@ export const ARTICLES = [
     standfirst:
       "L'emprunt obligataire patriotique a été ouvert à la souscription du 6 mai au 6 juin 2026, à partir de 10 000 FCFA, avec des rendements de 6,75 % à 6,85 %.",
     volet: "economie",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Économie",
+    role: "Économie",
     date: "2026-08-22",
     reading: 4,
     featured: "top",
@@ -231,9 +231,9 @@ export const ARTICLES = [
     standfirst:
       "Envoyer 200 euros vers l'Afrique subsaharienne coûtait en moyenne 8,46 % au troisième trimestre 2025, selon la Banque mondiale. Les services spécialisés diaspora cassent les prix sur certains corridors.",
     volet: "economie",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Économie",
+    role: "Économie",
     date: "2026-08-20",
     reading: 5,
     featured: "brief",
@@ -256,9 +256,9 @@ export const ARTICLES = [
     standfirst:
       "Banques et plateformes se disputent l'épargne des Africains de l'étranger. UBA a lancé en février une offre dédiée ; le salon SIIMEA 2026 confirme des attentes plus exigeantes.",
     volet: "economie",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Économie",
+    role: "Économie",
     date: "2026-08-18",
     reading: 5,
     featured: "top",
@@ -281,9 +281,9 @@ export const ARTICLES = [
     standfirst:
       "Le 9 avril 2026, le Conseil économique, social et environnemental a ouvert ses portes aux entrepreneurs des diasporas francophones. Un signal, après des années de travail des réseaux.",
     volet: "economie",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Économie",
+    role: "Économie",
     date: "2026-08-14",
     reading: 4,
     tags: ["Entrepreneuriat", "Réseaux", "France"],
@@ -307,9 +307,9 @@ export const ARTICLES = [
     standfirst:
       "Santé, informatique, ingénierie, logistique : 72 % des employeurs européens peinent à recruter. La Commission européenne met en place un « Talent Pool » pour connecter employeurs et candidats hors UE.",
     volet: "emploi",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Emploi",
+    role: "Emploi",
     date: "2026-08-26",
     reading: 5,
     featured: "top",
@@ -332,9 +332,9 @@ export const ARTICLES = [
     standfirst:
       "Infirmiers et aides-soignants figurent en tête des besoins hospitaliers. Des agences spécialisées structurent des filières de recrutement entre l'Afrique de l'Ouest et l'Europe.",
     volet: "emploi",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Emploi",
+    role: "Emploi",
     date: "2026-08-19",
     reading: 4,
     tags: ["Santé", "Recrutement", "Belgique"],
@@ -356,9 +356,9 @@ export const ARTICLES = [
     standfirst:
       "Le continent vit un paradoxe : un chômage élevé coexiste avec une pénurie de compétences en informatique, santé, finance et logistique. La formation devient le principal goulot d'étranglement.",
     volet: "emploi",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Emploi",
+    role: "Emploi",
     date: "2026-08-12",
     reading: 4,
     tags: ["Compétences", "Numérique", "Formation"],
@@ -381,9 +381,9 @@ export const ARTICLES = [
     standfirst:
       "Depuis le 1er août 2026, le montant minimum grimpe de 615 à 877,50 € mensuels, soit 10 530 € sur l'année. S'y ajoute, depuis janvier, un examen civique et un niveau A2 en français pour la carte pluriannuelle.",
     volet: "societe",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Société",
+    role: "Société",
     date: "2026-08-27",
     reading: 5,
     featured: "top",
@@ -407,9 +407,9 @@ export const ARTICLES = [
     standfirst:
       "La majorité des immigrants francophones qui s'installent hors Québec viennent d'Afrique. Ottawa a dépassé sa cible en 2025 et structure un guichet de services pré-arrivée sur le continent.",
     volet: "societe",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Société",
+    role: "Société",
     date: "2026-08-21",
     reading: 5,
     featured: "top",
@@ -434,9 +434,9 @@ export const ARTICLES = [
     standfirst:
       "Aux scrutins des 15 et 22 mars, la diaspora congolaise comptait déjà plus d'une trentaine d'élus en France. Emmanuel Macron dit vouloir « mobiliser nos diasporas encore davantage ».",
     volet: "politique",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Politique",
+    role: "Politique",
     date: "2026-08-16",
     reading: 4,
     tags: ["Élections", "Représentation", "France"],
@@ -457,9 +457,9 @@ export const ARTICLES = [
     standfirst:
       "Signé le 6 août 2026 entre chambres de commerce, l'accord s'inscrit dans la première Stratégie du Canada pour l'Afrique, dont Ottawa a marqué le premier anniversaire en mars.",
     volet: "politique",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Politique",
+    role: "Politique",
     date: "2026-08-11",
     reading: 4,
     tags: ["Canada", "Commerce", "Côte d'Ivoire"],
@@ -483,9 +483,9 @@ export const ARTICLES = [
     standfirst:
       "La fintech reste le secteur le plus actif, avec 20 opérations sur 59. L'écosystème demeure concentré, mais des fonds dédiés à l'amorçage francophone se mettent en place.",
     volet: "innovation",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Innovation",
+    role: "Innovation",
     date: "2026-08-13",
     reading: 4,
     tags: ["Start-up", "Fintech", "Financement"],
@@ -509,9 +509,9 @@ export const ARTICLES = [
     standfirst:
       "Du Village des Arts Africains de Toulouse aux panoramas de cinéma parisiens, la scène afro-descendante s'affirme, entre mémoire coloniale, traditions orales et succès mondiaux.",
     volet: "culture",
-    kind: "veille",
+    kind: "info",
     author: "La rédaction",
-    role: "Veille · Culture",
+    role: "Culture",
     date: "2026-08-23",
     reading: 3,
     tags: ["Arts", "Cinéma", "Festivals"],
@@ -773,8 +773,8 @@ export function featured(kind) {
   return ARTICLES.filter((a) => a.featured === kind).sort(sortByDate);
 }
 
-export function veille(n = 20) {
-  return ARTICLES.filter((a) => a.kind === "veille").sort(sortByDate).slice(0, n);
+export function syntheses(n = 20) {
+  return ARTICLES.filter((a) => a.kind === "info").sort(sortByDate).slice(0, n);
 }
 
 export function sortByDate(a, b) {

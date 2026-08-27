@@ -6,7 +6,7 @@ import { NewsletterCTA } from "./components/NewsletterCTA";
 import {
   featured,
   latest,
-  veille,
+  syntheses,
   articlesByVolet,
   PODCASTS,
   VIDEOS,
@@ -43,7 +43,7 @@ function VoletColumn({ slug, name }) {
           <li key={a.slug} className="group py-3 first:pt-0">
             <Link href={`/article/${a.slug}`} className="block">
               <p className="font-sans text-[0.68rem] uppercase tracking-[0.08em] text-ink-faint">
-                {formatDateShort(a.date)} · {a.role?.replace(/^Veille · /, "") || name}
+                {formatDateShort(a.date)} · {a.role || name}
               </p>
               <p className="mt-0.5 font-serif text-[1.02rem] font-semibold leading-snug group-hover:link-underline">
                 {a.title}
@@ -65,7 +65,7 @@ export default function Home() {
     .filter((a) => a.slug !== lead.slug && !tops.some((t) => t.slug === a.slug))
     .slice(0, 6);
   const fil = latest(8);
-  const veilleItems = veille(6);
+  const essentiel = syntheses(6);
   const agenda = articlesByVolet("agenda").slice(0, 3);
 
   return (
@@ -126,12 +126,12 @@ export default function Home() {
         )}
       </section>
 
-      {/* La veille */}
+      {/* L'essentiel */}
       <section className="border-y border-paper-rule bg-paper-warm/60">
         <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-          <RuleHead>La veille — l'essentiel, sourcé</RuleHead>
+          <RuleHead>L'essentiel de l'actualité</RuleHead>
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {veilleItems.map((a) => (
+            {essentiel.map((a) => (
               <MediumCard key={a.slug} a={a} />
             ))}
           </div>

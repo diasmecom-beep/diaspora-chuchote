@@ -15,7 +15,7 @@ export function Footer() {
             Le média qui vous parle et parle de vous.
           </p>
           <p className="mt-4 max-w-sm text-[0.9rem] text-paper/60">
-            Veille et information indépendantes sur les diasporas africaines et afrodescendantes, et sur le continent.
+            Information indépendante sur les diasporas africaines et afrodescendantes, et sur le continent.
           </p>
         </div>
 

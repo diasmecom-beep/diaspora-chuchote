@@ -11,9 +11,6 @@ function Kicker({ a }) {
   return (
     <div className="mb-2 flex items-center gap-2.5">
       <span className="eyebrow eyebrow-accent">{a.role || voletName(a.volet)}</span>
-      {a.sources?.length > 0 && (
-        <span className="eyebrow text-ink-faint">Sourcé</span>
-      )}
     </div>
   );
 }

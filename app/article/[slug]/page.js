@@ -44,12 +44,6 @@ export default function ArticlePage({ params }) {
             <Link href={`/${a.volet}`} className="hover:text-ink" style={{ color: "var(--accent-ink)" }}>
               {voletName(a.volet)}
             </Link>
-            {a.kind === "veille" && (
-              <>
-                <span>·</span>
-                <span>Veille sourcée</span>
-              </>
-            )}
           </nav>
 
           <h1 className="font-serif text-[clamp(1.9rem,4.4vw,2.9rem)] font-semibold leading-[1.08] tracking-[-0.015em]">

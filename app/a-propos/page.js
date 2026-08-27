@@ -3,7 +3,7 @@ import Link from "next/link";
 export const metadata = {
   title: "À propos",
   description:
-    "La Diaspora Chuchote : un média de veille et d'information indépendant pour les diasporas africaines et afrodescendantes, des Caraïbes aux Amériques et à l'Europe, et pour le continent.",
+    "La Diaspora Chuchote : un média d'information indépendant pour les diasporas africaines et afrodescendantes, des Caraïbes aux Amériques et à l'Europe, et pour le continent.",
 };
 
 export default function AProposPage() {
@@ -14,11 +14,11 @@ export default function AProposPage() {
 
       <div className="prose-article mt-8">
         <p>
-          La Diaspora Chuchote est un média d'information et de veille en français, consacré aux
-          diasporas africaines et aux communautés afrodescendantes — des Caraïbes aux Amériques et à
-          l'Europe — et à l'actualité du continent qui les concerne. Il est né d'une communauté
-          réunie sur les réseaux sociaux et se dote d'une plateforme qui lui appartient : page
-          d'accueil, archives, formats longs, son et vidéo.
+          La Diaspora Chuchote est un média d'information en français, consacré aux diasporas
+          africaines et aux communautés afrodescendantes — des Caraïbes aux Amériques et à l'Europe —
+          et à l'actualité du continent qui les concerne. Il est né d'une communauté réunie sur les
+          réseaux sociaux et se dote d'une plateforme qui lui appartient : page d'accueil, archives,
+          formats longs, son et vidéo.
         </p>
         <h2>Notre ligne</h2>
         <p>
@@ -27,12 +27,11 @@ export default function AProposPage() {
           opportunités économiques et aux ponts entre les deux rives : commerce, investissement,
           recrutement, événements.
         </p>
-        <h2>La veille</h2>
+        <h2>Nos synthèses</h2>
         <p>
-          Une partie de nos contenus est de la veille : des synthèses rédigées par la rédaction à
-          partir de sources identifiées, systématiquement citées en fin d'article. Nous ne
-          reproduisons pas les articles d'origine ; nous les recoupons, les mettons en contexte et
-          renvoyons vers eux.
+          Une partie de nos contenus prend la forme de synthèses rédigées par la rédaction à partir
+          de sources identifiées, systématiquement citées en fin d'article. Nous ne reproduisons pas
+          les articles d'origine ; nous les recoupons, les mettons en contexte et renvoyons vers eux.
         </p>
         <h2>Notre charte</h2>
         <p>
@@ -48,7 +47,7 @@ export default function AProposPage() {
         </p>
         <p className="text-ink-faint">
           Ce site est une maquette de démonstration. Les portraits illustratifs sont signalés comme
-          tels ; les articles de veille citent leurs sources.
+          tels ; les articles de synthèse citent leurs sources.
         </p>
       </div>
     </div>

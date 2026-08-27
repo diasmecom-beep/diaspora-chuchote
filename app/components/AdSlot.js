@@ -18,7 +18,7 @@ export async function AdSlot({ slot = "leaderboard", className = "" }) {
     href: c.click_url || "/regie",
   }));
 
-  const slides = paid.length > 0 ? paid : houseAds(slot).slice(0, 3);
+  const slides = paid.length > 0 ? paid : houseAds().slice(0, 3);
 
   return (
     <div className={className}>

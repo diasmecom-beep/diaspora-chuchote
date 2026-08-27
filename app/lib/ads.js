@@ -75,32 +75,34 @@ export function addWeeks(dateStr, weeks) {
 }
 
 // Publicités « maison » affichées quand aucune campagne payante n'occupe l'emplacement.
-export function houseAds(slot) {
-  const common = [
+export function houseAds() {
+  return [
     {
       id: "house-newsletter",
       house: true,
-      title: "Le brief de la diaspora, chaque matin",
-      text: "L'essentiel de l'actualité qui compte pour les diasporas africaines et afrodescendantes.",
+      title: "Le brief, chaque matin",
+      text: "L'actualité qui compte pour les diasporas africaines et afrodescendantes.",
       ctaLabel: "S'abonner à la newsletter",
       href: "/#newsletter",
+      imageUrl: "/ads/house-newsletter.jpg",
     },
     {
       id: "house-jri",
       house: true,
-      title: "Journalistes, JRI, photographes : rejoignez la rédaction",
-      text: "Nous ouvrons des piges et des collaborations régulières, partout où vit la diaspora.",
+      title: "JRI, journalistes, photographes : rejoignez la rédaction",
+      text: "Piges et collaborations régulières, partout où vivent les diasporas.",
       ctaLabel: "Déposer une candidature",
       href: "/rejoindre",
+      imageUrl: "/ads/house-jri.jpg",
     },
     {
       id: "house-regie",
       house: true,
       title: "Votre marque, ici",
-      text: "Réservez cet emplacement en ligne : période, format, durée, paiement et facture automatiques.",
+      text: "Réservez cet emplacement en ligne : format, durée, paiement et facture automatiques.",
       ctaLabel: "Réserver un espace",
       href: "/regie",
+      imageUrl: "/ads/house-regie.jpg",
     },
   ];
-  return common;
 }

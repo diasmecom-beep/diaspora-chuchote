@@ -24,36 +24,51 @@ export function AdSlider({ slides = [], slot = "leaderboard", ratio = "970 / 250
   const s = slides[i];
   const isExternal = /^https?:\/\//.test(s.href || "");
 
-  const Slide = (
-    <div className="flex h-full w-full items-center gap-5 px-5 py-4 sm:px-7">
-      {s.imageUrl ? (
-        <img
-          src={s.imageUrl}
-          alt={s.title || "Publicité"}
-          className="h-full w-full rounded-sm object-cover"
-        />
-      ) : (
-        <>
-          <div className="flex max-w-md flex-col justify-center">
-            <p className="font-serif text-[clamp(1.05rem,2.4vw,1.5rem)] font-semibold leading-snug text-ink">
-              {s.title}
-            </p>
-            {s.text && <p className="mt-1 text-[0.92rem] text-ink-soft">{s.text}</p>}
-            {s.ctaLabel && (
-              <span className="mt-2 inline-flex items-center gap-1.5 font-sans text-[0.75rem] font-bold uppercase tracking-[0.1em]" style={{ color: "var(--accent-ink)" }}>
-                {s.ctaLabel} <span aria-hidden="true">→</span>
-              </span>
-            )}
-          </div>
-          <svg viewBox="0 0 120 120" className="ml-auto hidden h-full w-auto shrink-0 opacity-[0.13] sm:block" aria-hidden="true">
-            {[24, 40, 56, 72, 88].map((r, k) => (
-              <circle key={k} cx="120" cy="60" r={r} fill="none" stroke="var(--accent)" strokeWidth={k === 0 ? 4 : 2} />
-            ))}
-          </svg>
-        </>
-      )}
-    </div>
-  );
+  // Annonceur payant avec visuel : image plein cadre.
+  // Publicité « maison » : image de fond + dégradé + texte lisible par-dessus.
+  let Slide;
+  if (s.imageUrl && !s.house) {
+    Slide = (
+      // eslint-disable-next-line @next/next/no-img-element
+      <img src={s.imageUrl} alt={s.title || "Publicité"} className="h-full w-full object-cover" />
+    );
+  } else if (s.imageUrl && s.house) {
+    Slide = (
+      <div className="relative h-full w-full">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={s.imageUrl} alt="" className="absolute inset-0 h-full w-full object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/70 to-ink/25" />
+        <div className="relative flex h-full max-w-lg flex-col justify-center gap-1 px-5 py-4 text-paper sm:px-7">
+          <p className="font-serif text-[clamp(1.05rem,2.4vw,1.5rem)] font-semibold leading-snug">{s.title}</p>
+          {s.text && <p className="text-[0.9rem] text-paper/80">{s.text}</p>}
+          {s.ctaLabel && (
+            <span className="mt-1 inline-flex items-center gap-1.5 font-sans text-[0.72rem] font-bold uppercase tracking-[0.1em] text-signal">
+              {s.ctaLabel} <span aria-hidden="true">→</span>
+            </span>
+          )}
+        </div>
+      </div>
+    );
+  } else {
+    Slide = (
+      <div className="flex h-full w-full items-center gap-5 px-5 py-4 sm:px-7">
+        <div className="flex max-w-md flex-col justify-center">
+          <p className="font-serif text-[clamp(1.05rem,2.4vw,1.5rem)] font-semibold leading-snug text-ink">{s.title}</p>
+          {s.text && <p className="mt-1 text-[0.92rem] text-ink-soft">{s.text}</p>}
+          {s.ctaLabel && (
+            <span className="mt-2 inline-flex items-center gap-1.5 font-sans text-[0.75rem] font-bold uppercase tracking-[0.1em]" style={{ color: "var(--accent-ink)" }}>
+              {s.ctaLabel} <span aria-hidden="true">→</span>
+            </span>
+          )}
+        </div>
+        <svg viewBox="0 0 120 120" className="ml-auto hidden h-full w-auto shrink-0 opacity-[0.13] sm:block" aria-hidden="true">
+          {[24, 40, 56, 72, 88].map((r, k) => (
+            <circle key={k} cx="120" cy="60" r={r} fill="none" stroke="var(--accent)" strokeWidth={k === 0 ? 4 : 2} />
+          ))}
+        </svg>
+      </div>
+    );
+  }
 
   return (
     <div

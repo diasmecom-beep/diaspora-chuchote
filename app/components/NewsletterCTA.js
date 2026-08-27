@@ -36,7 +36,7 @@ export function NewsletterCTA() {
               Le brief de la diaspora, chaque matin
             </h2>
             <p className="mt-3 max-w-xl text-ink-soft">
-              L'essentiel de la veille sur les diasporas africaines et afrodescendantes — société,
+              L'essentiel de l'actualité des diasporas africaines et afrodescendantes — société,
               économie, emploi, culture, controverses — en cinq minutes de lecture.
             </p>
           </div>

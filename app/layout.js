@@ -2,6 +2,7 @@ import "./globals.css";
 import { Source_Serif_4, Archivo } from "next/font/google";
 import { Header } from "./components/Header";
 import { Footer } from "./components/Footer";
+import { BackToTop } from "./components/BackToTop";
 
 const serif = Source_Serif_4({
   subsets: ["latin"],
@@ -26,9 +27,9 @@ export const metadata = {
     default: "La Diaspora Chuchote — Le média qui vous parle et parle de vous",
     template: "%s — La Diaspora Chuchote",
   },
-  keywords: ["diaspora africaine", "afrodescendants", "Caraïbes", "Afrique", "veille", "actualité"],
+  keywords: ["diaspora africaine", "afrodescendants", "Caraïbes", "Afrique", "actualité", "information"],
   description:
-    "Veille et information indépendantes sur les diasporas africaines et afrodescendantes, des Caraïbes aux Amériques et à l'Europe, et sur le continent : société, économie, emploi, politique, culture, sport, innovation.",
+    "Information indépendante sur les diasporas africaines et afrodescendantes, des Caraïbes aux Amériques et à l'Europe, et sur le continent : société, économie, emploi, politique, culture, sport, innovation.",
   openGraph: {
     type: "website",
     locale: "fr_FR",
@@ -52,6 +53,7 @@ export default function RootLayout({ children }) {
         <Header />
         <main id="contenu">{children}</main>
         <Footer />
+        <BackToTop />
       </body>
     </html>
   );
