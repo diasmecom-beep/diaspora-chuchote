@@ -1,0 +1,57 @@
+import "./globals.css";
+import { Source_Serif_4, Archivo } from "next/font/google";
+import { Header } from "./components/Header";
+import { Footer } from "./components/Footer";
+
+const serif = Source_Serif_4({
+  subsets: ["latin"],
+  display: "swap",
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-serif",
+});
+
+const sans = Archivo({
+  subsets: ["latin"],
+  display: "swap",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-sans",
+});
+
+const SITE = "https://diaspora-chuchote.vercel.app";
+
+export const metadata = {
+  metadataBase: new URL(SITE),
+  title: {
+    default: "La Diaspora Chuchote — Le média qui vous parle et parle de vous",
+    template: "%s — La Diaspora Chuchote",
+  },
+  description:
+    "Information indépendante des diasporas africaines et du continent, en français : société, économie, politique, culture, sport, innovation, portraits, agenda, podcast et vidéo.",
+  openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    siteName: "La Diaspora Chuchote",
+    title: "La Diaspora Chuchote",
+    description: "Le média qui vous parle et parle de vous.",
+  },
+  twitter: { card: "summary_large_image" },
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="fr" className={`${serif.variable} ${sans.variable}`}>
+      <body className="min-h-screen">
+        <a
+          href="#contenu"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-ink focus:px-3 focus:py-2 focus:text-paper"
+        >
+          Aller au contenu
+        </a>
+        <Header />
+        <main id="contenu">{children}</main>
+        <Footer />
+      </body>
+    </html>
+  );
+}
