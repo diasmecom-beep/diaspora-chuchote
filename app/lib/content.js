@@ -6,6 +6,78 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "haiti-operation-carrefour-gangs-decembre-2026",
+    title: "Haïti : police et soldats salvadoriens reprennent des infrastructures clés aux gangs à Carrefour",
+    standfirst:
+      "Début décembre, une opération conjointe a permis à la police haïtienne et au contingent salvadorien de reprendre une centrale électrique et le QG des garde-côtes dans cette commune contrôlée depuis trois ans par un gang. Les gains restent fragiles : les gangs tiennent toujours une grande partie de la capitale.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-10",
+    reading: 4,
+    tags: ["Haïti", "Sécurité", "Gangs", "Caraïbes"],
+    sources: [
+      { name: "Al Jazeera - « Salvadoran troops in Haiti seize critical infrastructure from gangs »", url: "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs" },
+      { name: "DH Les Sports+ (AFP) - « Haïti : nouvelle opération des autorités dans une localité contrôlée par les gangs »", url: "https://www.dhnet.be/dernieres-depeches/2026/12/03/haiti-nouvelle-operation-des-autorites-dans-une-localite-controlee-par-les-gangs-WDYGMVPJOFCNDI2NHY6UMSWR3M/" },
+      { name: "South China Morning Post - « Forces secure key base and power facility from gangs near Haiti's capital »", url: "https://www.scmp.com/news/world/americas/article/3376795/forces-secure-key-base-and-power-facility-gangs-near-haitis-capital" },
+    ],
+    body: [
+      P(`Début décembre, la police nationale haïtienne a mené, avec l'appui du contingent salvadorien déployé en Haïti, une opération dans la commune de Carrefour, à l'entrée sud de Port-au-Prince, contrôlée depuis trois ans par le gang Ti Bois. Les forces engagées ont repris le contrôle d'une centrale électrique et du quartier général des garde-côtes haïtiens, base Amiral-Killick, après avoir transporté par mer une partie des troupes salvadoriennes jusqu'au site.`),
+      P(`Le contingent salvadorien, fort d'environ 2 500 soldats arrivés fin octobre, opère en dehors de la Force de répression des gangs soutenue par l'ONU, mais vient renforcer la pression sur les groupes armés qui contrôlent une large partie de la capitale. Pendant l'opération, des membres du gang ont incendié un commissariat de Carrefour qui n'était plus occupé par les forces de l'ordre.`),
+      P(`La police haïtienne affirme qu'au moins 34 membres présumés de gangs ont été tués lors de ce raid, un bilan communiqué par les autorités qui n'a pas pu être vérifié de façon indépendante à ce stade. Malgré cette reprise de terrain, les groupes armés continueraient de contrôler environ 70 % de Port-au-Prince, selon plusieurs médias internationaux ayant couvert l'opération.`),
+      P(`Pour la diaspora haïtienne, très mobilisée depuis des années sur la question sécuritaire, ces opérations sont scrutées comme un indicateur fragile : chaque reprise de territoire est saluée, mais l'ampleur du contrôle encore exercé par les gangs rappelle que la stabilisation du pays reste loin d'être acquise.`),
+    ],
+  },
+  {
+    slug: "projet-demeter-depollution-chlordecone-martinique-2026",
+    title: "Chlordécone : les premiers essais de dépollution des sols présentés en Martinique",
+    standfirst:
+      "Des chercheurs du projet DéMETer ont présenté le 4 décembre, au Lamentin, leurs essais de phytoremédiation sur des parcelles contaminées par ce pesticide interdit depuis 1993 mais toujours présent dans les sols antillais.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-10",
+    reading: 4,
+    tags: ["Chlordécone", "Martinique", "Environnement", "Santé"],
+    sources: [
+      { name: "Outremers360 - « Dépollution des sols : les chercheurs du projet Demeter présentent leurs essais contre la chlordécone au Lamentin »", url: "https://outremers360.com/bassin-atlantique-appli/depollution-des-sols-les-chercheurs-du-projet-demeter-presentent-leurs-essais-contre-la-chlordecone-au-lamentin" },
+      { name: "ANR - Projet DéMETer (ANR-22-CHLD-0004)", url: "https://anr.fr/Projet-ANR-22-CHLD-0004" },
+      { name: "ANR - « Pollution par la chlordécone aux Antilles : six projets de recherche lauréats »", url: "https://anr.fr/fr/actus/details/news/appel-a-projets-sur-la-pollution-par-la-chlordecone-aux-antilles-six-projets-de-recherche-laureats/" },
+    ],
+    body: [
+      P(`Le vendredi 4 décembre, à l'ESAT de Pelletier au Lamentin, les chercheurs du projet DéMETer ont présenté à la population leurs premiers essais de phytoremédiation contre la pollution des sols à la chlordécone, un pesticide utilisé dans les bananeraies antillaises jusqu'à son interdiction en 1993. Les essais, menés sur des parcelles d'une centaine de mètres carrés, testent la capacité de certaines plantes à absorber ou dégrader la molécule présente dans le sol.`),
+      P(`Retenu en 2022 par l'Agence nationale de la recherche dans le cadre d'un appel à projets dédié à la pollution par la chlordécone aux Antilles, DéMETer vise à valider une méthode de remédiation des sols, y compris agricoles, qui puisse être déployée à plus grande échelle. Le projet entend aussi évaluer la possibilité de transférer cette approche, développée en Martinique, vers des contextes similaires, notamment la Guadeloupe.`),
+      P(`Ces travaux s'inscrivent dans le volet recherche du quatrième plan stratégique de lutte contre la pollution par la chlordécone (2021-2027), qui prévoit plusieurs projets consacrés à la dépollution des sols. La chlordécone, classée cancérogène possible, continue d'exposer une large partie des terres agricoles martiniquaises et guadeloupéennes, avec des conséquences sanitaires documentées, notamment un risque accru de cancer de la prostate.`),
+      P(`Pour les populations antillaises, qui réclament depuis des années des réponses concrètes à un scandale sanitaire et environnemental de plusieurs décennies, la présentation de résultats de terrain - même préliminaires - constitue une étape attendue, sans pour autant clore un dossier marqué par la lenteur des pouvoirs publics.`),
+    ],
+  },
+  {
+    slug: "loftyinc-capital-alpha-fund-60-millions-2026",
+    title: "Capital-risque africain : LoftyInc Capital boucle un fonds de plus de 60 millions de dollars",
+    standfirst:
+      "La société panafricaine, dont les premiers véhicules s'appuyaient sur un réseau de centaines d'investisseurs issus d'Afrique et de sa diaspora, a annoncé le 1er décembre la clôture de son fonds Alpha, destiné aux start-up en phase de croissance.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-10",
+    reading: 4,
+    tags: ["Capital-risque", "Startups", "Diaspora", "Investissement"],
+    sources: [
+      { name: "Weetracker - « LoftyInc Capital Closes Alpha Fund At Over $60 Million »", url: "https://weetracker.com/2026/12/01/loftyinc-capital-closes-alpha-fund-over-60-million/" },
+      { name: "Innovation Village - « LoftyInc Capital Closes Alpha Fund Above $60 Million To Back Africa's Next Wave Of High-Growth Start-Ups »", url: "https://innovation-village.com/loftyinc-capital-closes-alpha-fund-above-60-million-to-back-africas-next-wave-of-high-growth-start-ups/" },
+      { name: "AllAfrica - « LoftyInc Capital clôture un fonds de 60 millions de dollars destiné à soutenir les start-up africaines »", url: "https://fr.allafrica.com/stories/202612030576.html" },
+    ],
+    body: [
+      P(`La société de capital-risque panafricaine LoftyInc Capital a annoncé, le 1er décembre, la clôture finale de son fonds Alpha à plus de 60 millions de dollars. Ce quatrième véhicule de la société, créée en 2017 autour d'un premier réseau de plus de 250 investisseurs individuels d'Afrique et de sa diaspora, est le premier à s'appuyer sur un financement institutionnel de cette ampleur, avec 38 investisseurs au total, dont des institutions financières et des fonds souverains ou adossés à des États - comme le fonds ghanéen Ci Gaba, lui-même soutenu par des caisses de retraite publiques.`),
+      P(`Le fonds Alpha cible des start-up en phase « late-seed » à série A, avec un ticket moyen d'environ un million de dollars et 40 % du capital réservé à des investissements de suivi. LoftyInc annonce l'objectif d'accompagner au moins vingt entreprises d'ici 2029, dans des marchés déjà identifiés comme prioritaires : Nigeria, Égypte, Kenya, Afrique du Sud et Afrique francophone.`),
+      P(`Une partie de ce capital est déjà engagée : le fonds a investi dans une première série de jeunes entreprises technologiques, actives notamment en Égypte, au Maroc, en Tunisie, en Guinée, au Nigeria, au Kenya et en Afrique du Sud, dans des secteurs allant des paiements à la cybersécurité.`),
+      P(`Pour les réseaux d'investisseurs de la diaspora africaine, souvent sollicités en amont par les fonds panafricains avant l'arrivée de capitaux institutionnels plus importants, cette clôture illustre une trajectoire désormais classique : des tickets individuels modestes à l'origine, qui ouvrent la voie à des véhicules capables de lever plusieurs dizaines de millions de dollars auprès d'investisseurs institutionnels.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
