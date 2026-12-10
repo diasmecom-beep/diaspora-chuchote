@@ -6,6 +6,127 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "loi-usage-legal-armes-police-adoptee-2026",
+    title: "Usage des armes par la police : le Parlement adopte définitivement un texte contesté",
+    standfirst:
+      "Le Sénat a voté le 20 novembre une proposition de loi instaurant une présomption d'usage légal des armes par les policiers et gendarmes. L'OSCE et des associations s'inquiètent de ses effets sur les quartiers populaires.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-10",
+    reading: 4,
+    tags: ["Violences policières", "France", "Loi"],
+    sources: [
+      { name: "Public Sénat - « La proposition de loi instaurant une présomption de légitime défense pour les forces de l'ordre définitivement adoptée »", url: "https://www.publicsenat.fr/actualites/politique/la-proposition-de-loi-instaurant-une-presomption-de-legitime-defense-pour-les-forces-de-lordre-definitivement-adoptee-par-le-parlement-apres-le-vote-du-senat" },
+      { name: "Verfassungsblog - « French Police Weapons »", url: "https://verfassungsblog.de/french-police-weapons/" },
+      { name: "Politis - « Permis de tuer : comment la présomption de légitime défense fabrique l'impunité des policiers »", url: "https://www.politis.fr/articles/2026/07/permis-de-tuer-comment-la-presomption-de-legitime-defense-fabrique-limpunite-des-policiers/" },
+      { name: "Dalloz actualité - « Le Sénat étudie la loi sur la légitime défense »", url: "https://www.dalloz-actualite.fr/flash/senat-etudie-loi-sur-legitime-defense" },
+    ],
+    body: [
+      P(`Le 20 novembre 2026, le Sénat a adopté par 205 voix contre 110 une proposition de loi instaurant une « présomption d'usage légal des armes » par les policiers et gendarmes, dans les mêmes termes que l'Assemblée nationale, qui l'avait votée en juillet (313 voix contre 199). Le texte, définitivement adopté, avait d'abord été présenté comme une « présomption de légitime défense » avant d'être réécrit par le gouvernement. Selon l'analyse du Sénat, cette présomption reste « simple » - elle peut être renversée devant un juge - et ne modifie pas le régime de la légitime défense prévu par le code pénal.`),
+      P(`Le texte a suscité une opposition vive jusqu'au terme du processus parlementaire. La Ligue des droits de l'homme l'a qualifié de « permis de tuer », et Amnesty International a manifesté contre son adoption à Paris. Dans un avis daté du 5 novembre, l'Organisation pour la sécurité et la coopération en Europe (OSCE) a estimé que cette réforme pourrait compromettre la conduite d'enquêtes efficaces sur les tirs des forces de l'ordre.`),
+      P(`Au cœur des critiques : la composition des personnes concernées par les interventions policières mortelles. Plusieurs analyses, reprises par l'OSCE, relèvent une surreprésentation des personnes immigrées et de leurs descendants parmi les victimes de ces interventions, dans un contexte déjà marqué par des dossiers sensibles comme celui de la mort de Nahel Merzouk à Nanterre.`),
+      P(`Pour les associations de défense des droits, la nouvelle présomption, même qualifiée de « simple », risque de peser sur l'issue des procédures judiciaires visant des policiers, dans des affaires où la charge de la preuve devient plus difficile à renverser pour les familles des victimes.`),
+    ],
+  },
+  {
+    slug: "proces-zecler-policiers-condamnes-racisme-2026",
+    title: "Affaire Zecler : trois policiers condamnés, le caractère raciste de l'agression retenu",
+    standfirst:
+      "Six ans après l'agression du producteur de musique Michel Zecler, le tribunal de Paris a condamné le 20 novembre trois policiers à des peines de prison, en retenant pour la première fois la circonstance aggravante de racisme.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-10",
+    reading: 4,
+    tags: ["Violences policières", "Justice", "Racisme"],
+    sources: [
+      { name: "Al Jazeera - « Three French police officers sentenced over racist assault on Black man »", url: "https://www.aljazeera.com/news/2026/11/21/three-french-police-officers-sentenced-over-racist-assault-on-black-man" },
+      { name: "Euronews - « Procès Zecler : les trois policiers condamnés à de la prison ferme »", url: "https://fr.euronews.com/2026/11/21/proces-zecler-les-trois-policiers-condamnes-a-de-la-prison-ferme" },
+      { name: "DH Les Sports+ - « Au procès Zecler, le racisme retenu, prison ferme pour trois policiers »", url: "https://www.dhnet.be/dernieres-depeches/2026/11/20/au-proces-zecler-le-racisme-retenu-prison-ferme-pour-trois-policiers-XHLR74XURFD7LBNLNG4455TLNE/" },
+    ],
+    body: [
+      P(`Le tribunal correctionnel de Paris a condamné, le 20 novembre 2026, trois policiers à des peines de prison, dont une partie ferme, pour l'agression du producteur de musique Michel Zecler, survenue en novembre 2020 dans son studio parisien. Les trois hommes ont été reconnus coupables de violences volontaires aggravées et de faux en écriture publique ; l'un d'eux a également été condamné pour violation de domicile.`),
+      P(`Fait nouveau par rapport aux étapes précédentes de la procédure : le tribunal a retenu le caractère raciste de l'agression comme circonstance aggravante, alors qu'une précédente décision des juges d'instruction avait écarté cette qualification. Le procès s'était ouvert le 9 novembre, six ans après les faits qui avaient suscité une vive émotion après la diffusion des images de vidéosurveillance.`),
+      P(`À l'audience, les policiers avaient reconnu avoir porté des coups qu'ils ont eux-mêmes qualifiés d'illégitimes et présenté leurs excuses à Michel Zecler, tout en continuant à contester le caractère raciste des faits. Les condamnés disposent de dix jours pour faire appel de la décision.`),
+      P(`L'affaire Zecler avait été l'un des déclencheurs du débat sur la loi « sécurité globale » en 2020. Six ans plus tard, elle reste citée par les associations antiracistes comme un cas rare où la justice reconnaît explicitement le mobile raciste dans des violences policières.`),
+    ],
+  },
+  {
+    slug: "bad-initiative-diaspora-paris-2026",
+    title: "La Banque africaine de développement veut transformer les transferts de la diaspora en investissements",
+    standfirst:
+      "Réunie à Paris le 9 novembre en marge du Forum de Paris sur la paix, la BAD a présenté son « Initiative Diaspora », destinée à orienter une part des envois de fonds vers l'investissement productif plutôt que la seule consommation des ménages.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-10",
+    reading: 4,
+    tags: ["Diaspora", "Transferts d'argent", "BAD", "Investissement"],
+    sources: [
+      { name: "AllAfrica - « BAD - Initiative « Engagement avec la diaspora » pour le développement du continent »", url: "https://fr.allafrica.com/stories/202611230004.html" },
+      { name: "Fraternité Matin - « Paris : La BAD présente son Initiative « Engagement avec la diaspora » pour accélérer la transformation du continent »", url: "https://www.fratmat.info/article/2645639/economie/paris-la-bad-presente-son-initiative-engagement-avec-la-diaspora-pour-accelerer-la-transformation-du-continent" },
+      { name: "Africa24TV - « Afrique : la BAD parie sur la diaspora après des transferts records de 104,8 milliards USD en 2024 »", url: "https://africa24tv.com/?p=213612" },
+    ],
+    body: [
+      P(`Le 9 novembre 2026, aux Salons Hoche à Paris, la Banque africaine de développement (BAD) a présenté son « Initiative Diaspora », en marge du Forum de Paris sur la paix. Portée par le président de l'institution, Sidi Ould Tah, devant des décideurs publics, investisseurs, entrepreneurs et représentants de la diaspora, cette initiative vise à transformer une part des transferts de fonds, aujourd'hui majoritairement consacrés aux dépenses des ménages, en investissements productifs, en soutien à l'entrepreneuriat et en transferts de compétences vers le continent.`),
+      P(`La BAD avance un chiffre pour justifier l'ambition : les transferts de la diaspora vers l'Afrique auraient atteint 104,8 milliards de dollars en 2024, contre 11,4 milliards en 2000 - une progression que l'institution juge sous-exploitée pour financer durablement le développement du continent.`),
+      P(`L'initiative s'inscrit dans la continuité de « l'Appel de Brazzaville », lancé lors des Assemblées annuelles 2026 de la BAD, et entend marquer un passage de l'engagement de principe à des mécanismes concrets - sans que les modalités précises (véhicules d'investissement, garanties, fiscalité) aient encore été détaillées publiquement à ce stade.`),
+      P(`Pour les associations de la diaspora, cette annonce rejoint une demande ancienne : être traitées comme des partenaires d'investissement plutôt que comme une source de recettes captives. Les prochaines étapes, non encore précisées, diront si l'initiative se traduit par des produits financiers concrets.`),
+    ],
+  },
+  {
+    slug: "semaine-zlecaf-abidjan-2026",
+    title: "Abidjan accueille sa première Semaine de la ZLECAf",
+    standfirst:
+      "Du 30 novembre au 6 décembre, la Côte d'Ivoire a organisé une semaine dédiée au commerce continental, pour inciter ses entreprises à se positionner sur le marché unique africain.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-10",
+    reading: 3,
+    tags: ["ZLECAf", "Côte d'Ivoire", "Commerce"],
+    sources: [
+      { name: "AIP - « La Semaine de la ZLECAf prévue du 30 novembre au 6 décembre 2026 à Abidjan »", url: "https://www.aip.ci/cote-divoire-aip-la-semaine-de-la-zlecaf-prevue-du-30-novembre-au-6-decembre-2026-a-abidjan/" },
+      { name: "Alwihda Info - « ZLECAf : Abidjan lance sa première Semaine dédiée au commerce continental »", url: "https://www.alwihdainfo.com/zlecaf-abidjan-lance-sa-premiere-semaine-dediee-au-commerce-continental/" },
+      { name: "AIP - « Semaine de la ZLECAf : le gouvernement appelle les entreprises ivoiriennes à conquérir le marché africain »", url: "https://www.aip.ci/aip-semaine-de-la-zlecaf-le-gouvernement-appelle-les-entreprises-ivoiriennes-a-conquerir-le-marche-africain/" },
+    ],
+    body: [
+      P(`Annoncée le 24 novembre par le Comité national de la Zone de libre-échange continentale africaine (CN-ZLECAf), la première Semaine de la ZLECAf s'est tenue du 30 novembre au 6 décembre 2026 au Sofitel Abidjan Hôtel Ivoire. Les travaux en présentiel, concentrés sur les trois premiers jours, ont associé une conférence inaugurale intitulée « À la conquête du marché de la ZLECAf : opportunités et défis », des ateliers sur les régimes commerciaux et une cérémonie de distinction d'acteurs économiques.`),
+      P(`À l'ouverture, le ministre ivoirien du Commerce, de l'Industrie et de l'Artisanat a appelé les entreprises du pays à renforcer leur compétitivité pour se positionner sur le marché continental, alors que le Parlement ivoirien a ratifié en 2026 l'ordonnance organisant le démantèlement tarifaire des produits non sensibles prévu par l'accord.`),
+      P(`Le CN-ZLECAf a profité de l'événement pour dresser un bilan de la période 2020-2025 : plus de 8,26 millions de personnes sensibilisées par des campagnes médiatiques, 8 675 parties prenantes formées et 2 072 acteurs du secteur privé accompagnés dans leurs démarches d'exportation. La semaine s'est tenue en parallèle d'un autre rendez-vous, Africa Trade Connect 2026, organisé du 3 au 5 décembre dans la même ville.`),
+      P(`Pour les diasporas africaines d'Europe et d'Amérique du Nord, souvent sollicitées comme relais commerciaux ou investisseurs, ce type de rendez-vous reste un indicateur à suivre : la ZLECAf ne peut tenir ses promesses de marché unique de 1,3 milliard de consommateurs que si les entreprises locales, categories de PME en tête, parviennent à en exploiter concrètement les règles.`),
+    ],
+  },
+  {
+    slug: "enic-naric-diplomes-sante-etrangers-2026",
+    title: "Diplômes de santé obtenus à l'étranger : une nouvelle évaluation disponible en France",
+    standfirst:
+      "Depuis septembre 2026, le centre ENIC-NARIC France évalue aussi les diplômes étrangers des professions réglementées de santé - médecine, pharmacie, soins infirmiers, sage-femme. Cette évaluation ne vaut toutefois pas autorisation d'exercer.",
+    volet: "emploi",
+    kind: "info",
+    author: "La rédaction",
+    role: "Emploi",
+    date: "2026-12-10",
+    reading: 3,
+    tags: ["Reconnaissance des diplômes", "Santé", "France"],
+    sources: [
+      { name: "France Éducation international - « Le centre ENIC-NARIC France fait évoluer sa procédure concernant les professions réglementées »", url: "https://france-education-international.fr/actualites/lettre-fei/2026-09/le-centre-enic-naric-france-fait-evoluer-sa-procedure-concernant-les-professions-reglementees" },
+      { name: "DREETS PACA - « Reconnaissance des qualifications européennes »", url: "https://paca.dreets.gouv.fr/Reconnaissance-des-qualifications-Europeennes" },
+      { name: "Sénat - Question écrite n° de Mme Nadia Sollogoub sur la reconnaissance des diplômes de santé étrangers", url: "https://www.senat.fr/questions/base/2025/qSEQ251106539.html" },
+    ],
+    body: [
+      P(`Depuis septembre 2026, le centre ENIC-NARIC France, chargé de l'évaluation académique des diplômes étrangers, a élargi sa procédure aux diplômes des professions réglementées de santé : médecine, pharmacie, soins infirmiers ou encore profession de sage-femme. Les titulaires de ces diplômes peuvent désormais solliciter une évaluation académique dans les mêmes conditions que pour les autres diplômes étrangers.`),
+      P(`Cette évaluation situe le diplôme dans les cadres de qualification nationaux et européens, mais le centre le précise explicitement : elle ne constitue en rien une autorisation d'exercer la profession réglementée concernée. Pour exercer en France, les titulaires de diplômes obtenus hors Union européenne doivent engager une procédure distincte d'autorisation, régie par des règles spécifiques à chaque profession de santé.`),
+      P(`Au Sénat, une question écrite a amené le ministère chargé de la Santé à indiquer, en juin 2026, qu'une étude comparative des procédures d'entrée et d'autorisation d'exercice pour les professions médicales et non médicales, s'agissant des diplômes obtenus hors Union européenne, avait été engagée.`),
+      P(`Le sujet concerne directement une partie des diasporas africaines et caribéennes installées en France : nombre de soignants formés hors Union européenne continuent de se heurter à des procédures longues et à une reconnaissance partielle de leurs qualifications, alors même que les métiers du soin figurent parmi les secteurs en tension identifiés par les pouvoirs publics.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
