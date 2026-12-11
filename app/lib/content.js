@@ -6,6 +6,125 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  // ─────────────────────  BROUILLONS DU 11/12/2026 (MATIN)  ─────────────────────
+  {
+    slug: "esclavage-reparations-vote-assemblee-nationale-2026",
+    title: "Réparations de l'esclavage : l'Assemblée nationale adopte un texte sans voix contre",
+    standfirst:
+      "Le 3 décembre 2026, les députés ont voté la création d'un comité chargé d'évaluer les préjudices de la traite et de l'esclavage. Un texte loin d'ouvrir un droit à compensation financière, mais qui relance un débat que la droite dit vouloir clore.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-11",
+    reading: 4,
+    tags: ["Réparations", "Esclavage", "Assemblée nationale"],
+    sources: [
+      { name: "LCP - « Esclavage et traite négrière : les députés font un premier pas vers une réparation »", url: "https://lcp.fr/actualites/esclavage-et-traite-negriere-les-deputes-font-un-premier-pas-vers-une-reparation-445608" },
+      { name: "Outremers360 - « L'Assemblée nationale vote la proposition de loi visant à réparer les préjudices de l'esclavage »", url: "https://outremers360.com/bassin-atlantique-appli/lassemblee-nationale-vote-la-proposition-de-loi-visant-a-reparer-les-prejudices-de-lesclavage" },
+      { name: "Afrique sur 7 - « Réparations de l'esclavage : l'Assemblée nationale vote, l'Afrique et Haïti concernées »", url: "https://www.afrique-sur7.fr/reparations-esclavage-assemblee-nationale-afrique-haiti" },
+    ],
+    body: [
+      P(`Le 3 décembre 2026, l'Assemblée nationale a adopté en première lecture une proposition de loi « visant à la réparation des préjudices résultant de la traite et de l'esclavage », portée par le député Steevy Gustave. Selon LCP, le texte a recueilli 134 voix pour et 49 abstentions, aucune voix ne s'étant portée contre.`),
+      P(`Le texte prévoit la création d'un comité de personnalités qualifiées chargé d'évaluer les préjudices subis, avec, selon Afrique sur 7, deux volets de travail distincts : l'un consacré aux territoires d'outre-mer, l'autre à Haïti. Il ne crée toutefois aucun droit individuel à compensation et n'engage, à ce stade, aucun financement.`),
+      P(`Ce vote s'inscrit dans une séquence entamée en mai 2026 avec l'abrogation du Code noir, et fait écho à une résolution adoptée à l'ONU le 25 mars 2026, à l'initiative du Ghana, qualifiant la traite et l'esclavage racialisé des Africains de « crime contre l'humanité » - un texte soutenu par 123 États.`),
+      P(`Le texte doit désormais être examiné par le Sénat, où la droite et l'extrême droite ont déjà fait savoir qu'elles rejetaient toute logique de « repentance ». Pour les associations mémorielles, ce vote ne clôt rien : il ouvre, au mieux, une nouvelle étape d'un débat loin d'être tranché.`),
+    ],
+  },
+  {
+    slug: "om-nice-propos-racistes-velodrome-decembre-2026",
+    title: "Propos racistes au Vélodrome lors d'OM-Nice : deux hommes écartés, la LFP ouvre une procédure",
+    standfirst:
+      "Une vidéo tournée en tribune dimanche a relancé, à Marseille, le débat sur le racisme dans les stades. Les deux hommes identifiés ont été écartés par l'OGC Nice ; la commission de discipline de la Ligue devait se saisir du dossier dès le 9 décembre.",
+    volet: "sport",
+    kind: "info",
+    author: "La rédaction",
+    role: "Sport",
+    date: "2026-12-11",
+    reading: 4,
+    tags: ["Racisme", "Football", "Ligue 1"],
+    sources: [
+      { name: "Maxifoot - « OM-Nice : des propos racistes d'un salarié niçois provoquent un tollé »", url: "https://www.maxifoot.fr/football/article-66785.htm" },
+      { name: "Foot01 - « Racisme au Vélodrome : Nice annonce une décision radicale »", url: "https://www.foot01.com/nice/racisme-au-velodrome-nice-annonce-une-decision-radicale" },
+      { name: "Dailymercato - « OM-Nice : vidéo raciste au Vélodrome, Braquet et Vallauri écartés, commission LFP saisie »", url: "https://www.dailymercato.com/news/om-nice-video-raciste-velodrome-braquet-vallauri-ecartes-commission-lfp" },
+    ],
+    body: [
+      P(`Dimanche 6 décembre 2026, en marge de la rencontre de Ligue 1 entre l'Olympique de Marseille et l'OGC Nice au stade Vélodrome, une vidéo tournée en tribune a capté deux hommes tenant des propos à caractère raciste, notamment « ça sent le sarrasin ». Diffusée sur les réseaux sociaux, elle a rapidement suscité un tollé.`),
+      P(`Selon la presse sportive, les deux hommes identifiés sont Frédéric Braquet, référent supporters salarié de l'OGC Nice, et Patrick Vallauri, dirigeant d'une société de sécurité prestataire du club. Entendus par les enquêteurs, ils auraient expliqué qu'il s'agissait selon eux d'« humour » ; ils restent présumés innocents dans le cadre de la procédure pénale en cours.`),
+      P(`L'OM a dénoncé des propos « à caractère manifestement raciste » et saisi la police ; son président Stéphane Richard a réclamé des sanctions fermes. L'OGC Nice a de son côté annoncé l'écartement des deux hommes de leurs fonctions. La commission de discipline de la Ligue de football professionnel devait se saisir du dossier dès le 9 décembre, en entendant l'ancien salarié et le club avant toute décision.`),
+      P(`L'épisode relance, une fois de plus, la question du traitement du racisme dans les stades français, récurrente depuis plusieurs saisons en Ligue 1. Au moment de la publication, ni l'issue de la procédure disciplinaire ni celle de l'enquête de police n'étaient connues.`),
+    ],
+  },
+  {
+    slug: "haiti-reouverture-hopital-general-port-au-prince",
+    title: "Haïti : l'hôpital général de Port-au-Prince rouvre après trois ans de fermeture",
+    standfirst:
+      "Fermé depuis février 2024 après avoir été attaqué et saccagé par des gangs, le principal hôpital public de la capitale haïtienne a rouvert début décembre, sous la protection des forces de sécurité.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-11",
+    reading: 4,
+    tags: ["Haïti", "Santé", "Gangs"],
+    sources: [
+      { name: "Africanews - « New extension of Haiti's main hospital opens in triumph against gangs »", url: "https://africanews.com/2026/12/03/new-extension-of-haitis-main-hospital-opens-in-triumph-against-gangs" },
+      { name: "DH Net - « Haïti : nouvelle opération des autorités dans une localité contrôlée par les gangs »", url: "https://www.dhnet.be/dernieres-depeches/2026/12/03/haiti-nouvelle-operation-des-autorites-dans-une-localite-controlee-par-les-gangs-WDYGMVPJOFCNDI2NHY6UMSWR3M/" },
+      { name: "Jamaica Gleaner - « New public hospital opens, major triumph over violent gangs »", url: "https://jamaica-gleaner.com/article/world-news/20261204/new-public-hospital-opens-major-triumph-over-violent-gangs" },
+    ],
+    body: [
+      P(`Le Premier ministre haïtien Alix Didier Fils-Aimé a présidé, mercredi 2 décembre 2026, la cérémonie de réouverture de l'Hôpital général de Port-au-Prince, le principal établissement public de santé de la capitale, fermé depuis février 2024 après avoir été attaqué et saccagé par des gangs armés.`),
+      P(`Selon la presse internationale, la reprise se fait par étapes, en commençant par les consultations externes ; les forces de police et l'armée étaient présentes lors de la cérémonie. Une première tentative de réouverture, fin 2024, avait été interrompue par de nouvelles violences, qui avaient coûté la vie à deux journalistes et un policier.`),
+      P(`M. Fils-Aimé a déclaré que « les forces de l'ordre reprennent le contrôle » du quartier, dans une allocution reprise par plusieurs médias. La situation sécuritaire reste toutefois très instable à Port-au-Prince, où les affrontements entre groupes armés et forces de sécurité se poursuivent.`),
+      P(`Pour les habitants de la capitale, privés depuis près de trois ans d'accès à des soins hospitaliers de proximité, cette réouverture, même partielle, représente une avancée concrète - sans effacer la fragilité de la situation sanitaire et sécuritaire du pays.`),
+    ],
+  },
+  {
+    slug: "comesa-ide-36-milliards-2025-rapport-cnuced",
+    title: "Afrique de l'Est et australe : les investissements étrangers résistent, à 36 milliards de dollars en 2025",
+    standfirst:
+      "Selon un rapport de la CNUCED publié le 4 décembre, la zone COMESA a connu sa deuxième meilleure année d'investissements directs étrangers, portée surtout par cinq pays.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-11",
+    reading: 4,
+    tags: ["Investissement", "COMESA", "CNUCED"],
+    sources: [
+      { name: "CNUCED - « Afrique de l'Est et australe : les entrées d'investissement restent proches de niveaux historiques »", url: "https://unctad.org/fr/news/afrique-de-lest-et-australe-les-entrees-dinvestissement-restent-proches-de-niveaux-historiques" },
+      { name: "UNCTAD - « Eastern and Southern Africa: investment inflows remain near historic highs »", url: "https://unctad.org/news/eastern-and-southern-africa-investment-inflows-remain-near-historic-highs-digital-investor" },
+      { name: "CNUCED - « Rapport sur l'investissement dans le COMESA 2025 »", url: "https://unctad.org/fr/publication/rapport-sur-linvestissement-dans-le-comesa-2025-tendances-de-linvestissement-et" },
+    ],
+    body: [
+      P(`Le 4 décembre 2026, la Conférence des Nations unies sur le commerce et le développement (CNUCED) a publié, en coopération avec le secrétariat du Marché commun de l'Afrique orientale et australe (COMESA), son rapport annuel sur l'investissement dans la région. Les entrées d'investissements directs étrangers (IDE) y ont atteint 36 milliards de dollars en 2025, la deuxième meilleure année jamais enregistrée par le bloc régional.`),
+      P(`Ce montant reste toutefois inférieur de 46 % au niveau record de 2024 (65 milliards de dollars), qui avait été dopé par une opération exceptionnelle, la cession du projet égyptien Ras El-Hekma. Hors cet effet ponctuel, la CNUCED évalue à environ 13 % la progression des flux d'IDE vers la région en 2025.`),
+      P(`La zone a continué d'attirer plus de la moitié de l'ensemble des IDE à destination du continent africain. Les entrées ont progressé dans plus des deux tiers des 21 États membres du COMESA, mais restent concentrées : l'Égypte, l'Éthiopie, l'Ouganda, le Kenya et la République démocratique du Congo ont capté 77 % des flux régionaux.`),
+      P(`Pour les économies liées à la diaspora, ces chiffres dessinent un paysage contrasté : une résilience réelle des flux hors mégaprojets, mais une concentration géographique qui laisse encore de nombreux pays membres à la marge des grands mouvements de capitaux.`),
+    ],
+  },
+  {
+    slug: "siseb-2026-bruxelles-habitat-diaspora-senegalaise",
+    title: "À Bruxelles, un salon veut transformer l'épargne de la diaspora sénégalaise en logements",
+    standfirst:
+      "Les 11 et 12 décembre, le Salon de l'investissement Sénégal-Belgique réunit à Bruxelles émigrés, investisseurs et autorités autour d'un objectif : canaliser les transferts financiers vers des projets immobiliers au Sénégal.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-11",
+    reading: 3,
+    tags: ["Sénégal", "Diaspora", "Immobilier", "Belgique"],
+    sources: [
+      { name: "Le Soleil - « Salon de l'investissement Sénégal-Belgique : Dakar veut transformer les transferts de sa diaspora en investissements durables »", url: "https://lesoleil.sn/actualites/economie/salon-de-linvestissement-senegal-belgique-dakar-veut-transformer-les-transferts-de-sa-diaspora-en-investissements-durables/" },
+      { name: "AllAfrica - « Salon de l'investissement Sénégal-Belgique : Dakar veut transformer les transferts de sa diaspora en investissements durables »", url: "https://fr.allafrica.com/stories/202611260392.html" },
+    ],
+    body: [
+      P(`Les 11 et 12 décembre 2026, Bruxelles accueille la deuxième édition du Salon de l'investissement Sénégal-Belgique (Siseb), organisée par l'Observatoire des Sénégalais de la diaspora (OSD) avec l'appui de l'ambassade du Sénégal en Belgique et au Luxembourg.`),
+      P(`Cette édition est consacrée au thème « Habitat et investissement de la diaspora » : l'objectif affiché est de transformer une part des transferts financiers des Sénégalais établis en Belgique en projets immobiliers et productifs durables au pays, plutôt qu'en seule consommation courante.`),
+      P(`L'événement s'inscrit dans une stratégie plus large de mobilisation de l'épargne de la diaspora autour de la vision « Sénégal 2050 », dans un contexte où les bailleurs de métropole restent, pour une partie des émigrés, difficiles d'accès pour financer un projet au pays sans passerelle dédiée.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
