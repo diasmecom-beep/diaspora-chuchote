@@ -6,6 +6,102 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  // ─────────────────────  APRÈS-MIDI DU 11 DÉCEMBRE 2026  ─────────────────────
+  {
+    slug: "dakar-court-2026-marche-court-metrage-diaspora",
+    title: "Au Festival Dakar Court, un premier marché dédié aux courts métrages d'Afrique et de sa diaspora",
+    standfirst:
+      "Jusqu'au 12 décembre, la 9e édition du festival dakarois accueille Afrikort, premier marché professionnel consacré au court métrage africain et à ses diasporas. La Côte d'Ivoire en est le pays invité d'honneur.",
+    volet: "culture",
+    kind: "info",
+    author: "La rédaction",
+    role: "Culture",
+    date: "2026-12-11",
+    reading: 4,
+    tags: ["Cinéma", "Sénégal", "Diaspora"],
+    sources: [
+      { name: "Unifrance - « Unifrance partenaire du premier marché du court métrage africain et de sa diaspora dans le cadre de Dakar Court 2026 »", url: "https://www.unifrance.org/actualites/17578/unifrance-partenaire-du-premier-marche-du-court-metrage-africain-et-de-sa-diaspora-dans-le-cadre-de-dakar-court-2026" },
+      { name: "Dakaractu - « Festival Dakar Court : un marché du film à l'honneur pour la 9e édition »", url: "https://www.dakaractu.com/Festival-Dakar-Court-Un-marche-du-film-a-l-honneur-pour-la-9eme-edition_a278631.html" },
+      { name: "Benin Web TV - « Dakar Court crée un marché du film et invite la Côte d'Ivoire »", url: "https://beninwebtv.bj/dakar-court-marche-film-cote-divoire-2026/" },
+    ],
+    body: [
+      P(`La 9e édition du Festival international du court-métrage de Dakar, dit « Dakar Court », se tient du 8 au 12 décembre 2026 dans la capitale sénégalaise, avec des projections au Musée des civilisations noires, à l'Institut français du Sénégal et au cinéma Pathé. Créé en 2018 par Moly Kane, président de l'association Cinemarekk, l'événement se présente comme le premier festival africain consacré exclusivement à la fiction courte.`),
+      P(`Sa nouveauté cette année : Afrikort, un marché du film organisé les 9 et 10 décembre au Musée des civilisations noires - le premier, selon les organisateurs, dédié spécifiquement au court métrage africain et à sa diaspora. Unifrance, partenaire historique du festival, y accompagne quatre distributeurs français de courts métrages (Fløw, Manifest, Next Film Distribution et Sudu Connexion). La Côte d'Ivoire est le premier pays invité d'honneur de ce nouveau marché.`),
+      P(`Une « journée Unifrance » est organisée ce vendredi 11 décembre, avec en soirée, au cinéma Pathé de Dakar, la projection du premier long métrage du réalisateur ghanéo-américain Amartei Armar, en présence de son équipe.`),
+      P(`Au-delà de la compétition officielle, réservée à des réalisateurs d'origine africaine, afrodescendante ou caribéenne, le festival propose des ateliers de formation pour jeunes cinéastes et des séances scolaires. L'ouverture d'un marché professionnel vise à transformer une vitrine de films en un espace d'affaires entre le continent et ses diasporas créatives.`),
+    ],
+  },
+  {
+    slug: "bresil-ibge-postes-direction-noirs-metis-2026",
+    title: "Brésil : les Noirs et métis toujours à l'écart des postes de direction, selon l'IBGE",
+    standfirst:
+      "Une étude de l'institut statistique brésilien, publiée à la mi-novembre, chiffre l'écart racial dans l'encadrement et les salaires. Un sujet sensible pour la diaspora afro-brésilienne, première population d'ascendance africaine au monde hors du continent.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-11",
+    reading: 4,
+    tags: ["Brésil", "Discriminations", "Statistiques"],
+    sources: [
+      { name: "O Liberal - « Pretos e pardos ocupam menos de 20% dos cargos de chefia mais bem pagos do País, diz IBGE »", url: "https://www.oliberal.com/variedades/pretos-e-pardos-ocupam-menos-de-20-dos-cargos-de-chefia-mais-bem-pagos-do-pais-diz-ibge-1.1195536" },
+      { name: "SBT News - « Pretos e pardos ocupam apenas 30,7% dos cargos de gerência »", url: "https://sbtnews.sbt.com.br/noticia/brasil/pretos-e-pardos-ocupam-apenas-30-7-dos-cargos-de-gerencia" },
+      { name: "Folha de Pernambuco - « Pretos e pardos ocupam menos de 20% dos cargos de chefia mais bem pagos do País, diz IBGE »", url: "https://www.folhape.com.br/economia/pretos-e-pardos-ocupam-menos-de-20-dos-cargos-de-chefia-mais-bem/524911/" },
+    ],
+    body: [
+      P(`Publiée à la mi-novembre par l'Institut brésilien de géographie et de statistique (IBGE), une étude sur le marché du travail en 2025 montre que les personnes se déclarant noires ou métisses (« pretos e pardos ») n'occupaient que 30,7 % des postes de gestion dans le pays, alors que la population blanche - 43,8 % de l'ensemble des travailleurs - en occupait 67,4 %.`),
+      P(`L'écart se creuse encore aux postes les mieux rémunérés : la part des Noirs et métis y tombe à 19,6 %, contre 78,3 % pour les Blancs. Sur le plan salarial, l'IBGE relève un revenu horaire moyen d'environ 27,20 reais pour les travailleurs blancs en 2025, contre environ 16 reais pour les travailleurs noirs et métis.`),
+      P(`Selon un technicien de l'institut cité par la presse brésilienne, cet écart persiste même à diplôme équivalent : les personnes noires et métisses restent plus concentrées dans des métiers ou des filières de formation moins bien rémunérés, et se heurtent à des obstacles supplémentaires pour progresser dans la hiérarchie.`),
+      P(`Le Brésil compte la plus importante population se déclarant noire ou métisse hors du continent africain. Pour les mouvements afro-brésiliens, ces chiffres nourrissent le débat sur les politiques de discrimination positive à l'œuvre depuis une vingtaine d'années dans l'enseignement supérieur et, plus récemment, dans l'accès aux postes de direction.`),
+    ],
+  },
+  {
+    slug: "admission-exceptionnelle-metiers-tension-echeance-2026",
+    title: "Sans-papiers dans un métier en tension : le dispositif de régularisation arrive à échéance",
+    standfirst:
+      "Instaurée à titre expérimental par la loi immigration de janvier 2024, la voie de régularisation par le travail dans un métier en tension s'arrête le 31 décembre, sans certitude de prolongation à ce jour.",
+    volet: "emploi",
+    kind: "info",
+    author: "La rédaction",
+    role: "Emploi",
+    date: "2026-12-11",
+    reading: 4,
+    tags: ["Immigration", "Travail", "France"],
+    sources: [
+      { name: "Code du travail numérique / service-public.fr - « Qu'est-ce que la régularisation d'un étranger par le travail ? »", url: "https://code.travail.gouv.fr/fiche-service-public/quest-ce-que-la-regularisation-dun-etranger-par-le-travail" },
+      { name: "Juritravail - « L'admission au séjour à travers une expérience professionnelle salariée dans des métiers en tension »", url: "https://www.juritravail.com/Actualite/ladmission-au-sejour-a-travers-une-experience-professionnelle-salariee-dans-des-metiers-en-tension/Id/377041" },
+      { name: "Démarches-simplifiées.fr (préfecture du Rhône) - « Admission exceptionnelle au séjour - métiers en tension - article L.435-4 CESEDA »", url: "https://demarche.numerique.gouv.fr/commencer/aes-metiers-en-tension-rhone" },
+    ],
+    body: [
+      P(`La loi du 26 janvier 2024 pour contrôler l'immigration et améliorer l'intégration a créé, à titre expérimental et jusqu'au 31 décembre 2026, une voie d'admission exceptionnelle au séjour (article L.435-4 du code de l'entrée et du séjour des étrangers) pour les personnes étrangères en situation irrégulière installées de façon continue en France depuis au moins trois ans et ayant travaillé dans un métier figurant sur la liste des métiers en tension.`),
+      P(`La demande, individuelle - les dossiers groupés sont exclus -, se dépose auprès de la préfecture du lieu de résidence, le plus souvent via un téléservice dédié. Le caractère « en tension » de l'emploi occupé facilite l'instruction du dossier, sans garantir une suite favorable, l'admission restant soumise à l'appréciation du préfet.`),
+      P(`Les secteurs concernés - aide à domicile, bâtiment, hôtellerie-restauration, nettoyage, santé - emploient une proportion importante de travailleurs originaires d'Afrique et des Caraïbes, souvent arrivés depuis plusieurs années et occupant déjà ces postes avant toute régularisation.`),
+      P(`À trois semaines de l'échéance, aucun texte n'a prolongé le dispositif : une proposition de loi créant une carte de séjour pluriannuelle pour les « métiers essentiels ou en tension » est en discussion au Parlement, mais n'a encore été adoptée par aucune des deux chambres. Les associations d'aide aux étrangers recommandent aux personnes concernées de déposer leur dossier sans attendre une éventuelle prolongation, incertaine à ce stade.`),
+    ],
+  },
+  {
+    slug: "ileana-santos-obama-leaders-africa-2026",
+    title: "Une Franco-Togolaise distinguée parmi les « Leaders Africa » de la Fondation Obama",
+    standfirst:
+      "Cofondatrice du réseau citoyen Je m'engage pour l'Afrique, Ileana Santos intègre la promotion 2026-2027 du programme panafricain de la Fondation Barack Obama, qui réunit 35 personnalités de 25 pays.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-11",
+    reading: 3,
+    tags: ["Togo", "Diaspora", "Distinction"],
+    sources: [
+      { name: "Obama Foundation - « Ileana Santos »", url: "https://www.obama.org/programs/leaders/africa/2026-2027/ileana-santos/" },
+      { name: "Financial Afrik - « Ileana Santos, Obama Leader 2026 : faire des territoires le point de départ des transformations africaines »", url: "https://www.financialafrik.com/2026/11/16/ileana-santos-obama-leader-2026-faire-des-territoires-le-point-de-depart-des-transformations-africaines/" },
+    ],
+    body: [
+      P(`Franco-togolaise née et élevée à Lomé, Ileana Santos a cofondé en 2021 Je m'engage pour l'Afrique (JMA), un incubateur citoyen de politiques publiques qu'elle continue de présider et qui revendique avoir mis en réseau plus de 30 000 jeunes leaders d'Afrique francophone et d'Europe. Diplômée en droit privé et titulaire d'un master de l'EMLyon Business School et de l'East China Normal University, elle avait déjà figuré dans le classement Forbes Africa « 30 under 30 » en 2022.`),
+      P(`Elle intègre désormais la promotion 2026-2027 du programme « Leaders Africa » de la Fondation Barack Obama, qui réunit 35 personnalités originaires de 25 pays africains pour un parcours hybride de huit mois, de septembre 2026 à mai 2027, destiné à renforcer leurs capacités de leadership. Deux autres personnalités togolaises figurent dans la même promotion : Marie-Laurence Archambault, de NBA Africa, et Melissa Kerim, du City Climate Finance Gap Fund.`),
+      P(`Dans ses activités professionnelles, Ileana Santos conseille entreprises et institutions sur leurs enjeux de croissance, de transformation et de partenariats stratégiques en Afrique - une approche qu'elle défend comme devant partir des territoires plutôt que des seules capitales ou institutions continentales.`),
+      P(`Cette distinction illustre la visibilité croissante, sur la scène panafricaine, de figures de la diaspora francophone engagées dans la société civile plutôt que dans les affaires ou la politique classique.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
