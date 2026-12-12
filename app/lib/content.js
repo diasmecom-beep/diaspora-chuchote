@@ -6,6 +6,102 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "kenya-production-petroliere-turkana-2026",
+    title: "Le Kenya devient officiellement pays producteur de pétrole, treize ans après la découverte de Turkana",
+    standfirst:
+      "Le président William Ruto a lancé le 2 décembre la production commerciale de brut dans le comté de Turkana. Un pas vers la diversification économique que des associations locales jugent prématuré au regard des risques environnementaux.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-12",
+    reading: 4,
+    tags: ["Kenya", "Pétrole", "Turkana", "Environnement"],
+    sources: [
+      { name: "Africanews - « Kenya marks start of commercial oil production in bid to diversify exports »", url: "https://africanews.com/2026/12/02/kenya-marks-start-of-commercial-oil-production-in-bid-to-diversify-exports/" },
+      { name: "allAfrica (AFP) - « Kenya: President Ruto Switches On Kenya's First Commercial Crude Oil Production in Turkana »", url: "https://allafrica.com/stories/202612020143.html" },
+      { name: "S&P Global Commodity Insights - « Kenya joins ranks of African oil producers with first Turkana flows »", url: "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/120226-kenya-joins-ranks-of-african-oil-producers-with-first-turkana-flows" },
+      { name: "Mongabay - « Kenya's renewed oil push faces a tainted legacy »", url: "https://news.mongabay.com/2026/03/kenyas-renewed-oil-push-faces-a-tainted-legacy/" },
+    ],
+    body: [
+      P(`Le 2 décembre 2026, le président kényan William Ruto a inauguré à Turkana, dans le nord du pays, le lancement de la production commerciale de pétrole brut, faisant du Kenya un nouveau pays producteur africain. Les premiers camions chargés de brut extrait du bassin de South Lokichar - découvert en 2012 - ont pris la route vers le port de Mombasa, faute d'oléoduc encore construit.`),
+      P(`La production démarre à environ 20 000 barils par jour, un volume que le gouvernement veut porter à 50 000 barils/jour lors d'une seconde phase. L'opérateur du projet, la compagnie Gulf Energy, en détient la majorité des parts, l'État kényan conservant une participation de 20 %. Selon le quotidien The East African, l'investissement total du projet est évalué à 14 milliards de dollars.`),
+      P(`Pour Nairobi, cette production reste modeste à l'échelle mondiale mais doit permettre de diversifier des exportations aujourd'hui dominées par les produits agricoles, notamment le thé et l'horticulture.`),
+      P(`Le lancement intervient toutefois dans un climat de tensions avec les habitants de Turkana. Des organisations comme Friends of Lake Turkana dénoncent depuis plusieurs mois un manque d'études d'impact environnemental complètes, des risques de pollution de l'eau liés aux précédents forages menés par l'ancien opérateur Tullow Oil, et des indemnisations jugées insuffisantes pour les familles concernées par l'acquisition de terres. Les autorités répondent que l'étude d'impact environnemental et social du projet a été validée en octobre 2025, et qu'un audit des anciens sites d'exploration a été lancé en novembre.`),
+    ],
+  },
+  {
+    slug: "caf-awards-2026-lagos-hakimi-chawinga",
+    title: "CAF Awards 2026 : Hakimi conserve son titre, Chawinga sacrée meilleure joueuse, le Maroc rafle la mise",
+    standfirst:
+      "La cérémonie du Ballon d'or africain, organisée le 2 décembre à Lagos, a consacré le Marocain Achraf Hakimi pour la deuxième année consécutive et la Malawite Temwa Chawinga côté féminin.",
+    volet: "sport",
+    kind: "info",
+    author: "La rédaction",
+    role: "Sport",
+    date: "2026-12-12",
+    reading: 3,
+    tags: ["Football", "CAF Awards", "Maroc"],
+    sources: [
+      { name: "Al Jazeera - « Achraf Hakimi, Temwa Chawinga win 2026 African Player of the Year awards »", url: "https://www.aljazeera.com/sports/2026/12/2/achraf-hakimi-temwa-chawinga-win-2026-african-player-of-the-year-awards" },
+      { name: "beIN Sports - « Full List of Winners at the 2026 CAF Awards »", url: "https://www.beinsports.com/en-us/soccer/articles-video/full-list-of-winners-at-the-2026-caf-awards-2026-12-02" },
+      { name: "Ahram Online - « CAF Awards 2026: Morocco takes lion's share of honors »", url: "https://english.ahram.org.eg/News/584976.aspx" },
+      { name: "notjustok - « 2026 CAF Awards: full list of winners across all categories »", url: "https://notjustok.com/sports/2026-caf-awards-full-list-of-winners-across-all-categories/" },
+    ],
+    body: [
+      P(`La Confédération africaine de football (CAF) a remis ses trophées annuels le 2 décembre 2026 à Lagos, au Nigeria. Le Marocain Achraf Hakimi (Paris Saint-Germain) a été désigné meilleur footballeur africain de l'année pour la deuxième fois consécutive, devenant le premier joueur marocain à réaliser ce doublé et le premier, toutes nationalités confondues, à conserver son titre depuis l'Égyptien Mohamed Salah.`),
+      P(`Côté féminin, c'est la Malawite Temwa Chawinga, qui évolue aux États-Unis au Kansas City Current, qui a été sacrée meilleure joueuse africaine de l'année.`),
+      P(`Le Maroc a dominé la soirée, remportant huit des récompenses attribuées, devant le Cameroun (cinq) et l'Afrique du Sud (deux). Le gardien marocain Yassine Bounou a conservé son titre de meilleur gardien du continent. Le Sud-Africain Teboho Mokoena (Mamelodi Sundowns) a été distingué à la fois pour le plus beau but de l'année et comme meilleur joueur évoluant en club sur le continent. L'Ivoirien Yan Diomandé a reçu le prix du meilleur jeune joueur.`),
+      P(`Organisée au Nigeria, la cérémonie confirme la place prise par les joueurs marocains sur la scène continentale, dans la continuité du parcours du Maroc en demi-finale du Mondial 2022, déjà porté notamment par Hakimi.`),
+    ],
+  },
+  {
+    slug: "guadeloupe-gendarmerie-france-travail-recrutement-2026",
+    title: "Guadeloupe : la gendarmerie s'associe à France Travail pour recruter davantage de jeunes du territoire",
+    standfirst:
+      "Une convention de trois ans, signée le 8 décembre, doit mieux faire connaître les métiers de la gendarmerie aux demandeurs d'emploi guadeloupéens, dans la continuité d'un partenariat national noué en juin.",
+    volet: "emploi",
+    kind: "info",
+    author: "La rédaction",
+    role: "Emploi",
+    date: "2026-12-12",
+    reading: 3,
+    tags: ["Guadeloupe", "Emploi", "Gendarmerie"],
+    sources: [
+      { name: "Outremers 360 - « France Travail et la gendarmerie de Guadeloupe renforcent leur coopération en faveur de l'emploi »", url: "https://outremers360.com/bassin-atlantique-appli/france-travail-et-la-gendarmerie-de-guadeloupe-renforcent-leur-cooperation-en-faveur-de-lemploi" },
+      { name: "Gendarmerie nationale - « Signature d'une convention entre la Gendarmerie nationale et France Travail »", url: "https://www.gendarmerie.interieur.gouv.fr/gendinfo/actualites/2026/signature-d-une-convention-entre-la-gendarmerie-nationale-et-france-travail" },
+    ],
+    body: [
+      P(`La gendarmerie de Guadeloupe et l'agence France Travail ont signé, le mardi 8 décembre 2026, une convention de partenariat d'une durée de trois ans. Elle vise à mieux faire connaître les métiers proposés par la gendarmerie auprès des demandeurs d'emploi du territoire et à faciliter leur recrutement local.`),
+      P(`« Je ne recrute en effet pas assez de jeunes Guadeloupéens », a expliqué le général Christophe Péret, commandant de la gendarmerie de Guadeloupe, estimant que la méconnaissance des métiers de l'institution freine les candidatures locales. L'accord doit permettre aux conseillers de France Travail d'orienter vers la gendarmerie des profils « à qui ils peuvent proposer ces autres métiers auxquels on ne pense pas fondamentalement ».`),
+      P(`Cette déclinaison locale s'inscrit dans une convention-cadre nationale signée le 3 juin 2026 entre la Gendarmerie nationale et France Travail - une première entre les deux institutions sur les enjeux de recrutement. Le texte prévoit notamment des campagnes de communication communes, des « journées métiers » organisées dans les antennes locales de France Travail, et la désignation de référents dédiés dans les zones où le recrutement est le plus difficile.`),
+      P(`Pour les territoires d'outre-mer, où le chômage des jeunes reste nettement plus élevé qu'en métropole, ce type de rapprochement entre service public de l'emploi et employeurs institutionnels s'ajoute à d'autres dispositifs déjà engagés, comme les classes de « cadets de la gendarmerie » destinées à faire découvrir ces métiers aux plus jeunes.`),
+    ],
+  },
+  {
+    slug: "mayotte-tribunal-administratif-contentieux-etrangers-2026",
+    title: "Mayotte : le tribunal administratif submergé par le contentieux du droit des étrangers",
+    standfirst:
+      "Une délégation du Conseil d'État s'est rendue sur le territoire le 7 décembre pour évaluer les besoins d'une juridiction dont l'activité explose, portée à plus de 80 % par les recours liés au séjour.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-12",
+    reading: 4,
+    tags: ["Mayotte", "Droit des étrangers", "Justice"],
+    sources: [
+      { name: "Mayotte Hebdo - « Tribunal administratif de Mayotte : face à l'explosion du contentieux, le Conseil d'État envisage de renforcer les moyens »", url: "https://www.mayottehebdo.com/actualite/justice/tribunal-administratif-de-mayotte-face-a-lexplosion-du-contentieux-le-conseil-detat-envisage-de-renforcer-les-moyens/" },
+      { name: "Mayotte Hebdo - « Recours en hausse de plus de 90 % : le tribunal administratif de Mayotte appelle les administrations à agir »", url: "https://www.mayottehebdo.com/actualite/justice/recours-en-hausse-de-plus-de-90-le-tribunal-administratif-de-mayotte-appelle-les-administrations-a-agir/" },
+    ],
+    body: [
+      P(`Une délégation du Conseil d'État s'est déplacée à Mayotte le lundi 7 décembre 2026 pour évaluer les besoins de la juridiction administrative locale, dont l'activité ne cesse de croître. Selon Mayotte Hebdo, le tribunal administratif du département a enregistré près de 6 000 requêtes depuis le début de l'année, en forte hausse par rapport à 2025 - une année qui avait déjà vu les recours progresser de 24 % par rapport à 2024, à 3 169 dossiers.`),
+      P(`Le droit des étrangers représente l'écrasante majorité de ce contentieux : selon le rapport d'activité du tribunal, il concentrait 79 % des recours en 2025, une part que Mayotte Hebdo situe désormais au-delà de 80 %. Ces dossiers - demandes de titres de séjour, contestations d'obligations de quitter le territoire, référés en urgence contre des mesures d'éloignement - occupent l'essentiel du temps des seize magistrats de la juridiction, qui officient par rotation depuis La Réunion, faute d'effectifs installés sur place.`),
+      P(`Les moyens humains n'ont pas suivi cette hausse : le tribunal ne compte que dix-sept agents de greffe et des locaux jugés trop exigus pour l'activité actuelle. Des renforts - un magistrat et un agent de greffe supplémentaires - sont évoqués pour 2027, sous réserve des arbitrages budgétaires. Un projet de juridiction de plein exercice, avec des magistrats affectés durablement à Mayotte plutôt que des renforts tournants, est à l'étude à plus long terme.`),
+      P(`Cette situation illustre, au-delà du seul contentieux administratif, la pression migratoire singulière que connaît l'archipel, confronté depuis plusieurs années à une forte demande de régularisation et à des opérations répétées de lutte contre l'immigration irrégulière.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
