@@ -6,6 +6,123 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "bobigny-policiers-bac-saint-denis-condamnes-2026",
+    title: "Saint-Denis : trois policiers de la BAC condamnés pour des violences sur un sans-abri algérien",
+    standfirst:
+      "Le tribunal de Bobigny a condamné le 7 décembre trois fonctionnaires de la brigade anticriminalité à de la prison ferme. La circonstance aggravante de racisme n'a pas été retenue, malgré des propos échangés par message entre deux des policiers.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-12",
+    reading: 4,
+    tags: ["Violences policières", "Justice", "France"],
+    sources: [
+      { name: "Algérie360 - « France : trois policiers condamnés à de la prison ferme pour des violences sur un SDF algérien »", url: "https://observalgerie.com/2026/12/08/faits-divers/france-trois-policiers-condamnes-a-de-la-prison-ferme-pour-des-violences-sur-un-sdf-algerien/" },
+      { name: "Le Courrier de l'Atlas - « Trois policiers de la BAC condamnés pour violences aggravées à Saint-Denis »", url: "https://www.lecourrierdelatlas.com/policiers-bac-saint-denis-condamnes-violences-racistes/" },
+    ],
+    body: [
+      P(`Le tribunal judiciaire de Bobigny a condamné, lundi 7 décembre, trois policiers de la brigade anticriminalité (BAC) de Saint-Denis à des peines allant d'un à deux ans de prison ferme, pour des violences commises le 19 mars 2025 contre un homme sans domicile fixe de nationalité algérienne, identifié comme Samir T.`),
+      P(`Les faits remontent à une opération contre la vente à la sauvette de cigarettes à Saint-Denis. Repéré par des caméras de vidéosurveillance, l'homme avait été interpellé par des policiers en civil puis emmené dans un véhicule banalisé. Selon Le Courrier de l'Atlas, le tribunal a qualifié les agissements des fonctionnaires de « succession d'agissements graves », écartant l'idée d'un simple dérapage isolé.`),
+      P(`La justice n'a toutefois pas retenu la circonstance aggravante de racisme, alors que deux des policiers avaient échangé des propos racistes par message WhatsApp, selon Algérie360. Cette dissociation entre la nature raciste des échanges et la qualification pénale retenue illustre la difficulté récurrente, en France, à faire reconnaître judiciairement la dimension raciale de certaines violences policières.`),
+      P(`L'affaire s'inscrit dans une série de procès similaires jugés à Bobigny ces dernières années, concernant des opérations de la BAC en Seine-Saint-Denis. Elle relance, une nouvelle fois, le débat sur le contrôle de l'action policière envers les habitants de quartiers populaires à forte présence de diasporas africaines et maghrébines.`),
+    ],
+  },
+  {
+    slug: "quebec-regroupement-familial-quota-2026",
+    title: "Québec : le regroupement familial a rouvert, mais les familles africaines et maghrébines restent sous quota",
+    standfirst:
+      "Après un gel de près d'un an, le Québec a rouvert en juillet la réception des demandes de parrainage familial, avec un plafond de 15 700 dossiers jusqu'en 2028. Les communautés africaines et maghrébines, pour qui ce parrainage conditionne souvent une installation durable, restent particulièrement exposées à l'attente.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-12",
+    reading: 4,
+    tags: ["Immigration", "Québec", "Regroupement familial"],
+    sources: [
+      { name: "Afrik.com - « Québec : le regroupement familial rouvre, mais les familles africaines et maghrébines restent sous quota »", url: "https://www.afrik.com/quebec-le-regroupement-familial-rouvre-mais-les-familles-africaines-et-maghrebines-restent-sous-quota" },
+      { name: "Québec.ca - « Regroupement familial : nouvelle période de réception des demandes »", url: "https://www.quebec.ca/nouvelles/actualites/details/regroupement-familial-nouvelle-periode-de-reception-des-demandes-de-regroupement-familial-71289" },
+      { name: "Algérie360 - « Immigration au Québec : les demandes de regroupement familial gelées jusqu'en juin 2026 »", url: "https://www.algerie360.com/immigration-au-quebec-les-demandes-de-regroupement-familial-gelees-jusquen-juin-2026/" },
+    ],
+    body: [
+      P(`Le ministre québécois de l'Immigration, François Bonnardel, a annoncé la réouverture, à partir du 2 juillet 2026, de la réception des demandes d'engagement pour le regroupement familial. Le dispositif avait été gelé pendant près d'un an, le temps d'écouler l'arriéré du quota précédent.`),
+      P(`Pour la période courant jusqu'au 30 juin 2028, le plafond fixé par le gouvernement est de 15 700 demandes, réparties entre 13 300 places pour les conjoints et partenaires conjugaux et 2 400 places pour les parents, grands-parents et autres membres de la famille. Ce nouveau quota succède à celui de 13 000 demandes en vigueur entre juin 2024 et juin 2026, lui-même en net recul par rapport à la période antérieure.`),
+      P(`Pour Afrik.com, cette gestion au compte-gouttes touche en particulier les familles africaines et maghrébines, pour lesquelles le parrainage d'un conjoint ou d'un parent conditionne souvent une installation durable au Québec. Le resserrement s'inscrit dans une politique migratoire québécoise plus large, qui vise depuis 2026 à réduire les volumes globaux d'immigration temporaire et permanente et à prioriser l'immigration économique francophone.`),
+      P(`Pour les familles séparées depuis plusieurs années par la frontière, la réouverture est une nouvelle fenêtre d'espoir, mais sous contrainte : le nombre de dossiers acceptés reste, de l'aveu même du gouvernement, loin de couvrir l'ensemble des demandes attendues.`),
+    ],
+  },
+  {
+    slug: "bad-initiative-diaspora-paris-2026",
+    title: "La BAD veut transformer l'épargne de la diaspora africaine en investissement productif",
+    standfirst:
+      "Réunie à Paris en marge du Forum sur la paix, la Banque africaine de développement a présenté son Initiative « Engagement avec la diaspora », qui vise à orienter l'épargne des Africains de l'étranger vers l'entrepreneuriat plutôt que les seuls transferts de fonds.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-12",
+    reading: 4,
+    tags: ["BAD", "Diaspora bond", "Investissement"],
+    sources: [
+      { name: "allAfrica - « BAD : Initiative « Engagement avec la diaspora » pour le développement du continent »", url: "https://fr.allafrica.com/stories/202611230004.html" },
+      { name: "Fraternité Matin - « Paris : la BAD présente son Initiative « Engagement avec la diaspora » »", url: "https://www.fratmat.info/article/2645639/economie/paris-la-bad-presente-son-initiative-engagement-avec-la-diaspora-pour-accelerer-la-transformation-du-continent" },
+      { name: "La Nouvelle Tribune - « À Paris, le Bénin défend les placements africains auprès de la diaspora devant la BAD »", url: "https://lanouvelletribune.info/2026/11/a-paris-le-benin-defend-les-placements-africains-aupres-de-la-diaspora-devant-la-bad/" },
+    ],
+    body: [
+      P(`Le Groupe de la Banque africaine de développement (BAD) a présenté, le 9 novembre, son Initiative « Engagement avec la diaspora » lors d'une rencontre de haut niveau à Paris, organisée en marge du Forum de Paris sur la paix. L'objectif affiché : aller au-delà des transferts de fonds classiques pour orienter l'épargne et les capacités d'investissement des Africains de l'étranger vers l'investissement productif, le financement d'entreprises et l'entrepreneuriat.`),
+      P(`Un conseiller du président de la BAD a rappelé que l'épargne détenue par les Africains, sur le continent et à l'étranger, dépasserait les 4 000 milliards de dollars, alors que les besoins de financement annuels de l'Afrique sont estimés à environ 400 milliards de dollars. La rencontre s'inscrit dans la continuité de l'Appel de Brazzaville, adopté lors des Assemblées annuelles 2026 de la BAD.`),
+      P(`Plusieurs responsables présents ont appelé à des instruments concrets : la ministre béninoise des Affaires étrangères a invité la diaspora à investir en capital-investissement ou en obligations souveraines, tandis que l'Agence africaine de garantie du commerce (ATIDI) a présenté son dispositif d'assurance comme un outil pour réduire le risque perçu par les investisseurs de la diaspora.`),
+      P(`Plus de 200 entrepreneurs, investisseurs privés et représentants d'institutions ont participé à la rencontre, signe d'un intérêt croissant des bailleurs pour mobiliser, au-delà des transferts d'argent déjà considérables, une épargne diasporique jusqu'ici largement sous-exploitée pour le financement du développement.`),
+    ],
+  },
+  {
+    slug: "prix-ebene-faang-geneve-gorgui-wade-ndoye",
+    title: "Genève : le journaliste sénégalais El Hadji Gorgui Wade Ndoye reçoit le premier Prix Ébène",
+    standfirst:
+      "La Fédération des associations d'Afrodescendants et de Noirs de Genève a remis, fin novembre, son tout premier Prix Ébène. Le lauréat, correspondant du quotidien sénégalais Le Soleil auprès de l'ONU, dédie sa distinction à la jeunesse africaine.",
+    volet: "culture",
+    kind: "info",
+    author: "La rédaction",
+    role: "Culture",
+    date: "2026-12-12",
+    reading: 3,
+    tags: ["Diaspora", "Distinction", "Suisse"],
+    sources: [
+      { name: "allAfrica - « Sénégal : le premier Prix Ébène de la FAANG décerné au sénégalais El Hadji Gorgui Wade Ndoye »", url: "https://fr.allafrica.com/stories/202611300314.html" },
+      { name: "Le Soleil - « El Hadji Gorgui Wade Ndoye remporte le premier Prix Ébène de la communauté africaine et afrodescendante »", url: "https://lesoleil.sn/medias/el-hadji-gorgui-wade-ndoye-remporte-le-premier-prix-ebene-de-la-communaute-africaine-et-afrodescendante/" },
+    ],
+    body: [
+      P(`La Fédération des associations d'Afrodescendants et de Noirs de Genève (FAANG) a décerné, lors d'un gala organisé le 28 novembre dans un hôtel genevois, son premier Prix Ébène, destiné à distinguer une personnalité afro-genevoise pour ses réalisations de l'année.`),
+      P(`Le lauréat, El Hadji Gorgui Wade Ndoye, est un journaliste sénégalais accrédité auprès des Nations unies à Genève, correspondant du quotidien Le Soleil et directeur de publication du magazine panafricain en ligne ContinentPremier. Il figurait parmi dix personnalités nominées, avant que trois finalistes ne soient annoncés le 22 novembre.`),
+      P(`En recevant le trophée, le journaliste a dédié sa distinction à la jeunesse africaine, l'exhortant à « garder espoir ». Il doit également recevoir, le 19 décembre à Bruz, en France, le trophée médiatique Diaspora d'Or 2026.`),
+      P(`Ce type de distinction, décerné par et pour les communautés afrodescendantes d'Europe, illustre la structuration croissante d'un tissu associatif qui valorise ses propres figures, en dehors des circuits médiatiques et institutionnels traditionnels.`),
+    ],
+  },
+  {
+    slug: "canex-prix-edition-caraibes-diaspora-2026",
+    title: "Édition : le prix panafricain CANEX s'ouvre pour la première fois aux éditeurs des Caraïbes",
+    standfirst:
+      "Organisé par Afreximbank, le prix CANEX de l'édition élargit son éligibilité aux maisons d'édition de la diaspora, notamment des pays membres de la Caricom, du Brésil, de la Colombie et de la République dominicaine, avec une dotation de 20 000 dollars pour le lauréat.",
+    volet: "culture",
+    kind: "info",
+    author: "La rédaction",
+    role: "Culture",
+    date: "2026-12-12",
+    reading: 3,
+    tags: ["Édition", "Caraïbes", "Afreximbank"],
+    sources: [
+      { name: "Fraternité Matin - « Prix CANEX de l'édition 2026 : un jury panafricain pour célébrer l'excellence éditoriale »", url: "https://www.fratmat.info/article/2644168/economie/prix-canex-de-ledition-2026-un-jury-panafricain-pour-celebrer-lexcellence-editoriale" },
+      { name: "allAfrica - « CANEX WKND 2026 s'ouvre à Lagos et réunit créateurs, investisseurs et décideurs d'Afrique et de la diaspora »", url: "https://fr.allafrica.com/stories/202611060482.html" },
+    ],
+    body: [
+      P(`Le prix CANEX de l'édition, organisé par la banque panafricaine Afreximbank à travers son programme CANEX Book Factory, a élargi en 2026 son éligibilité aux maisons d'édition de la diaspora africaine, en premier lieu celles des pays membres de la Communauté caribéenne (Caricom), mais aussi du Brésil, de la Colombie, de la République dominicaine et du Panama.`),
+      P(`Jusqu'alors réservé aux éditeurs du continent, le prix récompense désormais pour la première fois des maisons d'édition situées hors d'Afrique, à condition qu'elles s'inscrivent dans la promotion de la littérature et de la culture africaines et afrodescendantes. La maison lauréate reçoit une dotation de 20 000 dollars, et chacun des quatre finalistes 2 000 dollars.`),
+      P(`La décision a été annoncée en amont de CANEX WKND 2026, le rendez-vous annuel des industries créatives africaines et de la diaspora, organisé du 5 au 8 novembre au Wole Soyinka Centre for Culture and Creative Arts, à Lagos, et qui a réuni plusieurs milliers de participants.`),
+      P(`Cette ouverture géographique traduit une volonté affichée par Afreximbank de resserrer les liens économiques et culturels entre le continent et les communautés afrodescendantes des Amériques, un axe que la banque développe aussi via ses lignes de financement dédiées à la Caricom.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
