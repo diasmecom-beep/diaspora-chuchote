@@ -6,6 +6,128 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  // ───────────────────────  2026-12-13 (MATIN)  ───────────────────────
+  {
+    slug: "fra-rapport-racisme-discrimination-emploi-2026",
+    title: "Un rapport européen alerte sur la montée des discriminations à l'emploi pour les personnes d'origine africaine",
+    standfirst:
+      "L'Agence des droits fondamentaux de l'Union européenne publie de nouveaux chiffres tirés de l'enquête EU-MIDIS III : la part de personnes d'origine subsaharienne ou nord-africaine déclarant une discrimination lors d'une recherche d'emploi est passée de 10 % à 28 % entre 2016 et 2022.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-13",
+    reading: 4,
+    tags: ["Discrimination", "Union européenne", "Emploi"],
+    sources: [
+      { name: "FRA (Agence des droits fondamentaux de l'UE) - « Le racisme et la discrimination font obstacle à l'intégration, la plupart des incidents ne sont pas signalés »", url: "https://fra.europa.eu/fr/news/2026/si-le-racisme-et-la-discrimination-constituent-des-obstacles-lintegration-la-plupart-des" },
+      { name: "FRA - « Racism and discrimination create barriers to integration, most incidents go unreported »", url: "https://fra.europa.eu/en/news/2026/racism-and-discrimination-create-barriers-integration-most-incidents-go-unreported" },
+      { name: "FRA - « Être noir dans l'UE » (résumé)", url: "https://fra.europa.eu/fr/publication/2019/etre-noir-dans-lue-resume" },
+    ],
+    body: [
+      P(`L'Agence des droits fondamentaux de l'Union européenne (FRA) a publié en 2026 une analyse s'appuyant sur l'enquête EU-MIDIS III, menée en 2022 auprès de 16 000 personnes originaires d'Afrique subsaharienne, d'Afrique du Nord, de Syrie ou de Turquie - ou dont l'un des parents est né dans ces régions - réparties dans 15 États membres, dont la France. Le constat : le racisme et la discrimination continuent de freiner l'accès à l'emploi, au logement, à l'éducation et aux soins.`),
+      P(`Les chiffres marquent une nette dégradation sur la période : la part de personnes interrogées déclarant avoir été discriminées lors d'une recherche d'emploi est passée de 10 % en 2016 à 28 % en 2022 ; sur le lieu de travail lui-même, elle est passée de 9 % à 23 %. Autre donnée préoccupante relevée par l'agence : seules 7 % des personnes ayant subi une discrimination, quel qu'en soit le motif, l'ont signalée ou ont déposé une plainte.`),
+      P(`Ces résultats font écho au rapport « Être noir dans l'UE », publié par la même agence en 2023 à partir d'un échantillon de plus de 6 700 personnes d'ascendance africaine dans 13 pays européens : 34 % d'entre elles disaient avoir ressenti une discrimination raciale en cherchant un emploi au cours des cinq années précédentes, et 31 % en avoir subi une sur leur lieu de travail.`),
+      P(`La FRA appelle les États membres à mieux exploiter ces données pour orienter leurs politiques d'intégration et à encourager le signalement, très largement sous-utilisé. Pour les communautés d'origine africaine installées en Europe, le constat rejoint un sentiment déjà documenté par des enquêtes nationales : malgré un arsenal juridique anti-discrimination, l'écart entre le droit et le vécu reste large.`),
+    ],
+  },
+  {
+    slug: "fida-transferts-fonds-afrique-124-milliards-2025",
+    title: "Transferts de fonds vers l'Afrique : 124 milliards de dollars en 2025, en hausse de 86 % sur dix ans",
+    standfirst:
+      "Le rapport « Sending Money Home 2026 » du Fonds international de développement agricole (FIDA) confirme le poids croissant de l'argent envoyé par les diasporas. L'Égypte et le Nigeria restent les premiers bénéficiaires du continent, mais les coûts d'envoi y demeurent les plus élevés du monde.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-13",
+    reading: 5,
+    tags: ["Transferts de fonds", "FIDA", "Diaspora"],
+    sources: [
+      { name: "FIDA - « Nouveau rapport du FIDA : les envois de fonds ont presque doublé en dix ans et atteint 729 milliards d'USD en 2025 »", url: "https://www.ifad.org/fr/w/actualites/nouveau-rapport-du-fida.-les-envois-de-fonds-ont-presque-double-en-dix-ans-et-atteint-729-milliards-d-usd-en-2025" },
+      { name: "allAfrica - « Les transferts d'argent de la diaspora vers le continent ont doublé en 10 ans, selon l'ONU »", url: "https://fr.allafrica.com/stories/202609150306.html" },
+      { name: "Senego - « Transferts d'argent : la diaspora a injecté 124,2 milliards de dollars en Afrique en 2025 »", url: "https://senego.com/transferts-dargent-la-diaspora-a-injecte-1242-milliards-de-dollars-en-afrique-en-2025_2003012.html" },
+    ],
+    body: [
+      P(`Publié le 14 septembre 2026, le rapport « Sending Money Home 2026 » du Fonds international de développement agricole (FIDA) chiffre à 728,6 milliards de dollars les transferts de fonds mondiaux en 2025. L'Afrique en capte environ 17 %, soit 124,2 milliards de dollars - une hausse de 86 % en dix ans, contre un peu plus de 66 milliards de dollars dix ans plus tôt.`),
+      P(`L'Égypte reste le premier pays bénéficiaire du continent, avec 41,5 milliards de dollars reçus, devant le Nigeria (22,8 milliards) et le Maroc, troisième. Ces montants dépassent, pour plusieurs pays africains, le volume de l'aide publique au développement reçue.`),
+      P(`Le rapport souligne le rôle social de ces flux : environ un tiers des transferts destinés à l'Afrique (41,9 milliards de dollars) vont vers des zones rurales, une proportion qui grimpe à 51 % en Afrique de l'Est. Environ trois quarts de cet argent sert à des besoins immédiats - alimentation, logement, factures - plutôt qu'à l'investissement.`),
+      P(`Si le coût moyen d'envoi de 200 dollars vers l'Afrique a reculé, de 9 % en 2016 à 7,2 % en 2025, le continent reste la région la plus chère du monde pour les transferts, loin de la cible de 3 % fixée par les Nations unies. Le FIDA relève par ailleurs un essor du mobile money - plus d'un milliard de comptes enregistrés en Afrique subsaharienne en 2024 - tout en pointant un manque de données fiables pour certains pays, dont le Tchad, la Centrafrique, le Soudan et le Gabon.`),
+    ],
+  },
+  {
+    slug: "cote-ivoire-diaspora-bond-pnd-2026-2030",
+    title: "Côte d'Ivoire : Abidjan prépare son premier « diaspora bond » pour financer son plan de développement",
+    standfirst:
+      "Le gouvernement ivoirien veut lancer, début 2027, un emprunt obligataire réservé à sa diaspora afin de mobiliser une partie du financement du PND 2026-2030. Les paramètres - devise, maturité, taux - restent encore à arrêter.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-13",
+    reading: 4,
+    tags: ["Côte d'Ivoire", "Diaspora bond", "Épargne"],
+    sources: [
+      { name: "APA News - « PND 2026-2030 : la Côte d'Ivoire mobilise sa diaspora »", url: "https://fr.apanews.net/diaspora/pnd-2026-2030-la-cote-divoire-mobilise-sa-diaspora/" },
+      { name: "Capmad - « Diaspora bond : Abidjan veut mobiliser 900 milliards FCFA pour le PND 2026-2030 »", url: "https://www.capmad.com/article/diaspora-bond-abidjan-veut-mobiliser-900-milliards-fcfa-pour-le-pnd-20262030" },
+      { name: "Koaci - « Côte d'Ivoire : financement du PND 2026-2030, le gouvernement mise sur sa diaspora »", url: "https://www.koaci.com/article/2026/06/29/cote-divoire/economie/cote-divoire-financement-du-pnd-2026-2030-le-gouvernement-mise-sur-sa-diaspora-pour-accelerer-sa-transformation-economique_198092.html" },
+    ],
+    body: [
+      P(`Le ministère ivoirien du Plan et du Développement, dirigé par Souleymane Diarrassouba, a confirmé la préparation d'un premier « diaspora bond » destiné à compléter les instruments de dette déjà mobilisés - eurobonds, obligations samouraï - pour financer le Plan national de développement (PND) 2026-2030, dont le programme d'investissement est évalué à plus de 114 800 milliards de FCFA, financé à 70 % par le secteur privé.`),
+      P(`Les autorités mettent en avant un argument simple : la diaspora ivoirienne transfère déjà plus de 900 milliards de FCFA par an vers le pays, davantage que l'aide publique au développement reçue. C'est ce flux que l'État veut désormais canaliser, en partie, vers des instruments d'épargne garantis plutôt que vers la seule consommation des familles.`),
+      P(`Les contours précis de l'émission - devise de souscription, maturité, taux de rendement, modalités de distribution via le réseau consulaire - restent à définir ; une consultation des Ivoiriens de l'étranger a été engagée pour orienter ces choix. Le lancement des premières émissions est annoncé pour le premier trimestre 2027.`),
+      P(`La Côte d'Ivoire rejoint ainsi une liste croissante de pays africains ayant recours à ce mécanisme, après le Sénégal (BHS, dès 2019) et le Burkina Faso, qui a levé 224 millions de dollars en 2026. Reste, selon plusieurs analystes financiers, le point sensible de tout diaspora bond : convaincre des épargnants installés à l'étranger que leur mise sera remboursée dans une devise qui protège leur épargne.`),
+    ],
+  },
+  {
+    slug: "first-circle-capital-fonds-26-millions-fintech-afrique",
+    title: "Fintech africaine : First Circle Capital boucle un fonds de 26 millions de dollars, francophonie comprise",
+    standfirst:
+      "Le fonds d'amorçage, soutenu par l'IFC, Bpifrance et FSD Africa, cible les jeunes pousses du Nigeria, du Kenya, de l'Égypte, de l'Afrique du Sud - mais aussi de l'Afrique francophone, souvent délaissée par le capital-risque anglophone.",
+    volet: "innovation",
+    kind: "info",
+    author: "La rédaction",
+    role: "Innovation",
+    date: "2026-12-13",
+    reading: 4,
+    tags: ["Fintech", "Capital-risque", "Afrique francophone"],
+    sources: [
+      { name: "Zawya - « First Circle Capital completes $26mln final close for Africa Fund I »", url: "https://www.zawya.com/en/press-release/companies-news/first-circle-capital-completes-26mln-final-close-for-africa-fund-i-2336059" },
+      { name: "Daba Finance - « First Circle Capital lève un fonds de 26 millions pour soutenir les fintechs africaines »", url: "https://dabafinance.com/fr/nouvelles/First-Circle-Capital-lve-un-fonds-de-26-millions-pour-soutenir-les-fintechs-africaines" },
+      { name: "TechAfricaNews - « First Circle Capital closes $26 million African fintech fund »", url: "https://techafricanews.com/2026/11/18/first-circle-capital-closes-26-million-african-fintech-fund/" },
+    ],
+    body: [
+      P(`Réuni à Kampala le 18 novembre 2026, First Circle Capital a annoncé la clôture définitive de son premier fonds, First Circle Africa Fund I, à 26 millions de dollars - au-delà de son objectif initial de 25 millions. Les souscripteurs incluent l'IFC (filiale de la Banque mondiale), l'institution française Bpifrance et FSD Africa, qui s'ajoutent à des engagements antérieurs de We-Fi (2 millions de dollars) et du Dutch Good Growth Fund (3 millions).`),
+      P(`Le fonds cible les start-up fintech en phase d'amorçage et de pré-amorçage dans cinq zones : Nigeria, Kenya, Égypte, Afrique du Sud et Afrique francophone. Cette dernière inclusion reste rare : le capital-risque continental, très concentré sur les hubs anglophones (Lagos, Nairobi, Le Caire, Johannesburg), investit nettement moins dans les écosystèmes francophones.`),
+      P(`Le contexte reste pourtant difficile. Selon La Presse, les start-up africaines ont levé environ 3,02 milliards de dollars sur l'année 2026, mais de façon très inégale : la Tunisie, par exemple, n'a capté que 410 000 dollars sur l'ensemble de la période.`),
+      P(`Pour les entrepreneurs de la diaspora, ce type de véhicule - comme LoftyInc Capital ou Chui Ventures, qui ont aussi bouclé des fonds récemment - signale un intérêt institutionnel qui se maintient malgré le ralentissement mondial du capital-risque, même si les porteurs de projets francophones restent, en proportion, les grands perdants de la répartition des montants levés.`),
+    ],
+  },
+  {
+    slug: "bamby-guyane-danse-avec-les-stars-saison-16",
+    title: "La Guyanaise Bamby rejoint le casting de « Danse avec les stars »",
+    standfirst:
+      "TF1 a officialisé la participation de la chanteuse de dancehall à la saison 16 de l'émission, attendue début 2027. Une nouvelle vitrine nationale pour une artiste ultramarine jusqu'ici surtout connue dans les Caraïbes.",
+    volet: "culture",
+    kind: "info",
+    author: "La rédaction",
+    role: "Culture",
+    date: "2026-12-13",
+    reading: 3,
+    tags: ["Guyane", "Culture", "Télévision"],
+    sources: [
+      { name: "Konbini - « Bamby rejoint le casting de la saison 16 de Danse avec les stars aux côtés de Jenifer »", url: "https://konbini.com/popculture/bamby-rejoint-le-casting-de-la-saison-16-de-danse-avec-les-stars-aux-cotes-de-jenifer" },
+      { name: "Ozap - « Danse avec les stars : qui est Bamby, la chanteuse aux millions de streams qui rejoint le concours de TF1 ? »", url: "https://www.ozap.com/actu/danse-avec-les-stars-qui-est-bamby-la-chanteuse-aux-millions-de-streams-qui-rejoint-le-concours-de-tf1/658352" },
+      { name: "Paris Match Belgique - « Après Mask Singer, Chantal Ladesou rejoint le parquet de Danse avec les stars »", url: "https://www.parismatch.be/culture/medias/2026/12/08/apres-mask-singer-chantal-ladesou-rejoint-le-parquet-de-danse-avec-les-stars-WRY6L3MXEVCWVGURCOPAVDAMZU/" },
+    ],
+    body: [
+      P(`TF1 a annoncé le 7 décembre 2026 que la chanteuse guyanaise Bamby, figure du dancehall francophone depuis 2015, fera partie du casting de la saison 16 de « Danse avec les stars », attendue début 2027 aux côtés de Jenifer et de l'humoriste Chantal Ladesou, annoncées dans la même vague.`),
+      P(`Révélée avec les titres « Run Di Place » et « Who Mad Again », cumulant plusieurs millions d'écoutes en streaming, l'artiste originaire de Guyane rejoint ainsi une émission grand public où les artistes ultramarins restent peu représentés, en dépit d'un vivier musical dense dans les Antilles et en Guyane.`),
+      P(`Sa participation précède un premier concert prévu à l'Olympia, à Paris, le 23 novembre 2027 - une étape supplémentaire dans une carrière jusque-là construite surtout sur la scène caribéenne et les plateformes de streaming.`),
+      P(`À ne pas confondre avec l'humoriste Samuel Bambi, vainqueur de la saison 15 de la même émission en avril 2026 : les deux noms, proches phonétiquement, ont créé une confusion relevée par plusieurs médias au moment de l'annonce.`),
+    ],
+  },
+
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",

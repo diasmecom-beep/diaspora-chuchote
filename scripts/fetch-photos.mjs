@@ -19,6 +19,11 @@ const UA = "diaspora-chuchote/1.0 (https://diaspora-chuchote.vercel.app; diasmec
 
 // Termes de recherche Wikimedia Commons par slug (sinon : tags puis titre).
 const QUERIES = {
+  "fra-rapport-racisme-discrimination-emploi-2026": "European Union flags building",
+  "fida-transferts-fonds-afrique-124-milliards-2025": "mobile money agent Africa",
+  "cote-ivoire-diaspora-bond-pnd-2026-2030": "Abidjan Plateau skyline",
+  "first-circle-capital-fonds-26-millions-fintech-afrique": "Kampala Uganda city",
+  "bamby-guyane-danse-avec-les-stars-saison-16": "Cayenne Guyane street",
   "nahel-cassation-requalification-2026": "courthouse France building",
   "miss-univers-2025-polemiques-olivia-yace": "beauty pageant stage",
   "ouragan-melissa-caraibes-reconstruction": "hurricane damage Caribbean",
