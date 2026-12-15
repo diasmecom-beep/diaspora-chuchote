@@ -6,6 +6,129 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "haiti-carrefour-operation-anti-gangs-decembre-2026",
+    title: "Haïti : l'offensive contre les gangs à Carrefour fait fuir des milliers d'habitants",
+    standfirst:
+      "Lancée le 2 décembre par la police haïtienne, des soldats salvadoriens et une société de sécurité privée, l'opération vise à reprendre une commune stratégique tenue par un gang depuis près de trois ans. Le bilan humain s'alourdit.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-15",
+    reading: 4,
+    tags: ["Haïti", "Caraïbes", "Sécurité"],
+    sources: [
+      { name: "Al Jazeera - « Battle against armed gangs leaves Haitian neighbourhood under siege »", url: "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege" },
+      { name: "Al Jazeera - « Salvadoran troops in Haiti seize critical infrastructure from gangs »", url: "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs" },
+      { name: "DH Net (AFP) - « En Haïti, des centaines d'habitants fuient les combats entre gangs et forces de sécurité »", url: "https://www.dhnet.be/dernieres-depeches/2026/12/10/en-haiti-des-centaines-dhabitants-fuient-les-combats-entre-gangs-et-forces-de-securite-OIHATHHLCRHHPIHK3WAEUBQHVY/" },
+      { name: "Africanews - « Haiti sees glimmer of hope as security forces push gangs back »", url: "https://www.africanews.com/amp/2026/12/07/haiti-sees-glimmer-of-hope-as-security-forces-push-gangs-back/" },
+    ],
+    body: [
+      P(`Le 2 décembre 2026, la police nationale haïtienne, les garde-côtes, des soldats salvadoriens et la société de sécurité privée Vectus Global ont lancé une offensive conjointe sur Carrefour, commune de l'agglomération de Port-au-Prince tenue par un gang depuis près de trois ans et qui borde la route nationale 2, axe stratégique vers le sud-ouest du pays.`),
+      P(`Les autorités revendiquent des premiers succès : l'armée haïtienne affirme avoir repris le contrôle du pénitencier national, la plus grande prison du pays, tandis que la force de soutien international mandatée par l'ONU indique avoir procédé à une quarantaine d'arrestations près de l'aéroport international.`),
+      P(`Le coût humain de l'opération s'alourdit. Selon l'Organisation internationale pour les migrations, plus de 2 800 personnes ont été déplacées dans la zone entre le 1er et le 9 décembre. Des habitants témoignent de pénuries d'eau potable et de nourriture, les banques étant fermées dans le quartier. Le 11 décembre, Al Jazeera décrivait toujours le quartier comme assiégé.`),
+      P(`Le président salvadorien Nayib Bukele, dont les troupes participent à l'opération, a affirmé que les gangs utilisaient délibérément les civils comme boucliers. Le recours à des soldats étrangers et à une société de sécurité privée aux côtés des forces haïtiennes illustre les limites des moyens locaux face à des gangs qui contrôlaient jusqu'ici une large part de la capitale.`),
+    ],
+  },
+  {
+    slug: "loi-presomption-usage-legal-armes-policiers-2026",
+    title: "France : le Parlement adopte définitivement la loi sur l'usage des armes par les forces de l'ordre",
+    standfirst:
+      "Le Sénat a voté le 20 novembre, dans les mêmes termes que l'Assemblée, un texte qui instaure une présomption de légalité pour les policiers et gendarmes ayant fait usage de leur arme. La gauche, des associations de défense des droits et le Conseil national des barreaux dénoncent un risque d'impunité.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-15",
+    reading: 5,
+    tags: ["Violences policières", "Parlement", "France"],
+    sources: [
+      { name: "Public Sénat - « La proposition de loi instaurant une présomption de légitime défense pour les forces de l'ordre définitivement adoptée par le Parlement »", url: "https://www.publicsenat.fr/actualites/politique/la-proposition-de-loi-instaurant-une-presomption-de-legitime-defense-pour-les-forces-de-lordre-definitivement-adoptee-par-le-parlement-apres-le-vote-du-senat" },
+      { name: "Le Club des juristes - « Le Parlement adopte la proposition de loi sur la présomption de légitime défense des forces de l'ordre »", url: "https://www.leclubdesjuristes.com/?p=18547" },
+      { name: "Slate - « Présomption de légitime défense pour les forces de l'ordre : pourquoi cette proposition de loi pose problème »", url: "https://www.slate.fr/societe/presomption-legitime-defense-forces-ordre-proposition-loi-pose-probleme-texte-assemblee-police-gendarmes-violences-policieres-droit-justice-france" },
+      { name: "Amnesty International France - « En adoptant la loi sur la présomption de légitime défense des forces de l'ordre, le Sénat pourrait favoriser l'impunité policière en France »", url: "https://www.amnesty.fr/communiques/en-adoptant-la-loi-sur-la-presomption-de-legitime-defense-des-forces-de-lordre-le-senat-pourrait-favoriser-limpunite-policiere-en-france/" },
+    ],
+    body: [
+      P(`Le 20 novembre 2026, le Sénat a adopté définitivement, par 205 voix contre 110, une proposition de loi sur l'usage des armes par les policiers et gendarmes, dans les mêmes termes que l'Assemblée nationale, qui l'avait votée le 7 juillet par 313 voix. Le texte avait été déposé sous l'intitulé « présomption de légitime défense pour les forces de l'ordre ».`),
+      P(`Le gouvernement en a toutefois réécrit le contenu en cours de navette : il ne modifie pas le régime de la légitime défense prévu par le code pénal, mais instaure une présomption de respect du cadre légal d'usage des armes par les agents, ce que plusieurs juristes qualifient de « présomption d'usage légal ». Concrètement, la charge de la preuve pèserait davantage sur qui conteste la version des forces de l'ordre que sur l'agent mis en cause.`),
+      P(`La Ligue des droits de l'homme dénonce un « permis de tuer », tandis qu'Amnesty International et le Conseil national des barreaux ont alerté sur un risque d'impunité policière et plaidé pour une saisine du Conseil constitutionnel, considérant le dispositif contraire au principe d'égalité devant la loi. Les défenseurs du texte, côté droite et macronistes, y voient une sécurisation nécessaire de l'action des agents face à des mises en cause judiciaires jugées trop fréquentes.`),
+      P(`Le débat s'inscrit dans un climat déjà tendu, marqué ces dernières semaines par plusieurs décisions de justice concernant des violences policières à caractère raciste. Pour les associations, ce texte pourrait rendre plus difficile l'établissement de responsabilités dans des affaires où les personnes concernées sont, de manière disproportionnée, issues des diasporas africaines et afrodescendantes.`),
+    ],
+  },
+  {
+    slug: "immobilier-diaspora-risques-fraude-fonciere-2026",
+    title: "Immobilier en Afrique : l'argent de la diaspora attire aussi les fraudeurs fonciers",
+    standfirst:
+      "Logements locatifs, résidences secondaires, terrains : l'immobilier reste le placement préféré de la diaspora africaine, estimé à des dizaines de milliards de dollars. Mais la vente de titres frauduleux et les doubles cessions de terrains restent le principal risque, alertent plusieurs analyses récentes.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-15",
+    reading: 4,
+    tags: ["Diaspora", "Immobilier", "Sénégal", "Côte d'Ivoire"],
+    sources: [
+      { name: "Forbes Afrique - « Diaspora : un capital de 100 milliards $ qui redessine l'immobilier africain »", url: "https://forbesafrique.com/diaspora-un-capital-de-100-milliards-qui-redessine-limmobilier-africain/" },
+      { name: "La Nouvelle Tribune - « Immobilier africain : transformer l'argent de la diaspora en projets fiables ? Mirage ou réalités »", url: "https://lanouvelletribune.info/2026/12/immobilier-africain-transformer-largent-de-la-diaspora-en-projets-fiables-mirage-ou-realites/" },
+      { name: "Les Afriques - « Pourquoi investir dans l'immobilier en Afrique en 2026 »", url: "https://lesafriques.com/2026/09/investir-dans-limmobilier-en-afrique-guide-pays-par-pays-2026/" },
+    ],
+    body: [
+      P(`Dans plusieurs pays, la diaspora africaine est devenue un acteur central du marché immobilier. Forbes Afrique évalue à environ 100 milliards de dollars le capital de la diaspora qui redessine aujourd'hui l'immobilier du continent, un poids qui représenterait, selon le même média, entre 10 % et 15 % du PIB de pays comme le Sénégal ou le Cap-Vert. Au Maroc, une étude du Haut-Commissariat au Plan, relayée par Les Afriques, chiffre à 40,7 % la part de l'immobilier dans les investissements déclarés par les Marocains résidant à l'étranger.`),
+      P(`Le secteur attire par ses rendements : selon le guide pays par pays publié par Les Afriques, les rendements bruts atteignent environ 10 % en centre-ville d'Abidjan et jusqu'à 14 % en périphérie. L'achat y est en général ouvert aux non-résidents, au Maroc comme au Sénégal, en Côte d'Ivoire ou en Tunisie, via une procuration notariée et le circuit bancaire officiel.`),
+      P(`Mais cet engouement s'accompagne d'un risque identifié par plusieurs analyses, dont celle publiée en décembre par La Nouvelle Tribune : la fraude foncière, notamment la vente de titres falsifiés ou la double cession d'un même terrain à plusieurs acquéreurs, souvent profitant de la distance et de la méconnaissance du droit local par les membres de la diaspora. La vérification du titre de propriété auprès des services fonciers reste, selon ces analyses, la précaution la plus citée.`),
+      P(`Pour transformer les transferts de la diaspora en investissement réellement productif plutôt qu'en projets fragiles, les mêmes sources appellent à une professionnalisation des intermédiaires - notaires, promoteurs, courtiers - et à un renforcement du contrôle des transactions par les administrations foncières nationales.`),
+    ],
+  },
+  {
+    slug: "guadeloupe-chu-cyberattaque-un-mois-apres-2026",
+    title: "Un mois après la cyberattaque, le CHU de Guadeloupe fonctionne toujours en mode dégradé",
+    standfirst:
+      "Attaqué dans la nuit du 21 novembre, le seul centre hospitalier universitaire de l'archipel a vu ses systèmes informatiques et sa téléphonie paralysés. Début décembre, la chirurgie reprend progressivement mais la chimiothérapie reste suspendue et aucune date de retour à la normale n'est annoncée.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-15",
+    reading: 4,
+    tags: ["Guadeloupe", "Santé", "Cybersécurité"],
+    sources: [
+      { name: "DH Net (AFP) - « France : le CHU de Guadeloupe victime d'une cyberattaque de grande ampleur »", url: "https://www.dhnet.be/dernieres-depeches/2026/11/23/france-le-chu-de-guadeloupe-victime-dune-cyberattaque-de-grande-ampleur-GFQKBEZRNVA7JOJWPZEX5P22F4/" },
+      { name: "Le Quotidien du Médecin - « Le CHU de Guadeloupe victime d'une « cyberattaque de grande ampleur » »", url: "https://www.lequotidiendumedecin.fr/hopital/le-chu-de-guadeloupe-victime-dune-cyberattaque-de-grande-ampleur" },
+      { name: "RCI Guadeloupe - « CHU de Guadeloupe : une nouvelle panne informatique d'ampleur paralyse l'hôpital »", url: "https://rci.fm/guadeloupe/infos/Sante/CHU-de-Guadeloupe-une-panne-informatique-dampleur-paralyse-lhopital" },
+      { name: "Outremers 360 - « Cyberattaque au CHU de Guadeloupe : la chimiothérapie de nouveau suspendue »", url: "https://outremers360.com/bassin-atlantique-appli/cyberattaque-au-chu-de-guadeloupe-la-chimiotherapie-de-nouveau-suspendue" },
+    ],
+    body: [
+      P(`Dans la nuit du 21 novembre 2026, le CHU de Guadeloupe - seul centre hospitalier universitaire de l'archipel - a été frappé par une cyberattaque de grande ampleur. Le plan blanc a été déclenché dès le lendemain matin et le parquet de Paris a confié l'enquête à l'office anti-cybercriminalité le 23 novembre. Le 29 novembre, l'établissement a confirmé l'exfiltration d'environ 30 Go de données.`),
+      P(`Près d'un mois et demi plus tard, l'hôpital fonctionne toujours sans informatique ni téléphonie, les soignants étant contraints de prescrire sur papier. Début décembre, la chirurgie reprend progressivement, en priorité pour les prises en charge les plus lourdes, mais la chimiothérapie a de nouveau été suspendue le 2 décembre et la radiothérapie demeure interrompue. Pour les urgences, l'établissement demande à la population de ne se déplacer qu'en cas d'urgence vitale, après avoir contacté le Samu via le 15, dont le centre d'appel n'a pas été touché par l'attaque.`),
+      P(`Aucune date de retour à la normale n'a été communiquée ; la ministre de la Santé avait évoqué un délai de plusieurs jours à plusieurs semaines. Pour la population guadeloupéenne, qui dépend de cet établissement unique pour les soins les plus spécialisés, l'incertitude pèse en particulier sur les patients en traitement contre le cancer.`),
+      P(`Cet épisode s'ajoute à une série de cyberattaques ayant visé des hôpitaux ultramarins ces derniers mois, dont celle touchant le groupement hospitalier de La Réunion, et relance le débat sur la vulnérabilité numérique des établissements de santé des territoires d'outre-mer.`),
+    ],
+  },
+  {
+    slug: "startups-africaines-financement-recul-2026",
+    title: "Financement des start-up africaines : un repli en 2026 malgré un sursaut de fin d'année",
+    standfirst:
+      "Selon les données d'Africa : The Big Deal, les start-up du continent ont levé 2,6 milliards de dollars sur l'année, en recul d'environ 7 % par rapport à 2025. La dette prend une part croissante dans ces financements, signe d'un écosystème plus prudent.",
+    volet: "innovation",
+    kind: "info",
+    author: "La rédaction",
+    role: "Innovation",
+    date: "2026-12-15",
+    reading: 4,
+    tags: ["Startups", "Tech africaine", "Financement"],
+    sources: [
+      { name: "Managers.tn - « 383 levées de fonds et 40 exits effectués par les start-up africaines en 2026 »", url: "https://managers.tn/2026/12/11/383-levees-de-fonds-et-40-exits-effectues-par-les-startups-africaines-en-2026/" },
+      { name: "La Presse (Tunisie) - « Startups : 3,02 milliards de dollars levés en Afrique, la Tunisie ne capte que 410 000 dollars »", url: "https://www.lapresse.tn/2026/12/07/startups-302-milliards-de-dollars-leves-en-afrique-la-tunisie-ne-capte-que-410-000-dollars/" },
+      { name: "Sikafinance - « Tech : les start-up africaines ont levé 281 millions USD en novembre 2026 »", url: "https://www.sikafinance.com/marches/tech-les-startups-africaines-ont-leve-281-millions-usd-en-novembre-2026_66232" },
+    ],
+    body: [
+      P(`Selon les données d'Africa : The Big Deal, reprises début décembre par le média tunisien Managers, les start-up africaines ont levé 2,6 milliards de dollars sur l'ensemble de l'année 2026, en recul d'environ 7 % par rapport à 2025. Le nombre d'opérations d'au moins 100 000 dollars, 383, serait le plus bas enregistré depuis plusieurs années, pour seulement 40 sorties (acquisitions, introductions en Bourse), contre 45 sur la même période l'an dernier.`),
+      P(`Le mois de novembre a toutefois marqué un sursaut : selon Sikafinance, 46 start-up ont levé au total 281 millions de dollars, en hausse de 53 % par rapport aux 183 millions d'octobre. Un rythme qui resterait insuffisant pour rattraper 2025 : selon Managers, il faudrait environ 533 millions de dollars levés en décembre pour atteindre le niveau de l'année précédente, un objectif jugé peu probable au vu de la tendance.`),
+      P(`La prudence des investisseurs se traduit aussi dans la structure des financements : un rapport annuel sur le capital-risque technologique africain, cité par ces mêmes sources, indique que la dette a représenté 41 % du capital total déployé, contre 31 % en 2024. La Presse Tunisie relève par ailleurs que la fintech continue de concentrer l'essentiel des montants levés, et que plus d'une vingtaine d'entreprises de l'écosystème ont fermé ou réduit leurs activités sur certains marchés cette année.`),
+      P(`Si les grands pôles (Nigeria, Kenya, Égypte, Afrique du Sud) restent dominants, l'Afrique francophone demeure largement en retrait de ces financements - la Tunisie, par exemple, n'a capté que 410 000 dollars sur l'ensemble de la période selon La Presse. Un signal suivi de près par les investisseurs et entrepreneurs de la diaspora, qui jouent un rôle croissant dans le financement d'amorçage de ces jeunes pousses.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
