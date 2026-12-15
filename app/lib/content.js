@@ -6,6 +6,81 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "cedeao-senegal-presidence-sommet-abuja-decembre-2026",
+    title: "CEDEAO : le Sénégal prend la présidence tournante lors d'un sommet sous tension à Abuja",
+    standfirst:
+      "Réunis le 13 décembre à Abuja pour la 70e session ordinaire, les chefs d'État ont confié au Sénégalais Bassirou Diomaye Faye la présidence en exercice de l'organisation, tandis que le général Birame Diop prêtait serment comme président de la Commission.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-15",
+    reading: 4,
+    tags: ["CEDEAO", "Sénégal", "Intégration régionale"],
+    sources: [
+      { name: "Dakaractu - « Sommet de la CEDEAO à Abuja : Diomaye Faye appelle à un sursaut collectif, Birame Diop prête serment »", url: "https://www.dakaractu.com/Sommet-de-la-CEDEAO-a-Abuja-Diomaye-Faye-appelle-a-un-sursaut-collectif-Birame-Diop-prete-serment_a279165.html" },
+      { name: "La Nouvelle Tribune - « CEDEAO : une brigade antiterroriste attendue dès juillet 2027, voici les décisions du 70e sommet »", url: "https://lanouvelletribune.info/2026/12/cedeao-une-brigade-antiterroriste-attendue-des-juillet-2027-voici-les-decisions-du-70e-sommet/" },
+      { name: "Senego - « Bassirou Diomaye Faye ouvre à Abuja le 70e sommet de la CEDEAO, entre dialogue et intégration »", url: "https://senego.com/bassirou-diomaye-faye-ouvre-a-abuja-le-70e-sommet-de-la-cedeao-entre-dialogue-et-integration_2034493.html" },
+      { name: "allAfrica - « Afrique de l'Ouest : CEDEAO - Pourquoi la présidence du Sénégal est à la fois une victoire et un test majeur »", url: "https://fr.allafrica.com/stories/202512160283.html" },
+    ],
+    body: [
+      P(`Le dimanche 13 décembre 2026, les chefs d'État et de gouvernement de la Communauté économique des États de l'Afrique de l'Ouest se sont réunis à Abuja pour la 70e session ordinaire de leur Conférence. C'est la première qu'a présidée Bassirou Diomaye Faye depuis sa désignation, en juillet, comme président en exercice de l'organisation pour un mandat d'un an. Le président sénégalais a plaidé pour une intégration régionale « dont les populations puissent voir les effets concrets », appelant notamment à lever les barrières non tarifaires entre pays membres et à améliorer la collecte du prélèvement communautaire qui finance l'institution.`),
+      P(`Le sommet a aussi été marqué par la prestation de serment du général Birame Diop, élu à la tête de la Commission de la CEDEAO pour la période 2026-2030 - une première pour un ressortissant sénégalais à ce poste. Le Sénégal cumule ainsi la présidence tournante de la Conférence des chefs d'État et celle, exécutive, de la Commission, une double casquette que plusieurs commentateurs ouest-africains présentent comme une responsabilité autant qu'une épreuve, dans une région encore marquée par les coups d'État et les tensions sécuritaires de ces dernières années.`),
+      P(`Sur le plan sécuritaire, les chefs d'État ont validé une feuille de route pour rendre pleinement opérationnelle, d'ici juillet 2027, la force antiterroriste régionale dont le principe - une brigade d'environ 1 650 hommes - avait été acté dès décembre 2023. Plusieurs chefs d'État ou leurs représentants ont fait le déplacement à Abuja, dont le président béninois Romuald Wadagni et le vice-président ivoirien Tiémoko Meyliet Koné, venu représenter le chef de l'État de Côte d'Ivoire.`),
+      P(`Pour les diasporas ouest-africaines, qui pèsent directement dans les débats sur la libre circulation, la monnaie unique « eco » ou les corridors commerciaux de la ZLECAf, l'enjeu de ce sommet dépasse le symbole : il s'agit de savoir si l'organisation régionale, encore fragilisée par les retraits du Mali, du Burkina Faso et du Niger ces dernières années, parvient à retrouver un cap commun sous la présidence sénégalaise.`),
+    ],
+  },
+  {
+    slug: "proces-zecler-policiers-condamnes-racisme-novembre-2026",
+    title: "Agression de Michel Zecler : trois policiers condamnés pour des violences aggravées par le racisme",
+    standfirst:
+      "Six ans après avoir roué de coups le producteur de musique dans son studio parisien, les trois fonctionnaires jugés ont été reconnus coupables par la cour criminelle départementale de Paris, qui a retenu la circonstance aggravante de racisme.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-15",
+    reading: 5,
+    tags: ["Violences policières", "Racisme", "Justice"],
+    sources: [
+      { name: "DH/Belga - « Procès Zecler : les policiers condamnés à des peines de un à deux ans de prison ferme »", url: "https://www.dhnet.be/dernieres-depeches/2026/11/20/proces-zecler-les-policiers-condamnes-a-des-peines-de-un-a-deux-ans-de-prison-ferme-ERBEOQAHOJBZNHPA7O5MIW7AME/" },
+      { name: "Euronews - « Procès Zecler : les trois policiers condamnés à de la prison ferme »", url: "https://fr.euronews.com/2026/11/21/proces-zecler-les-trois-policiers-condamnes-a-de-la-prison-ferme" },
+      { name: "Al Jazeera - « Three French police officers sentenced over racist assault on Black man »", url: "https://www.aljazeera.com/news/2026/11/21/three-french-police-officers-sentenced-over-racist-assault-on-black-man" },
+      { name: "La Gazette de France - « Policiers condamnés pour Zecler : des peines plus dissuasives auraient été plus efficaces »", url: "https://www.lagazettefrance.fr/article/policiers-condamnes-pour-zecler-des-peines-plus-dissuasives-auraient-ete-plus-efficaces" },
+    ],
+    body: [
+      P(`La cour criminelle départementale de Paris a rendu, le 20 novembre 2026, son verdict dans l'affaire Michel Zecler : les trois policiers jugés pour l'agression du producteur de musique, en novembre 2020 dans son studio parisien, ont été reconnus coupables de violences volontaires aggravées. La cour a retenu la circonstance aggravante de racisme ainsi que le faux en écriture publique, les fonctionnaires ayant rédigé un procès-verbal mettant en cause la victime, démenti par les images de vidéosurveillance de son studio.`),
+      P(`Les peines varient selon le degré d'implication de chacun : Aurélien Lapersonne a été condamné à cinq ans d'emprisonnement dont deux ans ferme, Philippe Tondeux à cinq ans dont dix-huit mois ferme, et Pierre Plantier à cinq ans dont un an ferme aménagé sous bracelet électronique. Le ministère public avait requis des peines nettement plus lourdes, de quatre à six ans de prison ferme selon les prévenus. Les trois hommes sont par ailleurs interdits définitivement d'exercer dans la police, avec effet immédiat, et disposaient de dix jours pour faire appel de la décision.`),
+      P(`L'affaire, qui avait suscité une vive émotion fin 2020 après la diffusion des images de l'agression, est devenue un cas emblématique du débat sur les violences policières à caractère raciste en France. Michel Zecler avait estimé, à l'annonce du verdict, que des peines « plus dissuasives » auraient pu être « plus efficaces », tout en disant respecter la décision de la justice.`),
+      P(`Pour les associations antiracistes, ce verdict - six ans après les faits - illustre à la fois la difficulté à faire reconnaître le caractère raciste de violences policières devant un tribunal français, et la lenteur des procédures lorsque les mis en cause sont des agents de la force publique. Le Groupe d'experts des Nations unies sur les personnes d'ascendance africaine a lui-même relevé, dans ses travaux récents, que les affaires emblématiques de ce type aboutissent rarement à une responsabilisation pleine et entière.`),
+    ],
+  },
+  {
+    slug: "bad-initiative-engagement-diaspora-paris-novembre-2026",
+    title: "La Banque africaine de développement veut transformer l'épargne de la diaspora en investissements productifs",
+    standfirst:
+      "Réunie à Paris le 9 novembre, la BAD a présenté son « Initiative Engagement avec la diaspora », conçue pour canaliser vers des projets productifs les quelque 124 milliards de dollars envoyés chaque année par les diasporas africaines.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-15",
+    reading: 4,
+    tags: ["BAD", "Diaspora", "Investissement"],
+    sources: [
+      { name: "Fraternité Matin - « Paris : la BAD présente son Initiative “Engagement avec la diaspora” pour accélérer la transformation du continent »", url: "https://www.fratmat.info/article/2645639/economie/paris-la-bad-presente-son-initiative-engagement-avec-la-diaspora-pour-accelerer-la-transformation-du-continent" },
+      { name: "allAfrica - « BAD - Initiative “Engagement avec la diaspora” pour le développement du continent »", url: "https://fr.allafrica.com/stories/202611230004.html" },
+      { name: "Connectionivoirienne - « Diaspora africaine : la BAD veut transformer les transferts de fonds en investissements productifs »", url: "https://connectionivoirienne.net/2026/11/04/diaspora-africaine-la-bad-veut-transformer-les-transferts-de-fonds-en-investissements-productifs/" },
+    ],
+    body: [
+      P(`La Banque africaine de développement (BAD) a présenté, le 9 novembre 2026 à Paris, son « Initiative Engagement avec la diaspora », en marge du Forum de Paris sur la paix. La rencontre, organisée aux Salons Hoche, a réuni le président de l'institution, Sidi Ould Tah, aux côtés de responsables politiques, d'investisseurs et de représentants des diasporas africaines d'Europe et d'Amérique du Nord.`),
+      P(`L'initiative se présente comme le prolongement de « l'Appel de Brazzaville », lancé lors des Assemblées annuelles 2026 de la BAD, et vise à faire des diasporas africaines des partenaires à part entière du financement du développement du continent - au-delà de leur seul rôle, déjà considérable, d'expéditrices de fonds vers leurs familles. Selon la banque, les transferts de la diaspora africaine ont dépassé 124 milliards de dollars en 2025.`),
+      P(`Concrètement, les discussions ont porté sur trois leviers : l'essor des obligations « diaspora bonds », déjà expérimentées par plusieurs États africains pour financer des infrastructures ; le soutien à l'investissement direct des diasporas dans des start-up et des PME locales ; et la mise en place d'instruments de réduction du risque, censés rassurer des investisseurs qui restent souvent échaudés par l'instabilité réglementaire ou monétaire de certains marchés.`),
+      P(`Aucun montant précis n'a été rendu public à l'issue de la rencontre parisienne quant au capital effectivement mobilisé. Mais l'initiative confirme une tendance de fond : après les emprunts obligataires nationaux comme celui du Burkina Faso, c'est l'institution panafricaine elle-même qui cherche désormais à structurer, à l'échelle du continent, le passage de l'argent envoyé « à la maison » vers des investissements générateurs d'emplois et de croissance.`),
+    ],
+  },
+
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
