@@ -6,6 +6,108 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  // ───────────────────────  ÉDITION DU 16 DÉCEMBRE (APRÈS-MIDI)  ───────────────────────
+  {
+    slug: "senegal-deuxieme-journee-nationale-diaspora-2026",
+    title: "Sénégal : la diaspora en vedette d'une deuxième Journée nationale, ce 17 décembre",
+    standfirst:
+      "Le président Bassirou Diomaye Faye préside, à Diamniadio, la deuxième édition de cette journée instituée en 2025. Assurance rapatriement, cartes consulaires et transformation de l'épargne en investissement figurent au programme.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-16",
+    reading: 4,
+    tags: ["Sénégal", "Diaspora", "Investissement"],
+    sources: [
+      { name: "Seneweb - « 2ème édition de la journée nationale de la Diaspora : les instructions de Diomaye Faye au ministre Cheikh Niang »", url: "https://www.seneweb.com/fr/news/Societe/2eme-edition-de-la-journee-nationale-de-la-diaspora-les-instructions-de-diomaye-faye-au-ministre-cheikh-niang_n_999004679.html" },
+      { name: "Seneweb - « Journée nationale de la diaspora : décryptage des réformes sur l'assurance rapatriement et les cartes consulaires »", url: "https://www.seneweb.com/fr/news/Societe/journee-nationale-de-la-diaspora-decryptage-des-reformes-sur-lassurance-rapatriement-et-les-cartes-consulaires_n_999006599.html" },
+      { name: "Seneweb - « Journée nationale de la diaspora : les quatre propositions d'Aar Sunu Diaspora pour transformer l'épargne en investissement »", url: "https://www.seneweb.com/fr/news/Societe/journee-nationale-de-la-diaspora-les-quatre-propositions-daar-sunu-diaspora-pour-transformer-lepargne-en-investissement_n_999006558.html" },
+      { name: "Senegal24News - « Sénégal : la 2e Journée nationale de la Diaspora prévue le 17 décembre »", url: "https://www.senegal24news.com/actualites/senegal-2e-journee-nationale-diaspora-17-decembre/" },
+    ],
+    body: [
+      P(`Le Sénégal organise ce 17 décembre 2026, au Centre international de conférences Abdou Diouf (CICAD) de Diamniadio, la deuxième édition de sa Journée nationale de la diaspora, sous la présidence de Bassirou Diomaye Faye. Instituée par décret le 16 juillet 2025, cette journée consacre la reconnaissance officielle de la contribution des Sénégalais de l'extérieur à la vie nationale.`),
+      P(`Selon plusieurs médias sénégalais, cette édition doit mettre l'accent sur la valorisation des ressources intellectuelles, scientifiques et techniques de la diaspora, et dresser un premier bilan des engagements pris lors de la rencontre inaugurale de 2025 - notamment les réformes annoncées sur l'assurance rapatriement et les cartes consulaires.`),
+      P(`Le collectif Aar Sunu Diaspora doit y porter quatre propositions pour transformer l'épargne de la diaspora en investissement productif, dont la création d'un fonds dédié ou de « diaspora bonds ». Le sujet pèse lourd : les transferts de fonds vers le Sénégal avaient déjà dépassé 2 200 milliards de FCFA en 2024, en nette hausse sur un an, selon des données bancaires régulièrement citées par la presse locale.`),
+      P(`Reste à savoir si cette deuxième édition débouchera sur des mesures concrètes et vérifiables - un point sur lequel plusieurs collectifs de la diaspora promettent de rester vigilants.`),
+    ],
+  },
+  {
+    slug: "bobigny-policiers-bac-condamnes-violences-racistes-2026",
+    title: "Violences racistes à Saint-Denis : trois policiers de la BAC condamnés à de la prison ferme",
+    standfirst:
+      "Le tribunal correctionnel de Bobigny a statué le 7 décembre sur l'interpellation violente, en mars 2025, d'un sans-abri algérien. Des messages WhatsApp échangés entre les policiers contenaient des insultes racistes.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-16",
+    reading: 4,
+    tags: ["Violences policières", "Racisme", "Justice"],
+    sources: [
+      { name: "Observ'Algérie - « France : trois policiers condamnés à de la prison ferme pour des violences sur un SDF algérien »", url: "https://observalgerie.com/2026/12/08/faits-divers/france-trois-policiers-condamnes-a-de-la-prison-ferme-pour-des-violences-sur-un-sdf-algerien/" },
+      { name: "Observ'Algérie - « France : un Algérien de 34 ans passé à tabac par trois policiers, le parquet réclame de la prison ferme »", url: "https://observalgerie.com/2026/11/29/faits-divers/france-un-algerien-de-34-ans-passe-a-tabac-par-trois-policiers-le-parquet-reclame-de-la-prison-ferme/" },
+      { name: "Algérie360 - « Policiers de la BAC de Saint-Denis condamnés »", url: "https://www.algerie360.com/policiers-bac-saint-denis-condamnes-algerien/" },
+      { name: "Le Courrier de l'Atlas - « Trois policiers de la BAC condamnés pour violences aggravées à Saint-Denis »", url: "https://www.lecourrierdelatlas.com/policiers-bac-saint-denis-condamnes-violences-racistes/" },
+    ],
+    body: [
+      P(`Le tribunal correctionnel de Bobigny a condamné, le 7 décembre 2026, trois policiers de la brigade anticriminalité (BAC) de Saint-Denis pour des violences commises contre un homme sans domicile fixe de nationalité algérienne. Les faits remontent au 19 mars 2025, lors d'une opération menée contre la vente de cigarettes à la sauvette.`),
+      P(`Le procès, ouvert fin novembre 2026, a mis en lumière des échanges de messages entre les policiers sur WhatsApp, contenant des insultes à caractère raciste visant la victime. Les versions divergent sur le déroulé de l'interpellation : les policiers soutiennent que l'homme est monté volontairement dans leur véhicule, ce que la victime conteste. Selon Observ'Algérie, un quatrième agent était par ailleurs poursuivi pour complicité.`),
+      P(`Plusieurs médias font état de peines de prison ferme, de l'ordre d'un à deux ans selon les fonctionnaires concernés. Cette décision intervient alors que le débat sur le traitement judiciaire des violences policières à caractère raciste reste vif en France, entre mobilisation des associations de défense des droits et contestation de cette lecture par une partie des syndicats policiers.`),
+      P(`Ce jugement relance, une nouvelle fois, la question de la reconnaissance judiciaire du caractère raciste de certaines violences imputées à des agents des forces de l'ordre - un sujet sur lequel la France est régulièrement interpellée par les instances internationales de défense des droits humains.`),
+    ],
+  },
+  {
+    slug: "metiers-en-tension-regularisation-fin-dispositif-2026",
+    title: "Régularisation par le travail : le dispositif « métiers en tension » prend fin au 31 décembre",
+    standfirst:
+      "Le Sénat a rejeté, début novembre, une proposition de loi visant à le pérenniser. Une nouvelle circulaire doit encadrer la régularisation par le travail, sans date de publication confirmée à la mi-décembre.",
+    volet: "emploi",
+    kind: "info",
+    author: "La rédaction",
+    role: "Emploi",
+    date: "2026-12-16",
+    reading: 4,
+    tags: ["Métiers en tension", "Régularisation", "France"],
+    sources: [
+      { name: "Public Sénat - « Régularisation des sans-papiers dans les métiers en tension : que dit l'amendement de compromis entre LR et centristes »", url: "https://www.publicsenat.fr/actualites/parlementaire/regularisation-des-sans-papiers-dans-les-metiers-en-tension-que-dit-lamendement-de-compromis-entre-lr-et-centristes" },
+      { name: "Observ'Algérie - « Titre de séjour en France : une nouvelle circulaire attendue avant fin 2026 »", url: "https://observalgerie.com/2026/11/23/immigration/titre-de-sejour-en-france-une-nouvelle-circulaire-attendue-avant-fin-2026/" },
+      { name: "Exilae - « Métiers en tension 2027 : régularisation des sans-papiers »", url: "https://exilae.fr/metiers-en-tension-2027-regularisation-sans-papiers/" },
+      { name: "Économie Matin - « Métiers en tension : la commission du Sénat écarte la régularisation de plein droit »", url: "https://www.economiematin.fr/?p=237561" },
+    ],
+    body: [
+      P(`Le dispositif de régularisation par le travail fondé sur la liste des « métiers en tension », inscrit à l'article L. 435-4 du code de l'entrée et du séjour des étrangers (CESEDA), arrive à échéance le 31 décembre 2026. Il permettait à des travailleurs étrangers en situation irrégulière, occupant un emploi dans un secteur en pénurie de main-d'œuvre, de solliciter une carte de séjour « salarié » ou « travailleur temporaire ».`),
+      P(`Le 5 novembre 2026, le Sénat a rejeté une proposition de loi qui visait à pérenniser et à faciliter ce mode de régularisation. La ministre déléguée chargée de la Citoyenneté a toutefois annoncé, lors des débats, la publication prochaine d'une nouvelle circulaire sur la régularisation par le travail. À la mi-décembre, plusieurs sites spécialisés en droit des étrangers indiquaient ne pas avoir identifié de texte officiel publié en ce sens.`),
+      P(`Passé le 31 décembre, les personnes concernées devront se tourner vers la procédure de droit commun d'admission exceptionnelle au séjour (article L. 435-1), laissée à la seule appréciation de chaque préfecture, sans critère automatique lié à l'emploi occupé.`),
+      P(`Pour les filières qui emploient massivement des travailleurs étrangers - bâtiment, restauration, aide à domicile, agriculture, secteurs où les diasporas africaines et antillaises sont très présentes - la fin annoncée de cette voie spécifique inquiète employeurs et associations, qui redoutent une hausse du nombre de salariés sans titre de séjour valide au 1er janvier.`),
+    ],
+  },
+  {
+    slug: "bresil-quota-30-pourcent-postes-confiance-echeance-2026",
+    title: "Brésil : l'échéance de fin 2026 approche pour le quota de 30 % de Noirs aux postes de confiance",
+    standfirst:
+      "Un décret fixe au 31 décembre le délai pour que l'administration fédérale atteigne ce seuil dans les postes de direction. Lula a multiplié les annonces sur l'égalité raciale fin novembre, sans bilan chiffré rendu public à ce jour.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-16",
+    reading: 4,
+    tags: ["Brésil", "Quotas raciaux", "Afrodescendants"],
+    sources: [
+      { name: "CUT Brasil - « Lula entrega títulos a quilombolas e reforça compromisso com a reparação histórica »", url: "https://www.cut.org.br/noticias/lula-entrega-titulos-a-quilombolas-e-reforca-compromisso-com-a-reparacao-histori-26bd/" },
+      { name: "Secom / gov.br - « In Brazil, a new decree establishes that 30% of all public trust positions in the federal government are to be occupied by black people »", url: "https://www.gov.br/secom/en/latest-news/in-brazil-a-new-decree-establishes-that-30-of-all-public-trust-positions-in-the-federal-government-are-to-be-occupied-by-black-people" },
+      { name: "gov.br - « Retrato da participação negra na administração pública federal »", url: "https://www.gov.br/servidor/pt-br/observatorio-de-pessoal-govbr/arquivos-2026/retrato-da-participacao-negra-na-administracao-publica-federal-261123.pdf/" },
+      { name: "Folha PE - « Lula sanciona lei que amplia para 30% cotas raciais em concursos federais »", url: "https://www.folhape.com.br/economia/lula-sanciona-lei-que-amplia-para-30-cotas-raciais-em-concursos/415677/" },
+    ],
+    body: [
+      P(`Un décret du gouvernement de Luiz Inácio Lula da Silva fixe au 31 décembre 2026 l'échéance à laquelle l'administration publique fédérale brésilienne doit atteindre un quota minimal de 30 % de personnes noires dans les postes de confiance (« cargos comissionados »), qu'il s'agisse des emplois de libre nomination ou des fonctions réservées aux agents déjà titulaires d'un concours.`),
+      P(`Le 30 novembre 2026, lors de l'événement « Ato Brasil pela Igualdade Racial » au palais présidentiel du Planalto, Lula a présenté une série de mesures pour les communautés noires et quilombolas - dont la remise de 26 titres de propriété foncière à 17 territoires quilombolas - et évoqué la construction, prévue en 2027, de dix « Casas da Igualdade Racial ». Il a aussi évoqué une « dette » historique liée à l'esclavage.`),
+      P(`Un rapport officiel du gouvernement, portant sur des données disponibles jusqu'en septembre 2026, fait état d'une progression de la présence de personnes noires dans les postes de direction depuis 2022, sans confirmer si le seuil de 30 % sera effectivement atteint à l'échéance. Le suivi de l'objectif revient au ministère de la Gestion et de l'Innovation et à celui de l'Égalité raciale.`),
+      P(`Au-delà de la seule haute fonction publique, le Congrès a par ailleurs élargi, par une loi distincte, les quotas raciaux dans les concours fédéraux à 30 % des places, réparties entre candidats noirs ou métis, autochtones et quilombolas. Ces mesures s'inscrivent dans une politique de réparation historique portée par le gouvernement Lula, régulièrement contestée par l'opposition conservatrice.`),
+    ],
+  },
+
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",

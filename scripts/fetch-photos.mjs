@@ -19,6 +19,10 @@ const UA = "diaspora-chuchote/1.0 (https://diaspora-chuchote.vercel.app; diasmec
 
 // Termes de recherche Wikimedia Commons par slug (sinon : tags puis titre).
 const QUERIES = {
+  "senegal-deuxieme-journee-nationale-diaspora-2026": "Dakar conference hall",
+  "bobigny-policiers-bac-condamnes-violences-racistes-2026": "French courthouse justice",
+  "metiers-en-tension-regularisation-fin-dispositif-2026": "construction workers France",
+  "bresil-quota-30-pourcent-postes-confiance-echeance-2026": "Brasilia Planalto palace",
   "nahel-cassation-requalification-2026": "courthouse France building",
   "miss-univers-2025-polemiques-olivia-yace": "beauty pageant stage",
   "ouragan-melissa-caraibes-reconstruction": "hurricane damage Caribbean",
