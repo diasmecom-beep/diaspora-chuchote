@@ -6,6 +6,126 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "mayotte-deux-ans-apres-chido-reconstruction",
+    title: "Mayotte : deux ans après le cyclone Chido, une reconstruction qui patine",
+    standfirst:
+      "Seuls 54 des 674 millions d'euros prévus au budget 2026 pour la reconstruction ont été engagés, selon l'AFP. Un sénateur mahorais a dénoncé devant l'Assemblée nationale une situation « profondément alarmante ».",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-16",
+    reading: 4,
+    tags: ["Mayotte", "Reconstruction", "Outre-mer"],
+    sources: [
+      { name: "La Gazette France (AFP) - « Deux ans après le cyclone Chido, la reconstruction de Mayotte avance difficilement »", url: "https://www.lagazettefrance.fr/article/deux-ans-apres-le-cyclone-chido-la-reconstruction-de-mayotte-avance-difficilement" },
+      { name: "Mayotte Hebdo - « Deux ans après Chido, Mayotte toujours en attente de la refondation »", url: "https://www.mayottehebdo.com/actualite/breves/deux-ans-apres-chido-mayotte-toujours-en-attente-de-la-refondation/" },
+      { name: "Ministère de l'Intérieur - « Se reconstruire après Chido et Dikeledi : bilan d'étape à Mayotte »", url: "https://www.interieur.gouv.fr/actualites/actualites-du-ministere/se-reconstruire-apres-chido-et-dikeledi-bilan-detape-a-mayotte" },
+    ],
+    body: [
+      P(`Deux ans après le passage du cyclone Chido sur Mayotte, le 14 décembre 2024, la reconstruction de l'archipel reste très en retard sur le calendrier annoncé. Selon une dépêche AFP relayée début décembre par plusieurs titres, seuls 54 millions d'euros des 674 millions inscrits au budget 2026 pour la reconstruction avaient été effectivement engagés. Le Premier ministre Sébastien Lecornu, venu sur place en août, avait lui-même jugé le rythme des travaux « trop lent ».`),
+      P(`Face à ce constat, la préfecture a annoncé le lancement d'un examen complet des 309 projets financés par le fonds de reconstruction de Mayotte, afin d'identifier les blocages administratifs ou financiers qui freinent leur mise en œuvre.`),
+      P(`Le 9 décembre, le sénateur mahorais Saïd Omar Oili a interpellé le gouvernement à l'Assemblée nationale, qualifiant la situation de « profondément alarmante » et rappelant que le territoire attend toujours sa « refondation » promise après la catastrophe.`),
+      P(`Le ministère de l'Intérieur présente un bilan plus positif, évoquant un deuxième plan d'évacuation des déchets pour résorber les derniers amas de gravats et la poursuite de la rénovation des établissements scolaires. La société publique de logement SIM évalue de son côté à environ 50 % la part de son parc endommagée par le cyclone, pour un coût de réparation estimé à 72 millions d'euros.`),
+    ],
+  },
+  {
+    slug: "afrique-du-sud-nigeria-tensions-mort-mthatha",
+    title: "Afrique du Sud-Nigeria : la mort d'un ressortissant nigérian à Mthatha ravive la crise diplomatique",
+    standfirst:
+      "Tué par la police municipale le 5 décembre, Peter Nonso Nnodu devient le dernier nom d'une liste qui envenime les relations entre Pretoria et Abuja, sur fond de violences xénophobes récurrentes contre la diaspora nigériane.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-16",
+    reading: 4,
+    tags: ["Afrique du Sud", "Nigeria", "Xénophobie"],
+    sources: [
+      { name: "La Nouvelle Tribune - « Afrique du Sud : la mort d'un Nigérian fait renaître les tensions avec Abuja »", url: "https://lanouvelletribune.info/2026/12/afrique-du-sud-la-mort-dun-nigerian-fait-renaitre-les-tensions-avec-abuja/" },
+      { name: "Sahara Reporters - « Nigerian Man Shot Dead By South African Municipal Police, Consulate Demands Investigation »", url: "https://saharareporters.com/2026/12/09/nigerian-man-shot-dead-south-african-municipal-police-consulate-demands-investigation" },
+      { name: "Eyewitness News - « South Africa-Nigeria diplomatic row: Why Pretoria is pushing back against Femi Fani-Kayode »", url: "https://www.ewn.co.za/2026/11/20/south-africa-nigeria-diplomatic-row-why-pretoria-is-pushing-back-against-femi-fani-kayode" },
+      { name: "Al Jazeera - « Why are Nigeria-South Africa tensions rising amid xenophobic attacks? »", url: "https://www.aljazeera.com/news/2026/6/9/why-are-nigeria-south-africa-tensions-rising-amid-xenophobic-attacks" },
+    ],
+    body: [
+      P(`Peter Nonso Nnodu, un ressortissant nigérian, a été tué le 5 décembre 2026 à Mthatha, dans la province sud-africaine du Cap-Oriental, par des agents de la police municipale. Selon le consulat général du Nigeria à Johannesburg, l'homme était soupçonné de détention de stupéfiants, mais aucune drogue n'a été retrouvée sur lui ; il aurait fui à pied avant de tenter de traverser une rivière, où les policiers auraient ouvert le feu. Son corps n'a été repêché que trois jours plus tard. Le consulat a exigé l'ouverture d'une enquête.`),
+      P(`En réaction, le Parlement nigérian a suspendu toutes les visites officielles vers l'Afrique du Sud et ordonné à ses élus, commissions et agents de boycotter les activités législatives organisées sous l'égide sud-africaine, le temps que l'enquête aboutisse. Abuja évoque par ailleurs d'« autres mesures concrètes » possibles pour obtenir une coopération plus ferme des autorités sud-africaines.`),
+      P(`Cette mort s'ajoute à une liste déjà longue : le Nigeria affirme qu'environ une centaine de ses ressortissants sont morts depuis 2022 dans des violences liées au rejet des migrants en Afrique du Sud, un phénomène qui a connu plusieurs pics en 2026, avec rapatriements, convocations d'ambassadeurs et mise en garde réciproques entre les deux plus grandes économies du continent.`),
+      P(`Des pourparlers tenus à Abuja fin juillet avaient pourtant abouti à un apaisement provisoire entre les deux capitales. Les nouvelles morts de ressortissants nigérians annoncées ces dernières semaines ont ravivé la défiance, alors que le ministre sud-africain Ronald Lamola répète que son gouvernement « condamne sans équivoque toutes les formes de xénophobie ».`),
+    ],
+  },
+  {
+    slug: "mali-decheance-nationalite-maliens-origine",
+    title: "Mali : la déchéance de nationalité peut désormais frapper les Maliens de naissance",
+    standfirst:
+      "Ratifiée à l'unanimité par le Conseil national de transition, une réforme étend aux personnes nées maliennes un dispositif jusque-là réservé aux naturalisés. Un réseau européen de défense des libertés civiles s'en inquiète.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-16",
+    reading: 4,
+    tags: ["Mali", "Nationalité", "Diaspora"],
+    sources: [
+      { name: "Koaci - « Mali : la déchéance de nationalité étendue aux Maliens d'origine »", url: "https://www.koaci.com/article/2026/10/23/mali/politique/mali-la-decheance-de-nationalite-etendue-aux-maliens-dorigine_201907.html" },
+      { name: "APA News - « Mali : la réforme sur la déchéance de nationalité franchit l'étape de la ratification »", url: "https://fr.apanews.net/community/mali-la-reforme-sur-la-decheance-de-nationalite-franchit-letape-de-la-ratification/" },
+      { name: "Hivos EUSEE - « Adoption of a draft ordinance strengthening the revocation of citizenship: a worrying development for civil liberties and civic space »", url: "https://eusee.hivos.org/alert/adoption-of-a-draft-ordinance-strengthening-the-revocation-of-citizenship-a-worrying-development-for-civil-liberties-and-civic-space/" },
+    ],
+    body: [
+      P(`Le gouvernement de transition malien avait adopté le 17 juillet 2026 un projet d'ordonnance élargissant la déchéance de nationalité, jusque-là réservée aux personnes naturalisées, aux Maliens « d'origine », c'est-à-dire nés maliens. Le Conseil national de transition l'a ratifiée à l'unanimité le 22 octobre, entérinant l'ordonnance n° 2026-021/PT-RM du 13 août 2026 portant révision du Code des personnes et de la famille.`),
+      P(`Le texte reste borné par une limite : la déchéance ne peut pas être prononcée si elle a pour effet de rendre la personne apatride. Les motifs visés concernent les actes de terrorisme, de séparatisme ou, plus largement, les « agissements » jugés contraires aux intérêts de l'État ; la mesure est prononcée par décret en conseil des ministres, sur rapport du ministre de la Justice.`),
+      P(`Le réseau européen de soutien à la société civile Hivos EUSEE a qualifié cette évolution de préoccupante pour les libertés individuelles et l'espace civique, estimant qu'elle ouvre la voie à des usages politiques contre des voix critiques. Le gouvernement malien présente au contraire la réforme comme un renforcement de son arsenal juridique face à des menaces visant la stabilité de l'État.`),
+      P(`L'enjeu touche directement la diaspora malienne, nombreuse en Afrique de l'Ouest et en Europe, où vivent aussi certains des opposants les plus en vue à la junte au pouvoir à Bamako. Aucune réaction publique d'association de Maliens de l'extérieur n'a pour l'instant été recensée dans la presse disponible.`),
+    ],
+  },
+  {
+    slug: "flandre-diplomes-etrangers-reconnaissance-payante",
+    title: "La Flandre va faire payer la reconnaissance des diplômes obtenus à l'étranger",
+    standfirst:
+      "La ministre flamande de l'Emploi a annoncé début décembre la fin de la gratuité pour la quasi-totalité des dossiers traités par Naric-Vlaanderen, un changement qui pourrait compliquer l'accès à l'emploi des personnes diplômées hors Union européenne.",
+    volet: "emploi",
+    kind: "info",
+    author: "La rédaction",
+    role: "Emploi",
+    date: "2026-12-16",
+    reading: 3,
+    tags: ["Reconnaissance des diplômes", "Belgique", "Emploi"],
+    sources: [
+      { name: "DH Les Sports+ - « Le gouvernement flamand rend payante la reconnaissance des diplômes étrangers »", url: "https://www.dhnet.be/dernieres-depeches/2026/12/07/le-gouvernement-flamand-rend-payante-la-reconnaissance-des-diplomes-etrangers-TLPE4QA6RRGBRK6DGYGHOJ5UZQ/" },
+      { name: "The Brussels Times - « Flanders to make recognition of foreign degrees subject to a fee »", url: "https://www.brusselstimes.com/2439311/flanders-to-make-recognition-of-foreign-degrees-subject-to-a-fee" },
+    ],
+    body: [
+      P(`La ministre flamande de l'Emploi, Zuhal Demir (N-VA), a annoncé le 7 décembre son intention de mettre fin à la gratuité de la reconnaissance des diplômes étrangers par Naric-Vlaanderen, l'organisme compétent en Flandre. Selon The Brussels Times, près de 80 % des dossiers actuellement traités par l'organisme le sont sans frais pour le demandeur.`),
+      P(`La mesure s'inscrit dans une réforme plus large de la procédure d'équivalence : la ministre souhaite que les moyens humains de Naric-Vlaanderen soient recentrés sur les dossiers nécessitant un examen approfondi, plutôt que dispersés sur l'ensemble des demandes.`),
+      P(`Ni le montant des frais à venir, ni leur date d'entrée en vigueur n'ont été précisés à ce stade par le gouvernement flamand. Une exception existe déjà pour certaines situations particulières, selon les informations publiées par Naric-Vlaanderen.`),
+      P(`Pour les personnes diplômées hors Union européenne qui cherchent à faire reconnaître leurs qualifications en Belgique - dont une partie de la diaspora africaine et antillaise installée en Flandre -, cette évolution s'ajoute à des démarches déjà jugées complexes, alors qu'il n'existe pas, contrairement à la France, de plateforme unique centralisant les candidatures.`),
+    ],
+  },
+  {
+    slug: "anvers-hommage-lumumba-okito-mpolo-65-ans",
+    title: "À Anvers, une université rend hommage à Lumumba, Okito et Mpolo, 65 ans après leur assassinat",
+    standfirst:
+      "Historiens, universitaires et associations de la diaspora congolaise se sont réunis le 12 décembre dans l'amphithéâtre « Aula Lumumba », pour une journée consacrée à la mémoire coloniale et à sa transmission aux nouvelles générations.",
+    volet: "culture",
+    kind: "info",
+    author: "La rédaction",
+    role: "Culture",
+    date: "2026-12-16",
+    reading: 4,
+    tags: ["Mémoire coloniale", "Belgique", "RDC"],
+    sources: [
+      { name: "ACP - « Belgique : une journée d'hommage à Lumumba et ses compagnons prévue samedi à Anvers »", url: "https://acp.cd/culture/belgique-une-journee-dhommage-a-lumumba-et-ses-compagnons-prevue-samedi-a-anvers/" },
+      { name: "ACP - « Belgique : une journée de mémoire à Anvers pour Lumumba, Okito et Mpolo prévue le 12 décembre »", url: "https://acp.cd/nation/belgique-une-journee-de-memoire-a-anvers-pour-lumumba-okito-et-mpolo-prevue-le-12-decembre/" },
+      { name: "Université d'Anvers - « A Living Memory, A Shared Legacy, A Future to Build with New Generations »", url: "https://www.uantwerpen.be/en/projects/global-engagement/activities/lumumbacommemoration/" },
+    ],
+    body: [
+      P(`Soixante-cinq ans après l'assassinat de Patrice Lumumba, Joseph Okito et Maurice Mpolo, l'association Mwinda Kitoko a organisé le 12 décembre 2026 une journée internationale de mémoire à l'université d'Anvers, en Belgique. La rencontre s'est tenue dans l'« Aula Lumumba », l'amphithéâtre du campus Middelheim que l'université avait rebaptisé en 2023 - ce lieu avait abrité, de 1920 à 1961, l'École coloniale de Belgique.`),
+      P(`Parmi les intervenants figuraient le recteur de l'université, Herwig Leirs, et l'historien indépendant Joseph Anganda, fondateur de la Bibliothèque de la Mémoire du Congo. Les débats ont porté sur l'héritage colonial, la souveraineté et la justice historique, ainsi que sur la transmission de cette mémoire aux jeunes générations de la diaspora congolaise en Europe.`),
+      P(`L'événement s'inscrit dans un contexte où la responsabilité de l'État belge dans son passé colonial continue d'être débattue devant les tribunaux : en décembre 2024, la cour d'appel de Bruxelles avait reconnu cette responsabilité dans l'enlèvement et la ségrégation d'enfants métis à l'époque coloniale, sans qu'un consensus se soit encore dégagé sur la forme que devraient prendre d'éventuelles réparations.`),
+      P(`Pour les organisateurs, cette journée visait moins à clore un dossier historique qu'à l'ouvrir aux nouvelles générations : documenter, nommer et transmettre, pour que la mémoire de Lumumba et de ses compagnons ne reste pas seulement celle de leurs aînés.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
