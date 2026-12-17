@@ -6,6 +6,102 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "violences-policieres-bac-saint-denis-bobigny-2026",
+    title: "Bobigny : trois policiers de la BAC de Saint-Denis condamnés pour des violences sur un sans-abri algérien",
+    standfirst:
+      "Le tribunal judiciaire de Bobigny a prononcé, le 7 décembre 2026, de la prison ferme contre trois fonctionnaires reconnus coupables d'avoir frappé un homme sans domicile fixe d'origine algérienne lors d'un contrôle en mars 2025.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-17",
+    reading: 4,
+    tags: ["Violences policières", "Justice", "France"],
+    sources: [
+      { name: "Le Courrier de l'Atlas - « Trois policiers de la BAC condamnés pour violences aggravées à Saint-Denis »", url: "https://www.lecourrierdelatlas.com/policiers-bac-saint-denis-condamnes-violences-racistes/" },
+      { name: "ObservAlgérie - « France : trois policiers condamnés à de la prison ferme pour des violences sur un SDF algérien »", url: "https://observalgerie.com/2026/12/08/faits-divers/france-trois-policiers-condamnes-a-de-la-prison-ferme-pour-des-violences-sur-un-sdf-algerien/" },
+      { name: "Algérie360 - « Policiers de la BAC de Saint-Denis condamnés pour violences sur un Algérien »", url: "https://www.algerie360.com/policiers-bac-saint-denis-condamnes-algerien/" },
+    ],
+    body: [
+      P(`Le 7 décembre 2026, le tribunal judiciaire de Bobigny a condamné trois policiers de la brigade anticriminalité (BAC) de Saint-Denis à des peines de prison ferme, pour des violences commises le 19 mars 2025 contre Samir T., un homme sans domicile fixe d'origine algérienne, lors d'une opération visant des vendeurs de cigarettes à la sauvette. Selon plusieurs médias, les trois fonctionnaires ont rejoint une cellule dès le soir du jugement.`),
+      P(`Les faits se sont déroulés dans le véhicule de service, où la victime a été frappée : des images de vidéosurveillance montrant l'état de son visage avant et après son passage dans le fourgon ont été produites lors du procès, qui s'est tenu le 27 novembre 2026. Selon Le Courrier de l'Atlas, qui cite le quotidien Libération, les policiers auraient aussi tenu des propos racistes à l'égard de Samir T.`),
+      P(`Dans ses attendus, le tribunal a évoqué une « succession d'agissements graves », et non un dérapage isolé - une formulation qui pourrait peser si la défense ou le parquet font appel.`),
+      P(`L'affaire s'ajoute à une série de procès pour violences policières visant des hommes maghrébins ou perçus comme tels, un contentieux régulièrement documenté par des chercheurs et des associations en France.`),
+    ],
+  },
+  {
+    slug: "siseb-2026-bruxelles-diaspora-senegalaise-logement",
+    title: "Bruxelles : le Sénégal mise sur sa diaspora pour transformer les transferts en investissements durables",
+    standfirst:
+      "Le Salon de l'investissement Sénégal-Belgique (Siseb) s'est tenu les 11 et 12 décembre 2026 à Bruxelles, avec l'habitat comme thème central. L'Observatoire des Sénégalais de la diaspora y a dressé un premier bilan de son partenariat pour l'accès au logement.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-17",
+    reading: 4,
+    tags: ["Sénégal", "Belgique", "Diaspora", "Logement", "Investissement"],
+    sources: [
+      { name: "Le Soleil - « Salon de l'investissement Sénégal-Belgique : Dakar veut transformer les transferts de sa diaspora en investissements durables »", url: "https://lesoleil.sn/actualites/economie/salon-de-linvestissement-senegal-belgique-dakar-veut-transformer-les-transferts-de-sa-diaspora-en-investissements-durables/" },
+      { name: "Le Soleil - « Salon de l'habitat de Bruxelles : le Fongip et la SAGE mobilisés pour faciliter l'accès au logement de la diaspora »", url: "https://lesoleil.sn/actualites/economie/salon-de-lhabitat-de-bruxelles-le-fongip-et-la-sage-mobilises-pour-faciliter-lacces-au-logement-de-la-diaspora/" },
+      { name: "Afrik.com - « Diaspora : la maison au pays, nouvel argument des États africains en Europe »", url: "https://www.afrik.com/diaspora-la-maison-au-pays-nouvel-argument-des-etats-africains-en-europe" },
+    ],
+    body: [
+      P(`Organisé à Bruxelles les 11 et 12 décembre 2026 par l'Observatoire des Sénégalais de la diaspora (OSD), avec le soutien de l'ambassade du Sénégal en Belgique et au Luxembourg, le Salon de l'investissement Sénégal-Belgique (Siseb) a choisi l'habitat comme fil rouge de son édition 2026. L'objectif affiché : consolider les passerelles économiques entre Dakar et Bruxelles et orienter l'épargne des Sénégalais de l'extérieur vers des investissements durables plutôt que vers la seule consommation.`),
+      P(`Le secrétaire général de l'OSD, Abdoulaye Diassé, a indiqué que 485 membres de la diaspora avaient pu acheter un logement au Sénégal grâce à un partenariat noué avec un établissement financier - un chiffre présenté comme la preuve qu'un accompagnement structuré change l'usage des transferts.`),
+      P(`Le constat de départ, rappelé lors du salon, reste préoccupant pour les autorités sénégalaises : selon un forum tenu à Abidjan, seuls 10 à 15 % des transferts de la diaspora financent aujourd'hui des projets productifs, le reste allant majoritairement à la consommation courante des familles. Le Fongip (Fonds de garantie des investissements prioritaires) et la SAGE ont présenté leurs dispositifs destinés à faciliter l'accès des Sénégalais de l'extérieur au foncier et au logement.`),
+      P(`Le journaliste Mamoudou Ibra Kane, également intervenu, a appelé les médias à mieux accompagner les Sénégalais de l'extérieur dans leurs démarches d'investissement - un rôle que plusieurs États africains cherchent désormais à systématiser, à mesure que l'argument du « chez-soi » gagne du terrain dans leurs politiques diasporiques en Europe.`),
+    ],
+  },
+  {
+    slug: "infirmiers-soignants-tension-recrutement-france-belgique-2026",
+    title: "Infirmiers et soignants : la tension du recrutement pousse la France et la Belgique à regarder vers l'Afrique",
+    standfirst:
+      "Avec des dizaines de milliers de postes jugés difficiles à pourvoir, la France et la Belgique durcissent leurs listes de métiers en tension dans le soin - une porte d'entrée, sous conditions, pour les diplômés africains de la santé.",
+    volet: "emploi",
+    kind: "info",
+    author: "La rédaction",
+    role: "Emploi",
+    date: "2026-12-17",
+    reading: 4,
+    tags: ["Santé", "Recrutement", "France", "Belgique", "Diplômes"],
+    sources: [
+      { name: "Infirmiers.com - « Infirmiers et aides-soignants parmi les métiers en tension qui ouvrent droit à un titre de séjour »", url: "https://www.infirmiers.com/profession-ide/actualite-sociale/infirmiers-et-aides-soignants-parmi-les-metiers-en-tension-qui-ouvrent-droit-un-titre-de-sejour" },
+      { name: "DHnet - « L'Inami souhaite recruter 1 200 soignants à domicile pour prévenir le risque de pénurie »", url: "https://www.dhnet.be/dernieres-depeches/2026/10/27/linami-souhaite-recruter-1200-soignants-a-domicile-pour-prevenir-le-risque-de-penurie-2C6XNJ7PSVGZ7KVLAYYQR4QQMU/" },
+      { name: "OCDE - « International Migration of Health Professionals to OECD Countries »", url: "https://www.oecd.org/fr/publications/2025/11/international-migration-outlook-2025_355ae9fd/full-report/international-migration-of-health-professionals-to-oecd-countries_fea88ae4.html" },
+    ],
+    body: [
+      P(`Selon l'enquête Besoins en main-d'œuvre (BMO) 2026 de France Travail, 36 491 recrutements d'infirmiers et de sages-femmes sont anticipés en France cette année, dont 60 % jugés difficiles par les employeurs - contre 43 % en moyenne tous métiers confondus. Les infirmiers figurent, dans plusieurs régions (Bourgogne-Franche-Comté, Grand Est, Hauts-de-France, Île-de-France, Normandie, Occitanie, Provence-Alpes-Côte d'Azur), sur la liste des métiers en tension ouvrant droit à un titre de séjour.`),
+      P(`Pour un diplômé africain, la voie reste encadrée : l'employeur doit d'abord obtenir une autorisation de travail, le candidat sollicite ensuite un visa de travail auprès du consulat de France, et l'exercice de la profession d'infirmier suppose une reconnaissance du diplôme ou une autorisation d'exercice délivrée par les autorités compétentes.`),
+      P(`En Belgique, l'Institut national d'assurance maladie-invalidité (Inami) veut recruter 1 200 soignants à domicile supplémentaires pour prévenir une pénurie, a-t-il annoncé fin octobre 2026 - un secteur qui comptait, selon le SPF Santé publique, 26 000 infirmiers à domicile en activité en 2024.`),
+      P(`Selon l'OCDE, la plupart des pays membres s'appuient désormais sur des listes de métiers en tension et des accords bilatéraux pour recruter du personnel soignant à l'étranger, notamment en Afrique subsaharienne - un recrutement que le Code de pratique mondial de l'OMS tente d'encadrer, pour éviter d'aggraver les pénuries dans les pays d'origine.`),
+    ],
+  },
+  {
+    slug: "gorgui-wade-ndoye-prix-ebene-diaspora-or-2026",
+    title: "Genève puis Bruz : le journaliste sénégalais Gorgui Wade Ndoye enchaîne les distinctions",
+    standfirst:
+      "Correspondant de presse à Genève et fondateur du magazine panafricain ContinentPremier.com, El Hadji Gorgui Wade Ndoye a reçu fin novembre le premier Prix Ébène de la communauté africaine et afrodescendante de Suisse. Le trophée Diaspora d'or - Médias doit lui être remis le 19 décembre à Bruz, en France.",
+    volet: "culture",
+    kind: "info",
+    author: "La rédaction",
+    role: "Culture",
+    date: "2026-12-17",
+    reading: 3,
+    tags: ["Médias", "Sénégal", "Suisse", "Distinction"],
+    sources: [
+      { name: "Le Soleil - « El Hadji Gorgui Wade Ndoye remporte le premier Prix Ébène de la communauté africaine et afrodescendante »", url: "https://lesoleil.sn/medias/el-hadji-gorgui-wade-ndoye-remporte-le-premier-prix-ebene-de-la-communaute-africaine-et-afrodescendante/" },
+      { name: "Le Soleil - « Diaspora d'or 2026 : le journaliste El Hadj Gorgui Wade Ndoye sera mis à l'honneur »", url: "https://lesoleil.sn/medias/diaspora-dor-2026-le-journaliste-el-hadj-gorgui-wade-ndoye-sera-mis-a-lhonneur/" },
+      { name: "allAfrica - « Sénégal : Premier Prix Ébène 2026 - Le journaliste Gorgui Wade Ndoye dans le Top 10 des primés de la FAANG »", url: "https://fr.allafrica.com/stories/202611020210.html" },
+    ],
+    body: [
+      P(`El Hadji Gorgui Wade Ndoye, correspondant de presse à Genève et directeur du magazine panafricain ContinentPremier.com, a remporté le premier Prix Ébène, décerné le 28 novembre 2026 à Genève par la Fédération des associations africaines de Genève (FAANG) à la communauté africaine et afrodescendante de Suisse.`),
+      P(`Selon Le Soleil, le journaliste sénégalais doit recevoir une seconde distinction le 19 décembre 2026, à Bruz, en France : le trophée Diaspora d'or 2026 dans la catégorie Médias.`),
+      P(`Installé en Suisse de longue date, Gorgui Wade Ndoye y est présenté comme le seul journaliste ouest-africain accrédité auprès des Nations unies à Genève. Il est aussi l'initiateur du « Gingembre littéraire », une rencontre culturelle consacrée aux lettres africaines et afrodescendantes.`),
+      P(`Ces deux distinctions, décernées à quelques semaines d'intervalle par des organisations communautaires distinctes, illustrent la densité du tissu associatif que les diasporas africaines entretiennent en Europe autour de la reconnaissance de leurs figures médiatiques.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
