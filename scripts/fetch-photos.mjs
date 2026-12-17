@@ -15,10 +15,14 @@ const OUT_DIR = path.join(ROOT, "public", "veille");
 const CREDITS = path.join(ROOT, "app", "lib", "photos.json");
 const FORCE = process.argv.includes("--force");
 const ONLY = (process.argv.find((a) => a.startsWith("--only=")) || "").slice(7).split(",").filter(Boolean);
-const UA = "diaspora-chuchote/1.0 (https://diaspora-chuchote.vercel.app; diasmecom@gmail.com)";
+const UA = "diaspora-chuchote/1.0 (https://diaspora-chuchote.vercel.app)";
 
 // Termes de recherche Wikimedia Commons par slug (sinon : tags puis titre).
 const QUERIES = {
+  "violences-policieres-bac-saint-denis-bobigny-2026": "Bobigny courthouse France",
+  "siseb-2026-bruxelles-diaspora-senegalaise-logement": "Brussels city building",
+  "infirmiers-soignants-tension-recrutement-france-belgique-2026": "nurse hospital corridor",
+  "gorgui-wade-ndoye-prix-ebene-diaspora-or-2026": "Geneva United Nations building",
   "nahel-cassation-requalification-2026": "courthouse France building",
   "miss-univers-2025-polemiques-olivia-yace": "beauty pageant stage",
   "ouragan-melissa-caraibes-reconstruction": "hurricane damage Caribbean",
