@@ -6,6 +6,77 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "om-nice-propos-racistes-velodrome-decembre-2026",
+    title: "OM-Nice : une vidéo de propos racistes au Vélodrome provoque la rupture entre l'OGC Nice et son référent supporters",
+    standfirst:
+      "Deux hommes liés au club niçois, filmés tenant des propos racistes en marge du match du 6 décembre au Vélodrome, ont été placés en garde à vue. L'OGC Nice a mis fin à leur collaboration, tandis que la justice et la Ligue se saisissent du dossier.",
+    volet: "sport",
+    kind: "info",
+    author: "La rédaction",
+    role: "Sport",
+    date: "2026-12-17",
+    reading: 4,
+    tags: ["Racisme", "Football", "Ligue 1"],
+    sources: [
+      { name: "franceinfo - « OM-Nice : deux hommes en garde à vue pour des propos racistes tenus avant la rencontre »", url: "https://www.franceinfo.fr/sports/foot/om-nice-deux-hommes-en-garde-a-vue-pour-des-propos-racistes-tenus-avant-la-rencontre_8318424.html" },
+      { name: "Ouest-France - « La LFP condamne avec la plus grande fermeté les propos racistes survenus lors du match OM-Nice »", url: "https://www.ouest-france.fr/sport/football/ligue-1/de-tels-propos-sont-inacceptables-la-lfp-condamne-avec-la-plus-grande-fermete-les-propos-racistes-survenus-lors-du-match-om-nice-1da0e66e-f234-11f1-92a4-d1a3d49e8576" },
+      { name: "Maxifoot - « OM-Nice : les deux Niçois virés par le Gym »", url: "https://www.maxifoot.fr/info-469161_261209/football.php" },
+      { name: "Topmercato - « Nice-OM : Payet, Peres et l'UNFP ont porté plainte »", url: "https://www.topmercato.com/284239-nice-om-payet-peres-et-lunfp-ont-porte-plainte/" },
+    ],
+    body: [
+      P(`Dimanche 6 décembre, en marge du match de Ligue 1 entre l'Olympique de Marseille et l'OGC Nice au stade Vélodrome, une vidéo a capté deux hommes tenant des propos jugés racistes, dont l'expression « ça sent le sarrasin ». L'un des deux, Frédéric Braquet, est le référent supporters (SLO) du club niçois ; l'autre, Patrick Vallauri, dirige une société de sécurité privée prestataire du club. Tous deux ont été placés en garde à vue, soupçonnés d'injures publiques à caractère raciste et de provocation à la haine dans une enceinte sportive.`),
+      P(`La Ligue de football professionnel a condamné « avec la plus grande fermeté » des propos qu'elle juge « inacceptables ». Deux députés, Thomas Portes et Léa Balage El Mariky, ont saisi la procureure de Paris au titre de l'article 40 du code de procédure pénale pour que les auteurs identifiés sur la vidéo soient poursuivis. L'OM a également signalé les faits à la police, et plusieurs joueurs marseillais, ainsi que l'UNFP, ont porté plainte.`),
+      P(`Deux jours après les faits, l'OGC Nice a annoncé la fin de sa collaboration avec Frédéric Braquet et Patrick Vallauri. La commission de discipline de la LFP doit encore se pencher sur le dossier, qui s'ajoute à une série d'incidents racistes dans le football français ces derniers mois et relance le débat sur la sévérité réelle des sanctions prononcées dans ce type d'affaires.`),
+      P(`Les personnes mises en cause bénéficient de la présomption d'innocence ; l'enquête judiciaire et la procédure disciplinaire de la LFP doivent encore établir les responsabilités et les suites données.`),
+    ],
+  },
+  {
+    slug: "macron-antilles-decembre-2026-memoire-chlordecone",
+    title: "Antilles : la dernière tournée de Macron aux Antilles s'achève sur un bilan mémoriel contrasté",
+    standfirst:
+      "Le président français a reconnu, lors de son déplacement du 11 au 13 décembre en Martinique, en Guadeloupe et à Saint-Martin, un bilan « pas à la hauteur » sur de nombreux dossiers. Les avancées les plus concrètes restent mémorielles, autour du chlordécone.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-17",
+    reading: 4,
+    tags: ["Martinique", "Guadeloupe", "Outre-mer"],
+    sources: [
+      { name: "DH Les Sports+ - « Attendu aux Antilles, Macron reconnaît un bilan \"pas à la hauteur\" »", url: "https://www.dhnet.be/dernieres-depeches/2026/12/11/attendu-aux-antilles-macron-reconnait-un-bilan-pas-a-la-hauteur-PTCPQRGGDRGOVFV2BV5NQYLVUQ/" },
+      { name: "La Gazette France - « En Outre-mer, le bilan contrasté de Macron, entre avancées mémorielles et crises durables »", url: "https://www.lagazettefrance.fr/article/en-outre-mer-le-bilan-contraste-de-macron-entre-avancees-memorielles-et-crises-durables" },
+      { name: "Public Sénat - « Emmanuel Macron arrive en Martinique, la tempête Kirk aussi »", url: "https://www.publicsenat.fr/actualites/politique/emmanuel-macron-arrive-en-martinique-la-tempete-kirk-aussi-133533" },
+    ],
+    body: [
+      P(`Emmanuel Macron a effectué, du 11 au 13 décembre, une tournée de trois jours en Martinique, en Guadeloupe et à Saint-Martin - sa première visite dans les Antilles françaises depuis huit ans, et la dernière de son quinquennat. Avant même son arrivée, le chef de l'État a reconnu que son bilan dans ces territoires n'était « pas à la hauteur » des crises accumulées depuis dix ans.`),
+      P(`En Martinique, la visite s'est concentrée sur la sécurité, le trafic de drogue, l'agriculture et la crise de l'eau, avec l'annonce d'une enveloppe de 20 millions d'euros pour la régie de l'eau locale. Serge Letchimy, président du conseil exécutif de Martinique, a réclamé une mesure de sécurité de type « Vigipirate » pendant six mois, estimant que le territoire traverse « un état de guerre » lié à la violence et au narcotrafic.`),
+      P(`Le terrain le plus consensuel reste mémoriel : une loi votée en juin 2026 a reconnu la responsabilité de l'État dans la pollution au chlordécone aux Antilles, un pesticide que M. Macron avait lui-même qualifié de « scandale environnemental » dès 2018. C'est sur ce registre - la reconnaissance du passé - que le bilan présidentiel apparaît le plus abouti, quand les crises économiques et sociales, elles, restent largement non résolues.`),
+    ],
+  },
+  {
+    slug: "bad-initiative-diaspora-paris-capital-afrique",
+    title: "La BAD veut transformer l'épargne de la diaspora africaine en investissements productifs sur le continent",
+    standfirst:
+      "Réunie à Paris début novembre, la Banque africaine de développement a présenté son « Initiative Diaspora », destinée à canaliser les transferts de fonds vers des placements plus structurants que la seule consommation des ménages.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-17",
+    reading: 4,
+    tags: ["BAD", "Diaspora", "Transferts de fonds"],
+    sources: [
+      { name: "allAfrica - « African Development Bank to Present 'Diaspora Initiative' in Paris to Accelerate Africa's Development »", url: "https://allafrica.com/stories/202611050697.html" },
+      { name: "Fraternité Matin - « Paris : La BAD présente son Initiative « Engagement avec la diaspora » pour accélérer la transformation du continent »", url: "https://www.fratmat.info/article/2645639/economie/paris-la-bad-presente-son-initiative-engagement-avec-la-diaspora-pour-accelerer-la-transformation-du-continent" },
+      { name: "allAfrica - « BAD - Initiative « Engagement avec la diaspora » pour le développement du continent »", url: "https://fr.allafrica.com/stories/202611230004.html" },
+    ],
+    body: [
+      P(`Le 9 novembre, la Banque africaine de développement (BAD) a présenté à Paris son « Initiative Diaspora », sous le thème « Mobiliser le capital de la diaspora pour la prospérité et la transformation de l'Afrique ». La rencontre, qui a réuni plus de 200 entrepreneurs, investisseurs privés et représentants associatifs, s'inscrit dans la stratégie dite des « Quatre points cardinaux » de la Banque et prolonge « l'Appel de Brazzaville », adopté lors des Assemblées annuelles 2026 du groupe BAD.`),
+      P(`L'objectif affiché est de traiter les diasporas comme de véritables partenaires du développement - au-delà de leurs seuls transferts financiers, en mobilisant aussi leurs compétences et leurs réseaux - et de leur proposer des instruments permettant de sécuriser des investissements productifs sur le continent, plutôt que de laisser l'essentiel des fonds envoyés servir à la seule consommation des familles.`),
+      P(`Les montants en jeu restent considérables : selon les estimations citées autour de l'événement, les transferts de la diaspora vers l'Afrique ont dépassé 100 milliards de dollars ces dernières années. Mais la BAD n'a pas chiffré d'engagement précis ni de projets pays par pays lors de cette présentation parisienne, qui marque une étape de lancement plutôt qu'un dispositif opérationnel immédiatement mobilisable.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
