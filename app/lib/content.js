@@ -6,6 +6,99 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "villeneuve-saint-georges-policiers-municipaux-proces-violences-2026",
+    title: "Val-de-Marne : sept policiers municipaux jugés pour violences, la piste raciale en débat",
+    standfirst:
+      "Devant le tribunal correctionnel de Créteil, sept agents de la police municipale de Villeneuve-Saint-Georges répondent de violences aggravées sur six victimes. La défense des parties civiles réclame la reconnaissance du caractère raciste de certains faits.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-18",
+    reading: 4,
+    tags: ["Violences policières", "Racisme", "Justice", "France"],
+    sources: [
+      { name: "Sud Radio - « Jusqu'à 18 mois de prison avec sursis requis contre des policiers municipaux »", url: "https://www.sudradio.fr/societe/jusqua-18-mois-de-prison-avec-sursis-requis-contre-des-policiers-municipaux" },
+      { name: "Algérie360 - « Policiers municipaux en France jugés pour des violences, une victime algérienne au cœur du dossier »", url: "https://www.algerie360.com/policiers-municipaux-france-violences-algerien/" },
+      { name: "Slate.fr - « Courses-poursuites, violences, racisme : comment expliquer la multiplication d'affaires liées aux polices municipales ? »", url: "https://www.slate.fr/societe/pourquoi-polices-municipales-deviennent-letales-police-nationale-racisme-violences-armes" },
+    ],
+    body: [
+      P(`Onze policiers municipaux de Villeneuve-Saint-Georges (Val-de-Marne) avaient été interpellés le 8 avril 2026 par la police nationale, soupçonnés de violences et de vols présumés commis dans l'exercice de leurs fonctions entre janvier et mars. Sept d'entre eux ont finalement été renvoyés devant le tribunal correctionnel de Créteil pour des faits de violences aggravées visant six victimes.`),
+      P(`Le parquet a requis jusqu'à 18 mois de prison avec sursis contre les agents poursuivis. Parmi les plaignants figure un ressortissant algérien, et Me Arié Alimi, qui défend plusieurs parties civiles, demande que la circonstance aggravante raciste soit retenue pour une partie des faits. Les policiers mis en cause contestent toute violence illégitime et nient avoir ciblé des habitants en raison de leur origine ou de leur couleur de peau.`),
+      P(`L'affaire s'inscrit dans un climat tendu à Villeneuve-Saint-Georges, où une pétition municipale intitulée « Touche pas à ma police municipale » avait recueilli un large soutien après les premières interpellations. Elle relance aussi un débat plus large sur le contrôle des polices municipales, dont les effectifs et les prérogatives ont fortement augmenté ces dernières années sans toujours bénéficier du même encadrement que la police nationale.`),
+      P(`Le jugement, encore en délibéré selon les dernières informations disponibles, sera scruté par les associations de défense des droits, qui y voient un test sur la capacité de la justice à qualifier de racistes des violences commises par des agents publics.`),
+    ],
+  },
+  {
+    slug: "senegal-rapatriement-migrants-dakhla-mauritanie-decembre-2026",
+    title: "Sénégal : course contre la montre pour rapatrier les migrants bloqués au Maroc et en Mauritanie",
+    standfirst:
+      "Dakar a engagé fin novembre des opérations aériennes et terrestres pour ramener plusieurs milliers de ressortissants coincés dans des centres d'accueil près de Dakhla et en Mauritanie, après le naufrage d'une embarcation de migrants.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-18",
+    reading: 4,
+    tags: ["Migration", "Sénégal", "Maroc", "Mauritanie"],
+    sources: [
+      { name: "APA News - « Maroc et Mauritanie : le Sénégal accélère le rapatriement de ses migrants »", url: "https://fr.apanews.net/diplomacy/maroc-et-mauritanie-le-senegal-accelere-le-rapatriement-de-ses-migrants/" },
+      { name: "Hespress - « Migration : le Maroc mobilise onze vols pour rapatrier près de 2 800 Sénégalais depuis Dakhla »", url: "https://fr.hespress.com/499337-migration-le-maroc-mobilise-11-vols-pour-rapatrier-pres-de-2-800-senegalais-depuis-dakhla.html" },
+      { name: "Senego - « À Dakhla, près de 900 Sénégalais rapatriés en une semaine »", url: "https://senego.com/a-dakhla-pres-de-900-senegalais-rapatries-en-une-semaine_2033134.html" },
+    ],
+    body: [
+      P(`Près de 1 000 migrants sénégalais étaient encore hébergés mi-décembre dans les centres d'accueil de Bir-Gandouz et d'Argoub, dans la région de Dakhla, au Maroc. Le gouvernement sénégalais s'est fixé l'objectif de boucler leur rapatriement en quelques jours, avec le concours des autorités marocaines, qui ont mobilisé jusqu'à onze rotations aériennes entre Diass et Dakhla, assurées conjointement par Air Sénégal et Royal Air Maroc.`),
+      P(`Les opérations, lancées début décembre, ont d'abord concerné les personnes les plus vulnérables : malades, blessés et mineurs non accompagnés. Elles font suite au naufrage d'une embarcation de migrants au large de la Mauritanie, où les autorités sénégalaises ont dû déplorer plusieurs décès parmi leurs ressortissants, dont les dépouilles ont été rapatriées au pays.`),
+      P(`En Mauritanie, un autre mouvement de retour se poursuit : plus de 3 300 Sénégalais ont été rapatriés depuis le début de l'année, dont près de 1 400 entre fin novembre et début décembre. Ces chiffres illustrent l'ampleur des départs par voie terrestre et maritime vers le Maroc et l'Espagne, qui alimentent depuis plusieurs mois un flux migratoire difficile à endiguer.`),
+      P(`Pour les familles de candidats au départ, ces opérations de rapatriement, aussi nécessaires soient-elles, rappellent le coût humain d'itinéraires migratoires que les autorités sénégalaises peinent à endiguer malgré les campagnes de sensibilisation menées dans les régions de départ.`),
+    ],
+  },
+  {
+    slug: "grammy-2027-artistes-africains-diaspora-nominations",
+    title: "Grammy 2027 : les artistes africains et la diaspora dominent la catégorie musique mondiale",
+    standfirst:
+      "Annoncées à la mi-novembre, les nominations de la 69e cérémonie des Grammy Awards, prévue en février 2027, voient des artistes africains et afrodescendants truster la catégorie Best Global Music Album.",
+    volet: "culture",
+    kind: "info",
+    author: "La rédaction",
+    role: "Culture",
+    date: "2026-12-18",
+    reading: 3,
+    tags: ["Grammy Awards", "Musique", "Afrique", "Diaspora"],
+    sources: [
+      { name: "Africanews - « 2027 Grammy nominations: African artists take four of five global album spots »", url: "https://www.africanews.com/amp/2026/11/17/2027-grammy-nominations-african-artists-take-four-of-five-global-album-spots/" },
+      { name: "allAfrica (Kenya) - « 2027 Grammys - African Stars Take Over the Global Stage As Nominations Drop »", url: "https://allafrica.com/stories/202611170134.html" },
+    ],
+    body: [
+      P(`Les nominations de la 69e cérémonie des Grammy Awards, qui se tiendra le 7 février 2027 à Los Angeles, ont été dévoilées à la mi-novembre. Dans la catégorie Best Global Music Album, quatre des cinq albums nommés sont portés par des artistes africains ou afrodescendants : le Nigérian Davido, la Nigériane Ayra Starr, la Nigériane Tems et la Béninoise Angélique Kidjo, aux côtés de la Brésilienne Anitta.`),
+      P(`Le Ghanéen King Ayisoba décroche sa toute première nomination aux Grammy, pour l'album « No Tradition, No Africa ». Dans la catégorie Best African Music Performance, le Nigérian Asake obtient deux nominations, dont une en duo avec Wizkid.`),
+      P(`Cette moisson confirme la place prise par les scènes musicales africaines et leurs diasporas sur la scène internationale depuis la création, en 2023, de la catégorie dédiée à la musique africaine. Elle s'accompagne cette année d'une présence remarquée d'artistes afrodescendants des Amériques dans la catégorie généraliste consacrée à la musique du monde.`),
+    ],
+  },
+  {
+    slug: "nba-2026-2027-record-joueurs-origine-africaine",
+    title: "NBA : un record de plus de 60 joueurs liés à l'Afrique pour la saison 2026-2027",
+    standfirst:
+      "La ligue nord-américaine de basketball a recensé plus de 60 joueurs nés en Afrique ou ayant au moins un parent né sur le continent à l'ouverture de la saison 2026-2027, un nouveau sommet porté notamment par le Cameroun et le Nigeria.",
+    volet: "sport",
+    kind: "info",
+    author: "La rédaction",
+    role: "Sport",
+    date: "2026-12-18",
+    reading: 3,
+    tags: ["NBA", "Basketball", "Afrique", "Diaspora"],
+    sources: [
+      { name: "Le360 Afrique - « Basket : la NBA compte 60 joueurs liés à l'Afrique »", url: "https://afrique.le360.ma/sports/basket-la-nba-compte-60-joueurs-lies-a-lafrique-le-discret-tir-a-3-points-dun-continent_USGLXEV2CBHW7DYARF2QKPU2VE/" },
+      { name: "Senego - « Saison NBA 2026-2027 : un sommet historique de plus de 60 joueurs d'origine africaine »", url: "https://senego.com/saison-nba-2026-2027-un-sommet-historique-de-plus-de-60-joueurs-dorigine-africaine-dans-la-ligue-americaine_2016656.html" },
+      { name: "Cameroun24 - « NBA : plus de 60 joueurs liés à l'Afrique, le Cameroun brille avec Embiid, Siakam et Missi »", url: "https://cameroun24.net/article/76600-nba-plus-de-60-joueurs-lies-a-lafrique-le-cameroun-brille-avec-embiid-siakam-et-missi.html" },
+    ],
+    body: [
+      P(`À l'ouverture de la saison 2026-2027, la NBA a dénombré plus de 60 joueurs nés en Afrique ou ayant au moins un parent né sur le continent, un nouveau record pour la ligue nord-américaine de basketball. Ce chiffre illustre l'empreinte croissante de la diaspora africaine dans le sport professionnel le plus suivi outre-Atlantique.`),
+      P(`Le Cameroun se distingue particulièrement, avec Joel Embiid, Pascal Siakam et la jeune recrue Yves Missi parmi les visages les plus connus de ce contingent. Le Nigeria est également bien représenté, notamment à travers des joueurs établis comme Bam Adebayo, dont les origines sont régulièrement mises en avant par la ligue dans sa communication tournée vers le continent.`),
+      P(`Cette présence record s'accompagne d'investissements soutenus de la NBA sur le continent africain, de la Basketball Africa League aux programmes de détection de jeunes talents, dans une logique de développement à long terme du marché et du vivier de joueurs. Elle nourrit aussi, côté diaspora, un sentiment de fierté largement relayé sur les réseaux sociaux à chaque nouvelle saison.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
