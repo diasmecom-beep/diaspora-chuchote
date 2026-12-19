@@ -6,6 +6,78 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "bresil-etudiants-noirs-metis-indigenes-majorite-universites",
+    title: "Brésil : pour la première fois, les étudiants noirs, métis et indigènes majoritaires dans les universités fédérales",
+    standfirst:
+      "Le recensement 2025 de l'enseignement supérieur, publié fin novembre par le ministère brésilien de l'Éducation, confirme l'effet des quotas raciaux instaurés en 2012. Le corps enseignant, lui, reste très majoritairement blanc.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-19",
+    reading: 4,
+    tags: ["Brésil", "Afrodescendants", "Éducation"],
+    sources: [
+      { name: "CNN Brasil - « Negros, pardos e indígenas são maioria nas universidades federais »", url: "https://www.cnnbrasil.com.br/educacao/negros-e-indigenas-sao-maioria-nas-universidades-federais/" },
+      { name: "Agência Gov (EBC) - « Pretos, pardos e indígenas são maioria em universidades federais »", url: "https://agenciagov.ebc.com.br/noticias/202611/pretos-pardos-e-indigenas-sao-maioria-em-universidades-federais" },
+      { name: "O Liberal - « Pela 1ª vez, pretos, pardos e indígenas são maioria entre os alunos das universidades federais »", url: "https://www.oliberal.com/brasil/pela-1-vez-pretos-pardos-e-indigenas-sao-maioria-entre-os-alunos-das-universidades-federais-1.1198719" },
+    ],
+    body: [
+      P(`Selon le recensement de l'enseignement supérieur 2025 (Censo da Educação Superior), publié le 26 novembre 2026 par le ministère brésilien de l'Éducation et l'institut Inep, les étudiants se déclarant noirs (pretos), métis (pardos) ou indigènes sont devenus, pour la première fois, majoritaires dans les universités fédérales. Sur 1 059 340 étudiants inscrits, 531 046 relèvent de ces catégories, soit 50,1 % des effectifs, contre environ 20 % en 2012, année d'entrée en vigueur de la loi sur les quotas (Lei de Cotas).`),
+      P(`Cette loi réserve une partie des places dans les établissements publics aux élèves issus de lycées publics, aux personnes à faibles revenus et aux candidats noirs, métis ou indigènes, dans une proportion reflétant la population de chaque État. Plus de dix ans après son adoption, plusieurs études lui attribuent un rôle moteur dans l'inclusion sociale et raciale de l'enseignement supérieur public.`),
+      P(`Le corps enseignant reste en net décalage avec cette évolution : parmi les professeurs ayant déclaré leur couleur ou leur origine, les Noirs, métis et indigènes ne représentent que 30,5 % des effectifs. À l'université de São Paulo (USP), l'une des plus prestigieuses du pays, cette proportion tombe à 4,3 % des 5 482 enseignants.`),
+      P(`Les commentateurs du recensement soulignent aussi que la part de ces étudiants dans les universités fédérales (50,1 %) reste inférieure à leur poids dans la population brésilienne, où les personnes se déclarant noires ou métisses représentent environ 55,5 % selon le dernier recensement de l'IBGE. Le débat sur les quotas reste vif au Brésil : certains élus cherchent à les restreindre, tandis que des organisations comme Educafro plaident pour leur maintien, voire leur renforcement.`),
+    ],
+  },
+  {
+    slug: "haiti-calendrier-electoral-juillet-2027-maintenu",
+    title: "Haïti : le calendrier électoral maintenu au 18 juillet 2027 malgré l'insécurité",
+    standfirst:
+      "Après plusieurs reports, le Conseil électoral provisoire confirme début décembre viser un premier tour en juillet prochain pour la présidentielle, les législatives et un référendum constitutionnel - une échéance dont dépend, pour la diaspora, le retour à un pouvoir élu.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-19",
+    reading: 4,
+    tags: ["Haïti", "Élections", "Diaspora caribéenne"],
+    sources: [
+      { name: "Rio Times - « Haiti Revised Election Calendar: July 2027 Vote »", url: "https://riotimesonline.com/haiti-revised-election-calendar-july-2027-vote" },
+      { name: "Noovo Info - « Haïti : le Conseil électoral annonce la tenue d'élections le 18 juillet 2027 »", url: "https://www.noovo.info/nouvelles/international/article/haiti-le-conseil-electoral-annonce-la-tenue-delections-le-18-juillet-2027/" },
+      { name: "La Libre Belgique - « Haïti : les autorités annoncent des élections en fin d'année sous condition de sécurité »", url: "https://www.lalibre.be/international/amerique/2026/07/28/haiti-les-autorites-annoncent-des-elections-en-fin-dannee-sous-condition-de-securite-Q5Q2RICDGBDCFLTHA224JFUHAQ/" },
+    ],
+    body: [
+      P(`Le Conseil électoral provisoire (CEP) haïtien a publié le 28 octobre 2026 un calendrier électoral actualisé, fixant un premier tour de la présidentielle, des législatives et d'un référendum constitutionnel au dimanche 18 juillet 2027, et un second tour le 4 octobre 2027. Un article du site Rio Times daté du 3 décembre confirme que le CEP maintient le cap sur cette date, la prochaine échéance étant la clôture, le 10 décembre, du dépôt des candidatures à la présidence, au Sénat et à la Chambre des députés.`),
+      P(`Ce calendrier constitue un nouveau report. Fin juillet 2026, les autorités avaient annoncé la tenue d'élections « en fin d'année », sous réserve de l'amélioration du climat sécuritaire - un premier tour avait alors été évoqué pour le 13 décembre 2026, avec un second tour en février 2027. Depuis, la persistance de la violence des gangs armés, qui contrôlent toujours une large part de la capitale et de ses environs, a conduit à un nouveau glissement du calendrier.`),
+      P(`Ce scrutin serait le premier scrutin présidentiel organisé en Haïti depuis près d'une décennie, le pays étant dirigé depuis 2021 par des autorités de transition non élues. Aucune annonce publique ne précise ce qu'il adviendrait de la gouvernance du pays si la date de juillet 2027 devait, à son tour, être repoussée.`),
+      P(`Pour la diaspora haïtienne, très présente en Amérique du Nord, en France et dans les Caraïbes, l'enjeu dépasse la seule mécanique électorale : c'est la perspective d'un retour à une légitimité démocratique, condition souvent posée par les bailleurs internationaux pour un engagement renforcé dans la reconstruction du pays.`),
+    ],
+  },
+  {
+    slug: "quebec-plan-immigration-2027-report-fevrier",
+    title: "Québec : le Plan d'immigration 2027 repoussé au 2 février, cap sur la baisse des volumes",
+    standfirst:
+      "Le gouvernement Legault annonce le dépôt de son prochain plan d'immigration pour « alléger la pression » sur les services publics. Une communauté francophone où les ressortissants africains et maghrébins pèsent lourd suivra de près ses arbitrages.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-19",
+    reading: 4,
+    tags: ["Québec", "Immigration", "Diaspora africaine"],
+    sources: [
+      { name: "Gouvernement du Québec - « Dépôt du Plan d'immigration du Québec 2027 : réduire les volumes pour alléger la pression sur les services publics »", url: "https://www.quebec.ca/nouvelles/actualites/details/depot-du-plan-dimmigration-du-quebec-2027-reduire-les-volumes-pour-alleger-la-pression-sur-les-services-publics-73464" },
+      { name: "Noovo Info - « Immigration : pas de phase 2 au PEQ, annonce la ministre Gentilcore »", url: "https://www.noovo.info/nouvelles/politique/article/immigration-pas-de-phase-2-au-peq-annonce-la-ministre-gentilcore/" },
+      { name: "Université Laval (Le Fil) - « Quatre chiffres sur la planification de l'immigration au Québec et au Canada »", url: "https://nouvelles.ulaval.ca/2025/11/10/quatre-chiffres-sur-la-planification-de-limmigration-au-quebec-et-au-canada-79fbe858-5560-4171-a6ce-b99ad45a2ff9" },
+    ],
+    body: [
+      P(`Le gouvernement du Québec a annoncé que son Plan d'immigration 2027 sera déposé à l'Assemblée nationale le 2 février 2027, et non en fin d'année 2026 comme le veut habituellement le calendrier légal. Un communiqué officiel précise que l'objectif reste de réduire les volumes d'immigration permanente et temporaire pour alléger la pression sur les services publics ; la ministre de l'Immigration, Catherine Gentilcore, évoque une planification « sérieuse et crédible ».`),
+      P(`Le futur plan prolonge une orientation déjà amorcée par le plan 2026, qui vise l'admission d'environ 45 000 résidents permanents par an et, pour la première fois, encadre aussi l'immigration temporaire - travailleurs étrangers temporaires et étudiants internationaux. Lors des consultations publiques, universités, employeurs, syndicats et organismes communautaires s'étaient opposés à une baisse importante des seuils ; le gouvernement a finalement retenu le scénario de réduction le moins marqué. La ministre a par ailleurs annoncé l'abandon d'une seconde phase du Programme de l'expérience québécoise (PEQ), la priorité allant désormais aux dossiers répondant aux besoins des régions.`),
+      P(`Le dossier intéresse directement les communautés originaires d'Afrique et du Maghreb : elles comptent, selon les statistiques provinciales, parmi les principaux pays de naissance des personnes immigrantes au Québec (Côte d'Ivoire, Maroc, Tunisie), et à l'échelle du Canada francophone hors Québec, plus de huit admissions sur dix au titre de l'immigration francophone concernent des ressortissants de pays d'Afrique ou du Moyen-Orient.`),
+      P(`Le Québec prolonge par ailleurs jusqu'au 31 décembre 2027 la suspension des nouveaux engagements de parrainage collectif de réfugiés, et prévoit une baisse marquée des réinstallations humanitaires. Associations et acteurs universitaires devraient de nouveau faire entendre leurs réserves d'ici le dépôt du plan, début février.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
