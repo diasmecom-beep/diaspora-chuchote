@@ -6,6 +6,55 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "guadeloupe-chalus-ineligibilite-demission-decembre-2026",
+    title: "Guadeloupe : la Cour de cassation rend définitive l'inéligibilité d'Ary Chalus, qui quitte la présidence de région",
+    standfirst:
+      "Le rejet de son pourvoi, le 16 décembre, confirme sa condamnation pour financement illégal de campagne et le contraint à démissionner de l'exécutif régional qu'il dirigeait depuis plus d'une décennie.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-19",
+    reading: 4,
+    tags: ["Guadeloupe", "Justice", "Politique locale"],
+    sources: [
+      { name: "RCI - « Financement de campagne d'Ary Chalus : la Cour de cassation rejette son pourvoi, il est désormais inéligible »", url: "https://rci.fm/guadeloupe?node=41348" },
+      { name: "Outre-mers 360 - « Guadeloupe : la Cour de cassation rejette le pourvoi d'Ary Chalus, qui perd son mandat de président de la Région »", url: "https://outremers360.com/bassin-atlantique-appli/guadeloupe-la-cour-de-cassation-rejette-le-pourvoi-dary-chalus-qui-perd-son-mandat-de-president-de-la-region" },
+      { name: "Sud Radio (AFP) - « Guadeloupe définitivement déclaré inéligible, le président de région contraint de quitter ses fonctions »", url: "https://www.sudradio.fr/societe/guadeloupe-definitivement-declare-ineligible-le-president-de-region-contraint-de-quitter-ses-fonctions" },
+      { name: "Outre-mers 360 - « Guadeloupe : inéligible, le président de région Ary Chalus annonce sa démission »", url: "https://outremers360.com/bassin-atlantique-appli/guadeloupe-ineligible-le-president-de-region-ary-chalus-annonce-sa-demission" },
+    ],
+    body: [
+      P(`Le 16 décembre 2026, la Cour de cassation a rejeté le pourvoi d'Ary Chalus contre sa condamnation pour financement illégal de sa campagne électorale, rendant définitive la décision de la cour d'appel de Basse-Terre : deux ans de prison avec sursis, deux ans d'inéligibilité et 25 000 euros d'amende. Cette inéligibilité définitive le contraint à quitter la présidence du conseil régional de Guadeloupe.`),
+      P(`Selon Outre-mers 360, le président sortant a indiqué qu'il transmettrait sa démission au préfet dans les prochains jours, en expliquant vouloir assurer la continuité du service public en cette fin d'année, et que sa majorité régionale choisirait un nouvel exécutif.`),
+      P(`La vacance sera officiellement actée par un arrêté préfectoral constatant la démission d'office. Le conseil régional devra ensuite être convoqué pour élire un nouveau président parmi ses membres, à la majorité absolue lors des deux premiers tours de scrutin puis à la majorité relative au troisième, selon les règles de droit commun applicables aux collectivités territoriales.`),
+      P(`Figure politique de Guadeloupe depuis plus d'une décennie, Ary Chalus présidait le conseil régional depuis 2015. Sa sortie de fonction, actée par la justice, ouvre une période de transition suivie avec attention par la diaspora guadeloupéenne installée en Hexagone, pour qui la gouvernance des collectivités d'outre-mer reste un sujet de vigilance récurrent.`),
+    ],
+  },
+  {
+    slug: "haiti-tps-expulsions-hrw-rapport-decembre-2026",
+    title: "Haïti : Human Rights Watch demande l'arrêt des expulsions depuis les États-Unis, la violence des gangs s'aggrave",
+    standfirst:
+      "Dans un rapport publié le 16 décembre, l'ONG documente les risques encourus par les Haïtiens renvoyés depuis la fin du statut de protection temporaire (TPS) en juillet, tandis qu'un projet de loi de prolongation reste bloqué au Sénat américain.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-19",
+    reading: 5,
+    tags: ["Haïti", "TPS", "Diaspora caribéenne"],
+    sources: [
+      { name: "Human Rights Watch - « États-Unis : les Haïtiens expulsés luttent pour survivre »", url: "https://www.hrw.org/fr/news/2026/12/16/etats-unis-les-haitiens-expulses-luttent-pour-survivre" },
+      { name: "WLRN - « Human Rights Watch urges halt to U.S. deportations of Haitians as violence worsens in Haiti »", url: "https://www.wlrn.org/light/immigration/2026-12-16/human-rights-watch-urges-halt-to-u-s-deportations-of-haitians-as-violence-worsens-in-haiti" },
+      { name: "Le Nouvelliste - « Supreme Court Allows the Trump Administration to End TPS for Haitians »", url: "https://lenouvelliste.com/en/article/268966/supreme-court-allows-the-trump-administration-to-end-tps-for-haitians" },
+    ],
+    body: [
+      P(`Dans un rapport publié le 16 décembre 2026, Human Rights Watch (HRW) demande l'arrêt des expulsions de ressortissants haïtiens depuis les États-Unis, estimant que ces renvois exposent les personnes concernées à la violence des gangs armés qui contrôlent de larges portions du territoire haïtien. L'ONG a interrogé à distance, entre octobre et début décembre, vingt-trois personnes expulsées.`),
+      P(`Le Statut de protection temporaire (TPS), dont bénéficiaient environ 350 000 ressortissants haïtiens, a pris fin le 27 juillet 2026, après une décision de la Cour suprême des États-Unis rendue le 25 juin par six voix contre trois en faveur de l'administration Trump. Un projet de loi prolongeant ce statut jusqu'en 2029, adopté par la Chambre des représentants le 16 avril 2026, reste depuis bloqué devant le Sénat.`),
+      P(`Selon les chiffres de l'Organisation internationale pour les migrations et de l'office national haïtien de la migration, cités par HRW, dix-sept vols d'expulsion avaient transporté 1 373 personnes vers Cap-Haïtien au 10 décembre 2026. Les témoignages recueillis par l'ONG évoquent des extorsions aux points de contrôle tenus par des gangs et la crainte, chez certains expulsés, d'être pris pour cibles par des criminels qui les croient enrichis par leur séjour aux États-Unis.`),
+      P(`Le Haut-Commissariat des Nations unies aux droits de l'homme, également cité par HRW, a recensé au moins 4 595 personnes tuées par la violence armée en Haïti entre janvier et octobre 2026. Pour la diaspora haïtienne d'Amérique du Nord, très présente en Floride, la question du TPS reste un sujet de mobilisation majeur, entre espoir d'un sursis législatif et crainte d'un retour précipité vers un pays en crise sécuritaire aiguë.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
