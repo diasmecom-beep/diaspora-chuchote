@@ -6,6 +6,126 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "martinique-projection-insee-86000-habitants-2070",
+    title: "Martinique : l'Insee projette la plus forte baisse démographique des Outre-mer d'ici 2070",
+    standfirst:
+      "Une note publiée en novembre par l'Insee prévoit une chute de population d'environ 86 000 habitants d'ici 2070, portée par un solde migratoire déficitaire depuis le début des années 2000 : les départs, notamment de jeunes adultes, dépassent durablement les arrivées.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-20",
+    reading: 4,
+    tags: ["Martinique", "Démographie", "Outre-mer"],
+    sources: [
+      { name: "Insee - « Projections de population à l'horizon 2070 : la décroissance démographique martiniquaise s'amplifierait » (Insee Flash Martinique)", url: "https://www.insee.fr/fr/statistiques/9152853" },
+      { name: "Outremers 360 - « La Martinique pourrait perdre 86 000 habitants d'ici 2070, selon l'Insee »", url: "https://outremers360.com/bassin-atlantique-appli/la-martinique-pourrait-perdre-86-000-habitants-dici-2070-selon-linsee" },
+      { name: "RCI Martinique - « La Martinique pourrait connaître le plus fort dépeuplement des territoires français »", url: "https://www.rci.fm/martinique/infos/Societe/La-Martinique-pourrait-connaitre-le-plus-fort-depeuplement-des-territoires-francais" },
+    ],
+    body: [
+      P(`Selon une note Insee Flash Martinique publiée en novembre 2026, la population de l'île, actuellement d'environ 361 000 habitants, pourrait tomber à 326 000 en 2045 puis à 275 000 en 2070 dans le scénario central des nouvelles projections démographiques. Soit une perte nette d'environ 86 000 habitants en un peu moins d'un demi-siècle - le recul le plus marqué parmi les territoires français d'Outre-mer.`),
+      P(`Selon les hypothèses retenues sur la fécondité, la mortalité et les migrations, la population de 2070 se situerait entre 226 000 et 328 000 habitants - un niveau inférieur à celui de 2023 dans tous les cas de figure, souligne l'institut.`),
+      P(`Le moteur de ce recul n'est pas la natalité seule mais le solde migratoire : depuis le début des années 2000, les départs de l'île - en premier lieu de jeunes adultes partis poursuivre des études ou chercher un emploi dans l'Hexagone - dépassent structurellement les arrivées, sans que celles-ci suffisent à compenser le déficit naturel.`),
+      P(`Autre signe du vieillissement attendu : en 2070, les Martiniquais âgés de 80 ans ou plus seraient plus nombreux que les moins de 20 ans. Une inversion démographique qui interroge, à moyen terme, le financement des retraites et l'attractivité économique de l'île - et, en creux, le lien entre la Martinique et sa diaspora installée en métropole.`),
+    ],
+  },
+  {
+    slug: "zambie-migrants-ethiopiens-noyade-zambeze",
+    title: "Zambie : sept corps, dont six migrants éthiopiens, repêchés dans le Zambèze",
+    standfirst:
+      "La police zambienne évoque une noyade probable de migrants en situation irrégulière, dans une zone frontalière avec le Botswana empruntée de longue date par des candidats au départ venus de la Corne de l'Afrique vers l'Afrique du Sud.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-20",
+    reading: 4,
+    tags: ["Migration", "Zambie", "Éthiopie"],
+    sources: [
+      { name: "APA News - « Les corps de six migrants éthiopiens retrouvés dans le Zambèze »", url: "https://fr.apanews.net/society/les-corps-de-six-migrants-ethiopiens-retrouves-dans-le-zambeze/" },
+      { name: "La Nación (AFP) - « 6 Ethiopians, 1 Zambian found dead in suspected migrant drowning in the Zambezi River »", url: "https://www.lanacion.com.ar/usa/6-ethiopians-1-zambian-found-dead-in-suspected-migrant-drowning-in-the-zambezi-river-nid15122026/" },
+      { name: "allAfrica - « Zambia Recovers Seven Bodies After Suspected Migrant Drowning »", url: "https://allafrica.com/view/group/main/main/id/00099182.html" },
+    ],
+    body: [
+      P(`Sept corps, dont six présentés comme des ressortissants éthiopiens et un Zambien, ont été repêchés dans le Zambèze, dans la zone frontalière entre la Zambie et le Botswana, après ce que la police zambienne qualifie de noyade probable de migrants en situation irrégulière. Les victimes éthiopiennes ont été identifiées à partir de documents retrouvés sur elles.`),
+      P(`Les autorités n'ont pour l'instant précisé ni le nombre total de personnes qui tentaient la traversée au moment du drame, ni la cause exacte des décès, ni la destination finale du groupe. Une enquête est en cours.`),
+      P(`Le Zambèze, qui marque la frontière entre plusieurs pays d'Afrique australe, est emprunté depuis des années par des migrants originaires de la Corne de l'Afrique - essentiellement éthiopiens et somaliens - qui tentent de rallier l'Afrique du Sud par voie terrestre, au prix de traversées fluviales périlleuses et de passages par des réseaux de passeurs.`),
+      P(`Ce drame rappelle un précédent funeste : en décembre 2022, 27 corps de migrants éthiopiens avaient été découverts le long d'une route zambienne, un épisode qui avait conduit l'Organisation internationale pour les migrations et le HCR à alerter sur les dangers de cette route, restés depuis largement sans réponse structurelle.`),
+    ],
+  },
+  {
+    slug: "afrique-sud-ramaphosa-rapport-destitution-annule",
+    title: "Afrique du Sud : la justice annule le rapport qui menaçait Cyril Ramaphosa de destitution",
+    standfirst:
+      "La Haute Cour du Cap-Occidental a déclaré illégal le rapport du panel indépendant sur l'affaire « Phala Phala », privant de base juridique la procédure de destitution engagée contre le président. Une victoire judiciaire que la presse sud-africaine juge provisoire.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-20",
+    reading: 4,
+    tags: ["Afrique du Sud", "Ramaphosa", "Justice"],
+    sources: [
+      { name: "Al Jazeera - « South Africa court repeals 'farmgate' impeachment threat against Ramaphosa »", url: "https://www.aljazeera.com/news/2026/11/25/south-africa-court-repeals-farmgate-impeachment-threat-against-ramaphosa" },
+      { name: "Daily Maverick - « Ramaphosa succeeds in setting aside impeachment report »", url: "https://www.dailymaverick.co.za/article/2026-11-25-ramaphosa-succeeds-in-setting-aside-impeachment-report/" },
+      { name: "EWN - « EXPLAINER | Ramaphosa's Phala Phala impeachment battle: What the latest court ruling means »", url: "https://www.ewn.co.za/explainer-ramaphosas-phala-phala-impeachment-battle-what-the-latest-court-ruling-means/" },
+    ],
+    body: [
+      P(`La Haute Cour du Cap-Occidental a annulé, le 25 novembre 2026, le rapport du panel indépendant constitué au titre de l'article 89 de la Constitution sud-africaine sur l'affaire dite « Phala Phala » (ou « Farmgate »), qui avait recommandé l'ouverture d'une procédure de destitution contre le président Cyril Ramaphosa.`),
+      P(`Selon les médias sud-africains, la juge présidente Nolwazi Mabindla-Boqwana a jugé que le panel était allé « au-delà de son mandat légal », s'était posé « de mauvaises questions » et avait commis plusieurs erreurs de droit. Le rapport a été déclaré illégal et annulé dans son intégralité.`),
+      P(`Cette décision prive de base juridique la commission parlementaire chargée d'examiner la destitution, qui ne peut donc pas poursuivre sur le fondement de ce rapport. Le Parlement doit désormais décider s'il fait appel ou relance la procédure sur d'autres bases.`),
+      P(`L'affaire Phala Phala, du nom de la ferme du président où des millions de dollars en liquide avaient été découverts cachés en 2020, pèse sur la présidence Ramaphosa depuis 2022. La Cour constitutionnelle avait relancé la procédure en mai 2026 en annulant un vote de l'Assemblée nationale qui l'avait classée sans suite. Pour plusieurs médias sud-africains, cette victoire judiciaire n'offre qu'un répit : le dossier n'est pas clos.`),
+    ],
+  },
+  {
+    slug: "senegal-budget-2027-bloque-assemblee",
+    title: "Sénégal : le budget 2027 bloqué à l'Assemblée, nouvel épisode du bras de fer institutionnel",
+    standfirst:
+      "Après le rejet du budget rectificatif 2026 début novembre, le projet de loi de finances 2027 se heurte à son tour à l'Assemblée nationale. La Présidence invoque la continuité de l'État, des juristes contestent cette lecture de la Constitution.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-20",
+    reading: 4,
+    tags: ["Sénégal", "Budget", "Institutions"],
+    sources: [
+      { name: "Le360 Afrique - « Sénégal. Le budget 2027 bloqué à l'Assemblée nationale : “En haut on divorce, en bas on paie” »", url: "https://afrique.le360.ma/politique/senegal-le-budget-2027-bloque-a-lassemblee-nationale-en-haut-on-divorce-en-bas-on-paie_T6VGCQ4HDVENTOJXJ7BXFEVQ2U/" },
+      { name: "allAfrica - « Sénégal: Journée décisive à l'Assemblée nationale avec l'examen de la loi de finances rectificative »", url: "https://fr.allafrica.com/stories/202610270192.html" },
+      { name: "Dakaractu - « Après le rejet de la LFR 2026, Diomaye Faye pouvait-il passer outre par décret ? Que permet vraiment l'article 68 »", url: "https://www.dakaractu.com/Apres-le-rejet-de-la-LFR-2026-Diomaye-Faye-pouvait-il-passer-outre-par-decret-Que-permet-vraiment-l-article-68-de-la_a278379.amp.html" },
+    ],
+    body: [
+      P(`L'Assemblée nationale sénégalaise a rejeté, le 3 novembre 2026, le projet de loi de finances rectificative pour 2026, avant de voir le projet de budget 2027 présenté par le gouvernement se heurter à son tour à un parcours parlementaire compliqué, selon plusieurs médias sénégalais. Ce nouvel épisode illustre les tensions croissantes entre le président Bassirou Diomaye Faye et l'Assemblée, présidée par Ousmane Sonko depuis son départ de la primature en mai 2026.`),
+      P(`La Présidence invoque la continuité de l'État : faute d'adoption définitive du budget dans le délai constitutionnel de soixante jours, l'article 68 de la Constitution permettrait à l'exécutif de le mettre en vigueur par décret. Plusieurs juristes contestent cette lecture, estimant que l'Assemblée, en rejetant déjà le texte, s'est prononcée et que ce mécanisme ne pourrait dès lors pas s'appliquer.`),
+      P(`Derrière la bataille procédurale, c'est le fonctionnement courant de l'État qui est en jeu : sans texte budgétaire validé, des engagements de dépenses et des investissements publics prévus pour 2027 restent en suspens, dans un pays où le gouvernement avait déjà dû revoir à la baisse de plus de 150 milliards de francs CFA ses crédits de paiement lors de l'exercice 2026.`),
+      P(`Ce bras de fer s'inscrit dans une relation de plus en plus tendue entre le président et son ancien Premier ministre, sur fond de désaccords remontant à une proposition de réforme constitutionnelle sur les fonds spéciaux présentée en juillet 2026. Aucune issue n'était connue à la mi-décembre.`),
+    ],
+  },
+  {
+    slug: "nala-rachat-mon-remit-transferts-diaspora",
+    title: "Transferts d'argent : la fintech tanzanienne NALA rachète sa licence britannique en absorbant Mon Remit",
+    standfirst:
+      "Première acquisition pour la jeune pousse fondée par des Tanzaniens : elle prend le contrôle de son partenaire réglementé londonien pour opérer en direct au Royaume-Uni, dans un marché des transferts vers l'Afrique toujours parmi les plus chers au monde.",
+    volet: "innovation",
+    kind: "info",
+    author: "La rédaction",
+    role: "Innovation",
+    date: "2026-12-20",
+    reading: 4,
+    tags: ["Fintech", "Transferts d'argent", "Diaspora"],
+    sources: [
+      { name: "Tech.eu - « NALA bets on UK payments market with Mon Remit acquisition »", url: "https://tech.eu/2026/12/14/nala-bets-on-uk-payments-market-with-mon-remit-acquisition//" },
+      { name: "FinTech Futures - « Nala buys UK remittance firm Mon Remit in first M&A deal »", url: "https://www.fintechfutures.com/m-a/nala-buys-uk-remittance-firm-mon-remit" },
+      { name: "The Paypers - « Nala acquires FCA-authorised payment institution Mon Remit »", url: "https://thepaypers.com/mergers-aquisitions-and-investments/news/nala-acquires-fca-authorised-payment-institution-mon-remit" },
+    ],
+    body: [
+      P(`La fintech NALA, fondée par des Tanzaniens et spécialisée dans les transferts d'argent vers l'Afrique, a annoncé le 14 décembre 2026 le rachat de Mon Remit Limited, un établissement de paiement londonien agréé par le régulateur britannique (la FCA) depuis 2020. Il s'agit de la première acquisition de la jeune société.`),
+      P(`NALA s'appuyait jusqu'ici sur Mon Remit comme partenaire réglementé pour opérer au Royaume-Uni. En le rachetant, elle devient détentrice en propre de cette licence et affirme disposer désormais d'agréments auprès de dix-sept banques centrales, aux États-Unis, au Royaume-Uni, en Asie et en Afrique.`),
+      P(`Le montant de la transaction n'a pas été communiqué par les deux entreprises ; une source évoque 2,5 millions de dollars, sans que cela soit confirmé par les parties. Selon ses dirigeants, l'opération doit permettre à NALA d'accélérer ses transferts et d'en réduire les coûts pour les clients envoyant de l'argent depuis le Royaume-Uni vers le continent africain - un segment porté en grande partie par les diasporas africaines établies outre-Manche.`),
+      P(`L'Afrique subsaharienne reste la région du monde où les frais d'envoi d'argent sont les plus élevés, autour de 8 % en moyenne selon la Banque mondiale, bien au-dessus de la moyenne mondiale. Des acteurs comme NALA, Chipper Cash ou Afriex misent sur la détention directe de licences et sur les rails numériques pour tirer ces coûts vers le bas.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
