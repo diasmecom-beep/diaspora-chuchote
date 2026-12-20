@@ -6,6 +6,78 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "cedeao-sommet-abuja-eco-carte-identite-2027",
+    title: "CEDEAO : à Abuja, la relance de l'Eco pour 2027 s'accompagne d'une carte d'identité biométrique commune",
+    standfirst:
+      "Réunis le 13 décembre à Abuja pour leur 70e sommet, les chefs d'État ouest-africains ont réaffirmé l'objectif d'un lancement par étapes de la monnaie unique Eco en 2027, sans calendrier pour l'impression des billets. Ils ont aussi validé la reconnaissance, dès janvier 2027, de la carte d'identité biométrique comme document de voyage dans l'espace communautaire.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-20",
+    reading: 4,
+    tags: ["CEDEAO", "Monnaie unique", "Libre circulation"],
+    sources: [
+      { name: "Afrik.com - « CEDEAO : brigade antiterroriste, monnaie unique et rapprochement avec l'AES au menu du sommet d'Abuja »", url: "https://www.afrik.com/cedeao-brigade-antiterroriste-monnaie-unique-et-rapprochement-avec-l-aes-au-menu-du-sommet-d-abuja" },
+      { name: "Koaci - « CEDEAO : 70e sommet au Nigeria sur la carte d'identité biométrique, l'éco, les coûts du transport aérien et la force régionale »", url: "https://www.koaci.com/article/2026/12/14/cedeao/politique/cedeao-70e-sommet-au-nigeria-sur-la-carte-didentite-biometrique-leco-les-couts-du-transport-aerien-et-la-force-regionale_203674.html" },
+      { name: "APA News - « Abuja : la CEDEAO fixe ses objectifs sur la brigade antiterroriste, l'Eco et l'AES »", url: "https://fr.apanews.net/diplomacy/abuja-la-cedeao-fixe-ses-objectifs-sur-la-brigade-antiterroriste-leco-et-laes/" },
+    ],
+    body: [
+      P(`Le 70e sommet ordinaire de la Communauté économique des États de l'Afrique de l'Ouest (CEDEAO) s'est tenu le 13 décembre 2026 à Abuja, sous la présidence tournante du Sénégalais Bassirou Diomaye Faye. Les chefs d'État y ont réaffirmé l'objectif, déjà fixé lors du sommet de juillet à Lungi (Sierra Leone), d'un lancement par étapes de la monnaie unique Eco à partir de 2027, réservé dans un premier temps aux États membres remplissant les critères de convergence macroéconomique.`),
+      P(`Selon plusieurs médias régionaux, le communiqué final ne fixe toutefois aucun calendrier pour l'impression ou la mise en circulation de billets Eco, un projet reporté à plusieurs reprises depuis son lancement théorique en 2003, puis en 2015 et en 2020. L'horizon 2027 concernerait dans l'immédiat l'adoption de l'Eco comme unité de compte régionale pour les pays volontaires, et non une monnaie physique circulant dans les poches des habitants.`),
+      P(`Pour les diasporas ouest-africaines, qui alimentent une part importante des transferts d'argent vers la région, la décision la plus concrète du sommet concerne la mobilité plutôt que la monnaie : la carte d'identité nationale biométrique sera reconnue comme document de voyage valable dans l'ensemble de l'espace CEDEAO à compter du 1er janvier 2027, ce qui doit en théorie faciliter les déplacements sans passeport entre les quinze États membres.`),
+      P(`Les chefs d'État ont par ailleurs validé une feuille de route pour rendre opérationnelle, d'ici juillet 2027, une brigade régionale antiterroriste, et prolongé jusqu'au 22 mai 2027 le mandat de la mission de stabilisation en Guinée-Bissau. Le prochain sommet ordinaire se tiendra au Sénégal.`),
+    ],
+  },
+  {
+    slug: "flandre-diplomes-etrangers-payants-naric",
+    title: "Belgique : la Flandre met fin à la gratuité de la reconnaissance des diplômes étrangers",
+    standfirst:
+      "La ministre flamande de l'Emploi Zuhal Demir a annoncé le 7 décembre l'instauration de frais, jusqu'à 500 euros, pour faire reconnaître un diplôme obtenu hors de l'Union européenne. Une mesure qui touchera les professionnels issus de l'immigration, y compris de la diaspora africaine, cherchant à exercer en Flandre.",
+    volet: "emploi",
+    kind: "info",
+    author: "La rédaction",
+    role: "Emploi",
+    date: "2026-12-20",
+    reading: 4,
+    tags: ["Belgique", "Reconnaissance des diplômes", "Emploi"],
+    sources: [
+      { name: "Brussels Times - « Flanders to make recognition of foreign degrees subject to a fee »", url: "https://www.brusselstimes.com/belgium/2439311/flanders-to-make-recognition-of-foreign-degrees-subject-to-a-fee" },
+      { name: "DH Les Sports+ (dernières dépêches) - « Le gouvernement flamand rend payante la reconnaissance des diplômes étrangers »", url: "https://www.dhnet.be/dernieres-depeches/2026/12/07/le-gouvernement-flamand-rend-payante-la-reconnaissance-des-diplomes-etrangers-TLPE4QA6RRGBRK6DGYGHOJ5UZQ/" },
+      { name: "Qazinform - « Flanders put end to free foreign degree checks, introduce universal fees up to €500 »", url: "https://qazinform.com/news/flanders-put-end-to-free-foreign-degree-checks-introduce-universal-fees-up-to-500-352056" },
+    ],
+    body: [
+      P(`La ministre flamande de l'Emploi et de l'Enseignement, Zuhal Demir (N-VA), a annoncé le 7 décembre 2026 la fin de la quasi-gratuité de la procédure de reconnaissance des diplômes étrangers gérée par l'organisme NARIC-Vlaanderen. Jusqu'ici, près de 80 % des demandes étaient traitées sans frais.`),
+      P(`Selon les tarifs annoncés, une évaluation de comparabilité coûtera désormais 60 euros ; la reconnaissance de niveau formel passera de 122 à 180 euros ; l'équivalence complète, de 243 à 450 euros ; et la reconnaissance d'un doctorat obtenu à l'étranger atteindra 500 euros. Des tarifs réduits sont prévus pour les personnes en situation de précarité financière.`),
+      P(`La ministre justifie la réforme par le coût du dispositif : le traitement des dossiers aurait coûté plus de 5 millions d'euros en 2025, pour seulement 200 000 euros de contributions versées par les demandeurs. Elle souhaite aussi recentrer les agents de NARIC sur les dossiers les plus complexes, notamment ceux relevant de professions réglementées comme la médecine ou les soins infirmiers.`),
+      P(`La mesure intervient alors que la Belgique, comme la France, cherche par ailleurs à attirer des soignants formés hors d'Europe pour combler des postes vacants dans ses hôpitaux. Pour les personnes originaires d'Afrique subsaharienne ou du Maghreb installées en Flandre, elle introduit une nouvelle barrière financière à l'entrée d'une démarche déjà longue ; la presse belge consultée à la mi-décembre ne précisait pas encore de date d'entrée en vigueur.`),
+    ],
+  },
+  {
+    slug: "etats-unis-cour-supreme-expulsions-pays-tiers-afrique",
+    title: "États-Unis : la Cour suprême examine les expulsions vers des « pays tiers » africains, une pratique contestée",
+    standfirst:
+      "Saisie d'un recours contre la politique de l'administration Trump consistant à expulser des personnes vers des pays dont elles ne sont pas originaires, la Cour suprême a entendu les plaidoiries le 9 décembre. Plusieurs pays africains, payés pour accueillir ces personnes, sont concernés, au cœur d'un bras de fer entre impératifs sécuritaires revendiqués et garanties procédurales dénoncées comme insuffisantes.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-20",
+    reading: 5,
+    tags: ["États-Unis", "Expulsions", "Droits humains"],
+    sources: [
+      { name: "SCOTUSblog - « Supreme Court appears split over Trump administration's policy for deportation of immigrants to third countries »", url: "https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/" },
+      { name: "Human Rights Watch - « “To Scare People” : US Expulsions of Third-Country Nationals to Countries in Africa »", url: "https://www.hrw.org/report/2026/10/08/to-scare-people/us-expulsions-of-third-country-nationals-to-countries-in-africa" },
+      { name: "Amnesty International - « Eswatini: Supreme Court ruling on legal access offers limited relief for US deportees »", url: "https://www.amnesty.org/en/latest/news/2026/04/eswatini-supreme-court-ruling-on-legal-access-offers-limited-relief-for-us-deportees/" },
+    ],
+    body: [
+      P(`Le 9 décembre 2026, la Cour suprême des États-Unis a entendu les plaidoiries dans l'affaire Department of Homeland Security v. D.V.D., consacrée à la politique de l'administration Trump consistant à expulser des personnes sans papiers vers des pays tiers - des États dont elles ne sont pas originaires - plutôt que vers leur pays de naissance. Selon SCOTUSblog, les juges sont apparus divisés ; le juge Neil Gorsuch a interrogé le solliciteur général John Sauer sur le caractère suffisant d'un préavis de 24 heures donné aux personnes concernées avant leur transfert. Une décision sur le fond n'est pas attendue avant plusieurs mois.`),
+      P(`Cette politique a été appliquée à plusieurs pays africains ayant accepté, moyennant finance, d'accueillir des personnes expulsées des États-Unis sans lien avec leur territoire : l'Eswatini (5,1 millions de dollars versés par le département d'État, selon des documents officiels cités par la presse), le Rwanda (7,5 millions de dollars), ainsi que l'Ouganda et le Soudan du Sud. L'administration américaine, qui revendique environ 25 000 renvois vers des pays tiers, défend un « outil essentiel » pour expulser des personnes - notamment des personnes condamnées pour des infractions graves - qui ne peuvent être renvoyées dans leur pays d'origine.`),
+      P(`Human Rights Watch, dans un rapport publié le 8 octobre 2026, documente des transferts organisés selon elle dans des conditions moins encadrées que les accords formels de « pays tiers sûrs », avec des personnes parfois menottées pendant toute la durée du vol, parmi lesquelles des demandeurs d'asile. En Eswatini, la Cour suprême locale a confirmé en avril 2026 le droit de quatre hommes détenus depuis neuf mois sans accès à un avocat à rencontrer un défenseur ; Amnesty International a salué la décision tout en soulignant qu'elle ne met pas fin, à elle seule, à leur détention, les intéressés restant selon l'organisation sans base juridique claire justifiant leur maintien en détention ou leur libération.`),
+      P(`Le dossier illustre la position délicate de plusieurs pays africains, sollicités financièrement par Washington pour accueillir des personnes avec lesquelles ils n'ont souvent aucun lien, pendant que des organisations de défense des droits humains dénoncent un contournement des garanties procédurales censées protéger les personnes menacées de torture ou de persécution dans le pays de renvoi.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
