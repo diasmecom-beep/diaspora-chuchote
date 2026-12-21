@@ -6,6 +6,104 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  // ─────────────────────  VEILLE DU 21/12/2026 (MATIN)  ─────────────────────
+  {
+    slug: "haiti-soldats-salvadoriens-tues-carrefour-2026",
+    title: "Haïti : trois soldats salvadoriens tués dans l'offensive anti-gangs de Carrefour",
+    standfirst:
+      "L'armée salvadorienne a annoncé la mort de trois de ses soldats lors d'affrontements avec des gangs armés dans la commune de Carrefour, au sud-ouest de Port-au-Prince. Le bilan illustre l'ampleur d'une crise sécuritaire qui continue de toucher directement la diaspora haïtienne.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-21",
+    reading: 4,
+    tags: ["Haïti", "El Salvador", "Violence des gangs", "Caraïbes"],
+    sources: [
+      { name: "Al Jazeera - « Three Salvadoran soldiers killed in Haiti amid anti-gang offensive »", url: "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive" },
+      { name: "Eastern Herald - « Salvadoran soldiers killed, Haiti gangs, Carrefour »", url: "https://easternherald.com/2026/12/16/salvadoran-soldiers-killed-haiti-gangs-carrefour/" },
+      { name: "El Diario de Hoy - « Haïti, El Salvador, militares muertos, Bukele »", url: "https://www.eldiariodehoy.com/noticias/nacionales/haiti-el-salvador-militares-muertos-bukele/103962/2026/" },
+    ],
+    body: [
+      P(`Le 15 décembre 2026, trois soldats salvadoriens ont été tués et deux autres blessés lors d'affrontements avec des gangs armés à Carrefour, commune côtière au sud-ouest de Port-au-Prince, a annoncé l'armée salvadorienne. Ni l'état-major ni le gouvernement n'avaient, dans l'immédiat, précisé le lieu exact des décès ni confirmé publiquement l'identité des victimes.`),
+      P(`Ce bilan porte à six le nombre de militaires salvadoriens morts en Haïti depuis le déploiement engagé après la disparition, le 18 octobre, de quatre membres de la Force de répression des gangs - soutenue par l'ONU - tombés dans une embuscade. Cette mission de recherche s'est depuis transformée en une offensive plus large contre les gangs qui tiennent Carrefour depuis plusieurs années.`),
+      P(`Le président salvadorien Nayib Bukele a annoncé la création d'un fonds d'un million de dollars destiné aux familles des soldats tués, tandis que la Police nationale haïtienne leur a rendu hommage. Les gangs continuent de cibler les contingents étrangers déployés aux côtés des forces haïtiennes, dans l'une des attaques les plus marquantes depuis le début de l'engagement salvadorien.`),
+      P(`Selon la Haute-Commissaire de l'ONU aux droits de l'homme, au moins 297 personnes ont été tuées dans la seule offensive de Carrefour entre le 2 et le 10 décembre - un bilan distinct de celui des soldats. Plus de 4 500 personnes sont mortes des violences liées aux gangs en Haïti durant les neuf premiers mois de 2026, un chiffre qui rappelle à quel point la diaspora haïtienne, en Amérique du Nord comme dans les Antilles françaises, reste directement concernée par le sort de ses proches restés au pays.`),
+    ],
+  },
+  {
+    slug: "kenya-fmi-alerte-dette-interets-2026",
+    title: "Kenya : le FMI alerte sur une dette dont les intérêts absorbent plus du tiers des recettes publiques",
+    standfirst:
+      "À l'issue d'une mission achevée à la mi-décembre, le Fonds monétaire international appelle Nairobi à un ajustement budgétaire « large et crédible », alors que le service de la dette continue d'éroder la marge de manœuvre de l'État.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-21",
+    reading: 4,
+    tags: ["Kenya", "Dette publique", "FMI"],
+    sources: [
+      { name: "Capital FM Africa - « IMF warns Kenya over rising debt and calls for tougher fiscal reforms »", url: "https://capitalfm.africa/imf-warns-kenya-over-rising-debt-and-calls-for-tougher-fiscal-reforms/" },
+      { name: "The Standard - « IMF warns Kenya as debt interest swallows 34pc of government revenue »", url: "https://www.standardmedia.co.ke/national/article/2001564427/imf-warns-kenya-as-debt-interest-swallows-34pc-of-government-revenue" },
+      { name: "Kenyans.co.ke - « IMF calls major fiscal reforms to address Kenya's rising debt burden »", url: "https://kenyans.co.ke/news/130336-imf-calls-major-fiscal-reforms-address-kenyas-rising-debt-burden" },
+    ],
+    body: [
+      P(`À l'issue d'une mission au titre de l'article IV achevée le 16 décembre 2026, le Fonds monétaire international a mis en garde Nairobi contre le poids croissant du service de la dette : selon le chef de mission Pablo Lopez-Murphy, cité par le quotidien The Standard, les seuls intérêts ont absorbé 34 % des recettes de l'État kényan sur l'exercice 2025-2026.`),
+      P(`L'institution appelle à un ajustement budgétaire « large et crédible », assorti d'une meilleure administration fiscale, d'une maîtrise des dépenses et de davantage de transparence, selon Kenyans.co.ke. Aucun nouveau programme de prêt n'est actuellement en place avec le FMI, le précédent accord ayant été suspendu d'un commun accord en 2025.`),
+      P(`Le Fonds table néanmoins sur une croissance de 4,8 % de l'économie kényane pour 2026, portée par la diversification économique et un secteur privé dynamique, selon Capital FM Africa - un paradoxe qui illustre la difficulté de Nairobi à transformer une expansion soutenue en marge de manœuvre budgétaire réelle.`),
+      P(`Pour la diaspora kényane, dont les transferts de fonds comptent parmi les principales sources de devises du pays, cet avertissement rappelle la fragilité des finances publiques dont dépendent aussi les services publics - santé, éducation, infrastructures - dont bénéficient les familles restées au pays.`),
+    ],
+  },
+  {
+    slug: "afrique-sud-agoa-exclusion-janvier-2027",
+    title: "Commerce : l'exclusion de l'Afrique du Sud de l'AGOA doit entrer en vigueur le 1er janvier",
+    standfirst:
+      "Washington a notifié au Congrès son intention de suspendre l'Afrique du Sud et le Rwanda du programme commercial préférentiel AGOA. La mesure, déjà anticipée par les exportateurs sud-africains, doit prendre effet dans les prochains jours.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-21",
+    reading: 5,
+    tags: ["AGOA", "Afrique du Sud", "Commerce", "États-Unis"],
+    sources: [
+      { name: "Al Jazeera - « US to suspend South Africa and Rwanda from duty-free trade access »", url: "https://www.aljazeera.com/economy/2026/11/2/us-to-suspend-south-africa-and-rwanda-from-duty-free-trade-access" },
+      { name: "La Libre Belgique - « Washington veut exclure l'Afrique du Sud et le Rwanda de l'accord commercial Afrique-USA »", url: "https://www.lalibre.be/international/amerique/2026-11-02/washington-veut-exclure-lafrique-du-sud-et-le-rwanda-de-laccord-commercial-afrique-usa-YVQJBAWRT5E7ZFJAYTWNNZOQSA" },
+      { name: "allAfrica - « U.S. Suspends South Africa, Rwanda From Agoa »", url: "https://allafrica.com/stories/202611050511.html" },
+      { name: "Le360 Afrique - « Trump exclut l'Afrique du Sud et le Rwanda du programme américain de libre-échange pour l'Afrique »", url: "https://afrique.le360.ma/economie/trump-exclut-lafrique-du-sud-et-le-rwanda-du-programme-americain-de-libre-echange-pour-lafrique-un_H4DVZXZDHJCKROMAONJJ3CR6AU/" },
+    ],
+    body: [
+      P(`Le représentant américain au Commerce, Jamieson Greer, a notifié au Congrès début novembre 2026 l'intention de l'administration Trump de suspendre l'Afrique du Sud et le Rwanda du programme commercial préférentiel AGOA, à effet du 1er janvier 2027, au motif que les deux pays ne rempliraient plus les critères d'éligibilité, selon Al Jazeera et La Libre Belgique.`),
+      P(`Washington invoque, pour Pretoria, des entraves au commerce américain, des menaces présumées aux intérêts de sécurité nationale des États-Unis et des accusations de corruption ; le dossier inclut aussi la question des agriculteurs afrikaners, présentée par l'administration Trump comme une persécution - une lecture contestée en Afrique du Sud, selon Le360 Afrique.`),
+      P(`L'enjeu économique est net : l'Afrique du Sud a exporté pour environ 1,7 milliard de dollars de marchandises vers les États-Unis sous le régime AGOA en 2025, une part déjà tombée à environ 10 % des exportations sud-africaines vers les États-Unis cette année-là, contre 28 % en 2024, sous l'effet des droits de douane déjà relevés par l'administration Trump, selon allAfrica.`),
+      P(`Le ministre sud-africain du Commerce, Parks Tau, a réaffirmé la volonté de Pretoria de poursuivre les discussions avec Washington et de maintenir la coopération économique. L'échéance survient alors que l'AGOA lui-même, prolongé d'un an seulement début 2026, arrive à expiration à la fin du mois - sans certitude sur sa reconduction, ce qui ajoute à l'incertitude pour l'ensemble des économies africaines exportatrices et pour les communautés de la diaspora sud-africaine, qui suivent de près l'évolution des relations avec Washington.`),
+    ],
+  },
+  {
+    slug: "can-2027-trois-ceremonies-ouverture-est-africaine",
+    title: "CAN 2027 : une première historique, trois cérémonies d'ouverture pour le Kenya, la Tanzanie et l'Ouganda",
+    standfirst:
+      "La CAF a confirmé que chacun des trois pays co-organisateurs de la Coupe d'Afrique des Nations 2027 organisera sa propre cérémonie d'ouverture, une première dans l'histoire de la compétition.",
+    volet: "sport",
+    kind: "info",
+    author: "La rédaction",
+    role: "Sport",
+    date: "2026-12-21",
+    reading: 4,
+    tags: ["CAN 2027", "Football", "Afrique de l'Est"],
+    sources: [
+      { name: "CAF - « Kenya, Tanzania and Uganda to each host an Opening Ceremony at the historic TotalEnergies CAF AFCON PAMOJA 2027 »", url: "https://www.cafonline.com/afcon/news/kenya-tanzania-and-uganda-to-each-host-an-opening-ceremony-at-the-historic-totalenergies-caf-afcon-pamoja-2027/" },
+      { name: "Nation.africa - « Kenya, Uganda, Tanzania to host own opening ceremony for 2027 AFCON »", url: "https://nation.africa/kenya/sports/football/kenya-uganda-tanzania-to-host-own-opening-ceremony-for-2027-afcon-11246952" },
+      { name: "The East African - « AFCON 2027: Tanzania, Kenya, Uganda to stage separate opening ceremonies »", url: "https://www.theeastafrican.co.ke/tanzania/sports/football/afcon-2027-tanzania-kenya-uganda-to-stage-separate-opening-ceremonies-11247112" },
+    ],
+    body: [
+      P(`La Confédération africaine de football (CAF) a annoncé le 11 décembre 2026 que le Kenya, la Tanzanie et l'Ouganda - les trois pays co-organisateurs, réunis sous le label « Pamoja » - organiseront chacun leur propre cérémonie d'ouverture pour l'édition 2027 de la Coupe d'Afrique des Nations, une première dans l'histoire de la compétition.`),
+      P(`Chaque cérémonie se tiendra le jour où la sélection du pays hôte concerné disputera son premier match, selon la CAF. L'objectif affiché est d'offrir à chacun des trois pays une vitrine mondiale pour mettre en valeur sa culture, son tourisme, son économie, sa musique et son hospitalité, plutôt que de concentrer la mise en scène sur un seul site comme c'est traditionnellement le cas.`),
+      P(`Le tournoi se déroulera du 19 juin au 17 juillet 2027. Six stades ont été désignés lors du congrès de la CAF du 21 novembre, dont le stade Samia Suluhu Hassan à Arusha, le stade Benjamin Mkapa à Dar es-Salaam et le stade de Fumba à Zanzibar côté tanzanien, ainsi que le stade Mandela National à Kampala et le nouveau stade de Hoima côté ougandais. La répartition des matches, ainsi que les lieux du tirage au sort final et de la finale, doivent encore être communiqués.`),
+      P(`Pour la diaspora est-africaine - kényane, tanzanienne et ougandaise en particulier - établie en Europe, aux États-Unis ou ailleurs sur le continent, cette CAN inédite à trois pays organisateurs est aussi présentée par les autorités locales comme un levier touristique et économique, au-delà du seul événement sportif.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
