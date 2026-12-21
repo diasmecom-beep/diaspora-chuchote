@@ -6,6 +6,102 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "guadeloupe-smgeag-deficit-111-millions-eau-2026",
+    title: "Guadeloupe : la crise de l'eau s'aggrave, le déficit du SMGEAG évalué à 111,6 millions d'euros",
+    standfirst:
+      "La Chambre régionale des comptes a rendu un avis sévère sur les finances du syndicat qui gère l'eau et l'assainissement en Guadeloupe. Les élus locaux réclament une opération d'intérêt national pour reconstruire un réseau qui perd plus de la moitié de l'eau produite.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-21",
+    reading: 4,
+    tags: ["Guadeloupe", "Eau", "Services publics"],
+    sources: [
+      { name: "RCI Guadeloupe - « SMGEAG : la Chambre régionale des comptes évalue le déficit prévisionnel 2026 à 111,6 millions d'euros »", url: "https://rci.fm/guadeloupe/infos/Economie/SMGEAG-la-Chambre-regionale-des-comptes-evalue-le-deficit-previsionnel-2026-1116" },
+      { name: "Outre-mer La 1ère - « Crise de l'eau en Guadeloupe : face à un déficit colossal, la CRC propose au SMGEAG un plan de redressement jusqu'en 2030 »", url: "https://la1ere.franceinfo.fr/guadeloupe/crise-de-l-eau-en-guadeloupe-face-a-un-deficit-colossal-la-crc-impose-au-smgeag-un-plan-de-redressement-jusqu-en-2030-1645426.html" },
+      { name: "Cour des comptes - Publications sur le Syndicat mixte de gestion de l'eau et de l'assainissement de Guadeloupe (SMGEAG)", url: "https://www.ccomptes.fr/fr/publications/syndicat-mixte-de-gestion-de-leau-et-de-lassainissement-de-guadeloupe-smgeag-2" },
+    ],
+    body: [
+      P(`Le 11 décembre 2026, la Chambre régionale des comptes (CRC) a rendu un avis sur la situation financière du Syndicat mixte de gestion de l'eau et de l'assainissement de Guadeloupe (SMGEAG), évaluant son déficit prévisionnel cumulé pour 2026 à 111,6 millions d'euros. Ce chiffre, qui intègre les déficits accumulés des exercices précédents, confirme la gravité d'une crise devenue chronique pour l'opérateur public chargé de l'eau potable et de l'assainissement sur l'archipel.`),
+      P(`Pour le seul exercice 2026, le SMGEAG évalue son déficit d'exploitation entre 30 et 40 millions d'euros, auxquels s'ajoute une dette avoisinant 160 millions d'euros, selon le préfet de Guadeloupe, Thierry Devimeux. La CRC a proposé un plan de redressement courant jusqu'en 2030, assorti d'une tutelle renforcée sur la gestion du syndicat.`),
+      P(`Face à cette situation, l'État s'est engagé à financer jusqu'à 14 millions d'euros du déficit d'exploitation 2026, après avoir déjà consacré 65 millions d'euros sur quatre ans, tandis que le département de Guadeloupe a promis 150 millions d'euros sur la même période. Réunis en congrès, les élus guadeloupéens ont de leur côté adopté quatre résolutions demandant à l'État une opération d'intérêt national pour reconstruire un réseau qui perd plus de la moitié de l'eau produite avant qu'elle n'arrive au robinet.`),
+      P(`Cette crise financière s'ajoute à des années de pénuries et de « tours d'eau » qui ont marqué le quotidien de centaines de milliers de Guadeloupéens, et nourrit un débat récurrent sur la capacité de l'État et des collectivités locales à garantir un service public essentiel dans les Outre-mer.`),
+    ],
+  },
+  {
+    slug: "outre-mer-logement-social-lbu-credits-geles-2026",
+    title: "Outre-mer : la crise du logement social s'aggrave, des dizaines de millions d'euros de crédits restés en suspens",
+    standfirst:
+      "Un rapport parlementaire chiffre à près de 700 000 le nombre de personnes mal logées dans les Outre-mer. En cause, selon plusieurs élus : des crédits de la ligne budgétaire unique (LBU) votés par le Parlement mais tardant à être débloqués.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-21",
+    reading: 5,
+    tags: ["Outre-mer", "Logement", "Budget"],
+    sources: [
+      { name: "Politis - « En Outre-mer, l'État incapable de répondre à l'urgence de la crise du logement »", url: "https://www.politis.fr/articles/2026/12/en-outre-mer-letat-incapable-de-repondre-a-lurgence-de-la-crise-du-logement/" },
+      { name: "Assemblée nationale - Rapport d'information du Comité d'évaluation et de contrôle des politiques publiques sur le logement social en Outre-mer", url: "https://www.assemblee-nationale.fr/dyn/17/rapports/cec/l17b2909_rapport-information.pdf" },
+      { name: "Assemblée nationale - Question au gouvernement n° 1515 d'Olivier Serva sur les crédits de la LBU", url: "https://questions.assemblee-nationale.fr/q17/17-1515QG.htm" },
+    ],
+    body: [
+      P(`Un article publié en décembre par Politis dresse un constat sévère : au 1er janvier 2026, le parc social des départements et régions d'Outre-mer (DROM) ne comptait que 186 051 logements pour 103 000 nouvelles demandes recensées, soit une hausse de 55 % des besoins depuis 2019 pour un parc qui n'a progressé que de 13,2 % sur la même période.`),
+      P(`Ce déficit s'explique en partie par les difficultés de financement de la ligne budgétaire unique (LBU), principal outil de l'État pour le logement social ultramarin. Un rapport du Comité d'évaluation et de contrôle des politiques publiques de l'Assemblée nationale, porté par les députés Karine Lebon et François Jolivet et remis en juin 2026 après cinq mois de travaux, chiffre à près de 700 000 le nombre de personnes mal logées dans les Outre-mer, soit près de trois habitants sur dix contre 0,6 sur dix dans l'Hexagone.`),
+      P(`Dès mai 2026, le député de Guadeloupe Olivier Serva avait interpellé le gouvernement en séance, affirmant que 109 millions d'euros d'autorisations d'engagement votées par le Parlement n'avaient pas été notifiés aux préfets, l'équivalent selon lui de 5 000 logements sociaux « qui ne verront pas le jour » alors que 104 000 ménages étaient en attente sur l'ensemble des territoires ultramarins.`),
+      P(`Selon Politis, un nouveau blocage est apparu en fin d'année : 107 millions d'euros de crédits de la LBU pourtant inscrits en loi de finances sont restés en suspens, avant que la mobilisation des élus n'obtienne le rétablissement de 70 millions d'euros d'autorisations d'engagement dans le budget rectificatif de fin de gestion 2026 - un geste jugé insuffisant par le mouvement HLM et plusieurs parlementaires, qui réclament une programmation pluriannuelle des crédits et un quota minimal de logements très sociaux dans chaque programme.`),
+    ],
+  },
+  {
+    slug: "martinique-vie-chere-sixieme-bilan-protocole-2026",
+    title: "Martinique : la vie chère recule sur les produits du protocole, mais grimpe ailleurs",
+    standfirst:
+      "Le sixième bilan de la DGCCRF confirme une baisse de plus de 10 % sur les 54 familles de produits couvertes par l'accord contre la vie chère. Les produits restés hors protocole, eux, continuent d'augmenter.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-21",
+    reading: 3,
+    tags: ["Martinique", "Vie chère", "Pouvoir d'achat"],
+    sources: [
+      { name: "RCI Martinique - « Jusqu'à 10,5 % de baisse sur les prix des produits du protocole d'accord contre la vie chère »", url: "https://rci.fm/martinique/infos/Economie/Jusqua-105-de-baisse-sur-les-prix-des-produits-du-protocole-daccord-contre-la-vie" },
+      { name: "RCI Martinique - « Vie chère en Martinique : les produits concernés par le protocole restent moins chers, selon la préfecture »", url: "https://rci.fm/martinique/infos/Economie/Vie-chere-en-Martinique-les-produits-concernes-par-le-protocole-restent-moins-chers" },
+      { name: "Antilla - « Vie chère : les prix du protocole reculent, le reste continue de grimper »", url: "https://antilla-martinique.com/vie-chere-les-prix-du-protocole-reculent-le-reste-continue-de-grimper/" },
+    ],
+    body: [
+      P(`Le sixième bilan du protocole contre la vie chère en Martinique, établi par la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) et rendu public par la préfecture le 14 décembre 2026, confirme un recul des prix sur les produits couverts par l'accord, mais une poursuite de la hausse sur le reste des rayons.`),
+      P(`Sur la période de janvier 2025 à octobre 2026, les 54 familles de produits bénéficiant d'une double exonération de TVA et d'octroi de mer affichent une baisse moyenne de 10,6 % par rapport à leur prix avant la signature du protocole. Les 15 familles supplémentaires dites « État+ », exonérées de la seule TVA, reculent de leur côté de 5,2 %.`),
+      P(`Dans le même temps, les produits qui ne figurent pas dans le protocole ont vu leur prix augmenter de 3,1 %, un écart qui alimente les critiques des associations de consommateurs sur la portée réelle de l'accord. Le bilan relève aussi que, sur certaines références, la part de la marge dans le prix de vente a progressé plutôt que reculé, même si la majorité des produits sous protocole affichent une marge stable ou en baisse.`),
+      P(`Le protocole, signé pour une durée d'observation de 36 mois, doit se poursuivre jusqu'à fin 2027. Pour les ménages martiniquais, confrontés à un niveau de prix alimentaires nettement plus élevé qu'en Hexagone, ce bilan contrasté illustre la difficulté à faire reculer durablement la vie chère sans que les économies obtenues sur un panier limité de produits ne soient compensées ailleurs.`),
+    ],
+  },
+  {
+    slug: "psg-roma-plainte-racisme-saluts-nazis-2026",
+    title: "Ligue des champions : le PSG porte plainte après des saluts nazis et des cris de singe dénoncés au Parc des Princes",
+    standfirst:
+      "Lors du match PSG-Roma du 25 novembre, plusieurs supporters parisiens affirment avoir été témoins de gestes et de cris racistes venus du parcage visiteur. Le club a saisi l'UEFA et porté plainte aux côtés de SOS Racisme et de la Licra.",
+    volet: "sport",
+    kind: "info",
+    author: "La rédaction",
+    role: "Sport",
+    date: "2026-12-21",
+    reading: 3,
+    tags: ["Football", "Racisme", "Ligue des champions"],
+    sources: [
+      { name: "Maxifoot - « PSG : une plainte déposée après les saluts nazis »", url: "https://www.maxifoot.fr/info-468848_261204/football.php" },
+      { name: "Africa Soccer - « PSG seek strong action after supporters report Nazi gestures at Roma match »", url: "https://africasoccer.com/psg-seek-strong-action-after-supporters-report-nazi-gestures-at-roma-match/" },
+      { name: "Archysport - « PSG Investigates Alleged Racist Abuse, Nazi Salutes by Roma Fans After 2-2 Champions League Draw »", url: "https://www.archysport.com/2026/11/psg-investigates-alleged-racist-abuse-nazi-salutes-by-roma-fans-after-2-2-champions-league-draw/" },
+    ],
+    body: [
+      P(`Lors du match nul 2-2 face à l'AS Roma en Ligue des champions, le 25 novembre 2026 au Parc des Princes, plusieurs supporters du Paris Saint-Germain installés en tribune Boulogne affirment avoir entendu des cris de singe et vu des gestes assimilés à des saluts nazis provenant du parcage des supporters romains.`),
+      P(`Le club parisien a ouvert une enquête interne et transmis à l'UEFA les témoignages recueillis auprès de ses abonnés. Selon des informations de L'Équipe relayées début décembre, le PSG a décidé de porter plainte contre X, aux côtés de SOS Racisme et de la Licra, pour que les responsables présumés puissent être identifiés et poursuivis.`),
+      P(`Le repérage des auteurs présumés s'est heurté à la brièveté des gestes filmés, qui a nécessité une analyse détaillée des images de vidéosurveillance avant qu'un rapprochement puisse être fait avec plusieurs supporters du parcage visiteur. Aucune sanction de l'UEFA n'avait été annoncée à ce stade contre le club romain.`),
+      P(`Cet épisode s'ajoute à une série d'incidents racistes qui ont émaillé la saison européenne de football, à Paris comme ailleurs, relançant le débat sur l'efficacité des dispositifs de signalement et de sanction dans les stades, alors que les instances du football rappellent régulièrement leur tolérance zéro sans parvenir à enrayer ces incidents.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
