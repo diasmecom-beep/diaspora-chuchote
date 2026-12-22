@@ -6,6 +6,79 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "senegal-journee-diaspora-2026-transferts-investissement",
+    title: "Sénégal : à Diamniadio, Diomaye Faye presse la diaspora de transformer ses transferts en investissement",
+    standfirst:
+      "Près de 2 500 milliards de FCFA ont été envoyés par la diaspora sénégalaise en 2025. Pour la deuxième Journée nationale de la diaspora, le président a appelé à flécher davantage cette manne vers l'entreprise et l'emploi, plutôt que la seule consommation.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-22",
+    reading: 4,
+    tags: ["Sénégal", "Diaspora", "Transferts d'argent", "Investissement"],
+    sources: [
+      { name: "Le Soleil - « Le président de la République plaide pour la valorisation de l'expertise des Sénégalais de la diaspora »", url: "https://lesoleil.sn/actualites/le-president-de-la-republique-plaide-pour-la-valorisation-de-lexpertise-des-senegalais-de-la-diaspora/" },
+      { name: "Dakar92 - « Le président de la République appelle à valoriser l'expertise des Sénégalais de la diaspora »", url: "https://dakar92.com/le-president-de-la-republique-appelle-a-valoriser-lexpertise-des-senegalais-de-la-diaspora/" },
+      { name: "Seneweb - « Journée nationale de la Diaspora sénégalaise : le Programme spécial entre premières avancées et engagements à concrétiser »", url: "https://www.seneweb.com/fr/news/Societe/journee-nationale-de-la-diaspora-senegalaise-le-programme-special-entre-premieres-avancees-et-engagements-a-concretiser_n_999006028.html" },
+      { name: "SENTV - « Journée nationale de la diaspora : Diomaye Faye mise sur les transferts de fonds pour accélérer le développement du Sénégal »", url: "https://www.sentv.info/journee-nationale-de-la-diaspora-diomaye-faye-mise-sur-les-transferts-de-fonds-pour-accelerer-le-developpement-du-senegal/" },
+    ],
+    body: [
+      P(`La deuxième Journée nationale de la diaspora sénégalaise s'est tenue le 17 décembre au Centre international de conférences Abdou Diouf (CICAD) de Diamniadio, sous le thème « Mobiliser le capital de la diaspora au service de la transformation nationale ». Devant des représentants des Sénégalais de l'étranger, le président Bassirou Diomaye Faye a rappelé que les transferts de fonds de la diaspora ont atteint près de 2 500 milliards de FCFA en 2025, et appelé à réorienter une part croissante de cette épargne vers l'investissement productif - entreprises, infrastructures, création d'emplois - plutôt que vers la seule consommation courante des ménages.`),
+      P(`Qualifiant la diaspora de « quinzième région » du Sénégal, le chef de l'État l'a présentée comme un levier économique, scientifique et entrepreneurial à part entière. Il a aussi cité plusieurs chantiers administratifs censés faciliter la vie des Sénégalais de l'étranger : réforme de la carte consulaire, modernisation de l'état civil, déploiement du projet « e-consulat », et un niveau de production de passeports présenté comme record en 2026.`),
+      P(`Le président a annoncé que cette journée deviendra un rendez-vous annuel, destiné à faire le bilan des engagements pris par l'État et à suivre les recommandations formulées par la diaspora. Plusieurs médias sénégalais ont toutefois relevé un décalage persistant entre les annonces et leur mise en œuvre concrète, notamment sur le « Programme spécial » dédié à la diaspora, présenté comme encore à ses « premières avancées ».`),
+      P(`Le sujet dépasse le seul Sénégal : plusieurs gouvernements ouest-africains, dont la Côte d'Ivoire, cherchent eux aussi à transformer une partie des transferts de leur diaspora - aujourd'hui majoritairement absorbés par la consommation des familles - en instruments d'investissement de long terme, à travers des emprunts obligataires ou des fonds dédiés.`),
+    ],
+  },
+  {
+    slug: "reparations-esclavage-assemblee-nationale-outre-mer-haiti",
+    title: "Réparations de l'esclavage : l'Assemblée nationale ouvre la voie à deux comités d'experts, Outre-mer et Haïti",
+    standfirst:
+      "Adoptée début décembre, une proposition de loi crée deux instances chargées d'évaluer les réparations dues aux Outre-mer et à Haïti. Une interview de la philosophe Magali Bessone, publiée le 18 décembre, relance le débat : « les réparations ne sont pas une question de mémoire, mais de justice ».",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-22",
+    reading: 5,
+    tags: ["Réparations", "Esclavage", "Outre-mer", "Haïti", "Mémoire"],
+    sources: [
+      { name: "Politis - « Outre-mer et passé colonial : \"Les réparations ne sont pas une question de mémoire, mais de justice\" »", url: "https://www.politis.fr/articles/2026/12/entretien-magali-bessone-outre-mer-et-passe-colonial-les-reparations-ne-sont-pas-une-question-de-memoire-mais-de-justice/" },
+      { name: "LCP - « Esclavage et traite négrière : les députés font un premier pas vers des réparations financières »", url: "https://lcp.fr/actualites/esclavage-et-traite-negriere-les-deputes-font-un-premier-pas-vers-des-reparations" },
+      { name: "Afrique-sur7 - « Diaspora en France » (réparations esclavage, Assemblée nationale, Afrique, Haïti)", url: "https://www.afrique-sur7.fr/reparations-esclavage-assemblee-nationale-afrique-haiti" },
+    ],
+    body: [
+      P(`L'Assemblée nationale a examiné le 3 décembre une proposition de loi relative aux réparations de l'esclavage et de la traite négrière, selon LCP. Le texte prévoit la création de deux comités d'experts chargés d'évaluer les formes possibles de réparation : l'un tourné vers les Outre-mer, l'autre vers Haïti, dont l'indépendance avait été conditionnée en 1825 au versement d'une dette à l'ancienne puissance coloniale française. Un rapport public est attendu dans les dix-huit mois suivant la promulgation. Selon Afrique-sur7, le texte a été adopté par 134 voix contre 49 abstentions - un décompte que nous n'avons pu confirmer qu'auprès de cette seule source à ce stade.`),
+      P(`Lors des débats, la ministre déléguée chargée des Outre-mer, Naïma Moutchou, a défendu un texte relevant selon elle d'un « débat de nation » plutôt que d'une simple question juridique, tandis que des élus de droite et d'extrême droite ont dénoncé le risque d'une « guerre mémorielle ». Le rapporteur du texte, le député Steevy Gustave, en a pour sa part défendu la portée symbolique et concrète.`),
+      P(`Le débat a trouvé un prolongement le 18 décembre dans un entretien accordé par la philosophe Magali Bessone, membre du conseil scientifique de la Fondation pour la mémoire de l'esclavage, au magazine Politis. Elle y soutient que la question des réparations « n'est pas une question de mémoire, mais de justice », et appelle la France à traiter les inégalités socio-économiques héritées de la période coloniale dans les territoires d'Outre-mer comme un enjeu de politique publique à part entière, et non comme un simple geste commémoratif.`),
+      P(`Le dossier s'inscrit dans un mouvement plus large : le 25 mars 2026, à l'initiative du Ghana, 123 États avaient voté à l'Assemblée générale de l'ONU une résolution sur la traite et l'esclavage racialisé, résolution dont la France se serait abstenue selon Afrique-sur7. Le texte voté à l'Assemblée nationale doit encore poursuivre son parcours parlementaire ; son examen au Sénat n'était pas encore fixé à la date de publication de cet article.`),
+    ],
+  },
+  {
+    slug: "chlordecone-travailleurs-agricoles-prescription-31-decembre-2026",
+    title: "Chlordécone : dernière ligne droite pour les ouvriers agricoles des bananeraies avant la prescription du 31 décembre",
+    standfirst:
+      "Les ouvriers ayant travaillé en bananeraie en Guadeloupe ou en Martinique entre 1970 et 1992 ont jusqu'au 31 décembre pour faire valoir leur préjudice d'anxiété lié au chlordécone, sous peine de prescription.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-22",
+    reading: 4,
+    tags: ["Chlordécone", "Antilles", "Santé", "Justice"],
+    sources: [
+      { name: "Outre-mer La 1ère - « Chlordécone : une action collective pour l'indemnisation des travailleurs agricoles, avant la prescription »", url: "https://la1ere.franceinfo.fr/guadeloupe/chlordecone-une-action-collective-pour-l-indemnisation-des-travailleurs-agricoles-avant-la-prescription-1750752.html" },
+      { name: "RCI - « La plateforme \"Action-Chlordécone\" pour être indemnisé au titre du préjudice d'anxiété »", url: "https://rci.fm/guadeloupe/infos/Environnement/La-plateforme-Action-Chlordecone-pour-etre-indemnise-au-titre-du-prejudice" },
+      { name: "Outre-mer La 1ère - « Scandale du chlordécone : après la confirmation du non-lieu, le collectif \"Lyannaj pou Dépolyé Matinik\" poursuit son combat devant la Cour de cassation »", url: "https://la1ere.franceinfo.fr/martinique/scandale-du-chlordecone-apres-la-confirmation-du-non-lieu-le-collectif-lyannaj-pou-depolye-matinik-poursuit-son-combat-devant-la-cour-de-cassation-1755612.html" },
+    ],
+    body: [
+      P(`Le délai de prescription pour obtenir réparation du « préjudice d'anxiété » lié à l'exposition au chlordécone expire le 31 décembre, selon Outre-mer La 1ère. Une action collective, portée par les cabinets d'avocats Quetzal (Guadeloupe) et Phusis (Paris) via la plateforme « Action-Chlordécone », s'adresse aux ouvriers ayant travaillé dans une bananeraie en Guadeloupe ou en Martinique entre 1970 et 1992, période durant laquelle ce pesticide a été massivement utilisé malgré sa toxicité connue.`),
+      P(`Les demandes indemnitaires préalables correspondantes doivent être adressées au ministère de l'Agriculture entre septembre et décembre 2026, avant que l'échéance légale ne ferme la possibilité de les faire valoir. Les avocats à l'origine de la démarche avaient appelé les personnes concernées à s'inscrire au plus tard fin novembre pour pouvoir être intégrées à temps à l'action collective, un calendrier déjà écoulé à la date de cet article - ce qui laisse de facto une fenêtre très resserrée aux retardataires pour agir avant le 31 décembre, en priorité auprès des cabinets concernés ou de leur caisse de sécurité sociale.`),
+      P(`Le chlordécone, répandu dans les bananeraies antillaises jusqu'en 1993, a durablement contaminé les sols, l'eau et une partie de la chaîne alimentaire en Guadeloupe et en Martinique, et demeure associé par plusieurs études à un risque accru de cancer de la prostate. Une loi du 12 juin 2026 a reconnu la responsabilité de l'État dans ce scandale sanitaire, sans toutefois ouvrir à elle seule un droit à indemnisation généralisé : le gouvernement doit encore remettre au Parlement, d'ici juin 2027, un rapport sur l'éventuelle extension du fonds d'indemnisation des victimes de pesticides à l'ensemble des personnes atteintes d'une maladie liée au chlordécone.`),
+      P(`Sur le volet judiciaire, le collectif martiniquais « Lyannaj pou Dépolyé Matinik » a annoncé se pourvoir en cassation après la confirmation d'un non-lieu dans le volet pénal de l'affaire, estimant que les juges n'ont pas correctement appliqué les règles de prescription. Pour les familles concernées, ces procédures restent le principal espoir de voir reconnue, des décennies plus tard, une contamination dont les effets sanitaires continuent de se faire sentir.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
