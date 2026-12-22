@@ -6,6 +6,77 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "prix-cinq-continents-2027-yanick-lahens-haiti",
+    title: "Prix des cinq continents : l'écrivaine haïtienne Yanick Lahens finaliste de la Francophonie 2027",
+    standfirst:
+      "L'Organisation internationale de la Francophonie a dévoilé le 11 décembre ses dix finalistes, retenus parmi 207 ouvrages venus de 21 pays. L'autrice haïtienne y figure aux côtés d'une jeune romancière marocaine et de deux auteures libanaises.",
+    volet: "culture",
+    kind: "info",
+    author: "La rédaction",
+    role: "Culture",
+    date: "2026-12-22",
+    reading: 4,
+    tags: ["Francophonie", "Littérature", "Haïti"],
+    sources: [
+      { name: "Financial Afrik - « Dix finalistes en lice pour le Prix des cinq continents de la Francophonie 2027 »", url: "https://www.financialafrik.com/2026/12/11/dix-finalistes-en-lice-pour-le-prix-des-cinq-continents-de-la-francophonie-2027/" },
+      { name: "Le Nouvelliste - « Yanick Lahens parmi les dix finalistes du Prix des cinq continents de la Francophonie 2027 »", url: "https://lenouvelliste.com/article/274943/yanick-lahens-parmi-les-dix-finalistes-du-prix-des-cinq-continents-de-la-francophonie-2027" },
+      { name: "ActuaLitté - « 10 livres finalistes pour le Prix des cinq continents de la Francophonie 2027 »", url: "https://actualitte.com/article/135837/prix-litteraires/10-livres-finalistes-pour-le-prix-des-cinq-continents-de-la-francophonie-2027" },
+    ],
+    body: [
+      P(`Le 11 décembre 2026, l'Organisation internationale de la Francophonie (OIF) a dévoilé la liste des dix finalistes du Prix des cinq continents 2027, l'une des plus anciennes distinctions littéraires de l'espace francophone. La sélection a été arrêtée par six comités de lecture parmi 207 ouvrages soumis par 148 maisons d'édition implantées dans 21 pays. Elle compte sept autrices et six premiers romans.`),
+      P(`Parmi les dix noms retenus figure l'écrivaine haïtienne Yanick Lahens, nommée pour « Passagères de nuit » (Sabine Wespieser éditeur) - la même maison qui avait publié « Bain de lune », roman qui lui avait valu le prix Femina en 2014. Sa présence dans cette liste confirme la place que continue d'occuper la littérature haïtienne sur la scène francophone, alors que le pays traverse une crise sécuritaire et politique prolongée.`),
+      P(`La sélection fait aussi la part belle à une nouvelle génération : la Marocaine Soundouss Chraïbi, diplômée de la Sorbonne et de Sciences Po, concourt avec son premier roman « Le soleil se lève deux fois » (Gallimard), tandis que les Libanaises Gracia Bejjani (« Sobhiyé - Corps de femmes ») et Manal Salamé (« Habibi Beyrouth ») complètent un palmarès marqué par la diversité des diasporas francophones.`),
+      P(`Le jury international doit se réunir fin février 2027 pour désigner le ou la lauréate, dont le nom sera annoncé en mars, à l'approche de la Journée internationale de la Francophonie du 20 mars. Le prix, doté de 15 000 euros pour le lauréat et de 5 000 euros pour la mention spéciale, reste l'une des rares vitrines internationales pour des littératures publiées en dehors des grands circuits parisiens.`),
+    ],
+  },
+  {
+    slug: "guinee-bissau-transition-militaire-prolongee-2028-cedeao",
+    title: "Guinée-Bissau : la junte prolonge sa transition jusqu'en 2028, la CEDEAO hausse le ton",
+    standfirst:
+      "Un an après le coup d'État de novembre 2025, les militaires au pouvoir à Bissau ont reporté de deux ans la présidentielle qu'ils avaient eux-mêmes fixée au 6 décembre 2026. L'organisation ouest-africaine réclame un calendrier plus court.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-22",
+    reading: 4,
+    tags: ["Guinée-Bissau", "CEDEAO", "Transition politique"],
+    sources: [
+      { name: "Al Jazeera - « Guinea-Bissau military leaders delay presidential election until 2028 »", url: "https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years" },
+      { name: "Africanews - « Guinea-Bissau's military government defends postponement of elections »", url: "https://www.africanews.com/2026/11/27/guinea-bissaus-military-government-defends-postponement-of-elections/" },
+      { name: "allAfrica - « Afrique de l'Ouest : Guinée Bissau - La CEDEAO exige la poursuite du processus électoral »", url: "https://fr.allafrica.com/stories/202511280302.html" },
+    ],
+    body: [
+      P(`Fin novembre 2026, le gouvernement militaire de Guinée-Bissau a annoncé le report à 2028 de la présidentielle et des législatives qu'il avait lui-même fixées au 6 décembre 2026. La décision, prise un an presque jour pour jour après le coup d'État du 26 novembre 2025 survenu à la veille de la proclamation des résultats de la présidentielle précédente, prolonge d'autant la durée de la transition dirigée par le général Horta N'Tam.`),
+      P(`Les autorités de transition ont défendu ce report en invoquant des raisons d'organisation et de sécurité, sans donner de calendrier alternatif précis avant l'échéance de 2028.`),
+      P(`La Communauté économique des États de l'Afrique de l'Ouest (CEDEAO) a réagi en exprimant sa préoccupation face à ce qu'elle qualifie de décision unilatérale, et en rappelant sa position constante en faveur d'une transition courte, limitée dans le temps et inclusive. L'organisation s'est dite prête à travailler avec Bissau pour raccourcir ce calendrier ; le Sénégal, qui assure sa présidence tournante, a été chargé d'un rôle de médiation.`),
+      P(`Le dossier bissau-guinéen s'ajoute à une série de transitions militaires prolongées au Mali, au Burkina Faso et au Niger, qui alimentent les craintes d'un recul démocratique durable en Afrique de l'Ouest - une évolution suivie de près par les diasporas originaires de la région, engagées de longue date dans la vie politique et associative de leurs pays d'origine.`),
+    ],
+  },
+  {
+    slug: "zlecaf-forum-affaires-fes-decembre-2026",
+    title: "ZLECAf : le Maroc confirme la 3e édition de son Forum d'affaires à Fès en décembre",
+    standfirst:
+      "Après Casablanca en 2024 et Marrakech en 2025, le royaume accueille pour la troisième fois un grand rendez-vous consacré à la Zone de libre-échange continentale africaine, avec l'inclusion des jeunes, des femmes et des PME au menu.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-22",
+    reading: 3,
+    tags: ["ZLECAf", "Maroc", "Commerce intra-africain"],
+    sources: [
+      { name: "H24 Info - « ZLECAf : le Maroc plaide à Abuja pour une accélération du commerce intra-africain »", url: "https://h24info.ma/economie/zlecaf-le-maroc-plaide-a-abuja-pour-une-acceleration-du-commerce-intra-africain/" },
+      { name: "LesEco.ma - « ZLECAF : le Maroc pousse pour une intégration commerciale plus opérationnelle »", url: "https://leseco.ma/maroc/zlecaf-le-maroc-pousse-pour-une-integration-commerciale-plus-operationnelle.html" },
+      { name: "Le360 - « Le Maroc catalyseur de la ZLECAF »", url: "https://fr.le360.ma/economie/le-maroc-catalyseur-de-la-zlecaf_MLXRBVYJUFEVFOQBD6ONEZFZ44/" },
+    ],
+    body: [
+      P(`En marge d'une réunion de la Zone de libre-échange continentale africaine (ZLECAf) tenue à Abuja, le secrétariat d'État marocain chargé du Commerce extérieur a confirmé la tenue, en décembre 2026 à Fès, de la troisième édition du Forum d'affaires de la ZLECAf. Le secrétaire général de la ZLECAf, Wamkele Mene, a lui-même appuyé la préparation de cet événement.`),
+      P(`Cette troisième édition fait suite à un premier rendez-vous organisé à Casablanca en novembre 2024, puis à une deuxième édition tenue à Marrakech les 11 et 12 décembre 2025, consacrée à la mise en œuvre effective de l'accord continental et à l'objectif, porté par le secrétariat de la ZLECAf, de tripler les échanges interafricains d'ici 2045.`),
+      P(`Pour l'édition de Fès, les priorités annoncées portent sur l'inclusion économique des jeunes et des femmes ainsi que sur l'accompagnement des petites et moyennes entreprises - des thèmes qui recoupent les préoccupations exprimées depuis plusieurs années par les réseaux d'entrepreneurs de la diaspora africaine en Europe et en Amérique du Nord, déjà mobilisés sur les sujets d'investissement et de transferts de fonds vers le continent.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
