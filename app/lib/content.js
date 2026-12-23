@@ -6,6 +6,103 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "villepin-secretariat-outre-mer-elysee-2026",
+    title: "Présidentielle 2027 : Dominique de Villepin propose un secrétariat général aux Outre-mer à l'Élysée",
+    standfirst:
+      "En déplacement en Martinique les 18 et 19 décembre, le candidat a détaillé son projet pour les territoires ultramarins : rattacher leur politique au domaine réservé du président et créer un « conseil des Outre-mer ». Sécurité, vie chère et chlordécone dominaient les échanges avec les élus locaux.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-23",
+    reading: 4,
+    tags: ["Outre-mer", "Présidentielle 2027", "Martinique"],
+    sources: [
+      { name: "Outremers360 - « Présidentielle 2027 : en Martinique, Dominique de Villepin esquisse son programme pour l'Outre-mer »", url: "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-martinique-dominique-de-villepin-esquisse-son-programme-pour-loutre-mer" },
+      { name: "Outremers360 - « Présidentielle 2027 : Dominique de Villepin attendu en Martinique les 18 et 19 décembre »", url: "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-dominique-de-villepin-attendu-en-martinique-les-18-et-19-decembre" },
+      { name: "Outremers360 - « Présidentielle 2027 : l'ancienne ministre Brigitte Girardin rejoint la campagne de Dominique de Villepin »", url: "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-lancienne-ministre-brigitte-girardin-rejoint-la-campagne-de-dominique-de-villepin" },
+    ],
+    body: [
+      P(`Candidat à l'élection présidentielle de 2027, Dominique de Villepin a passé deux jours en Martinique, les 18 et 19 décembre, pour y esquisser son « ambition pour les outre-mer ». Il y a rencontré plusieurs élus locaux, dont le président de la Collectivité territoriale de Martinique, Serge Letchimy, et s'est rendu à l'Institut caribéen d'imagerie nucléaire.`),
+      P(`Au cœur de sa proposition : la création, à l'Élysée, d'un secrétariat général aux Outre-mer doté d'un pouvoir d'arbitrage sur l'ensemble des dossiers ultramarins, épaulé par un « conseil des Outre-mer ». L'ancien Premier ministre veut que cette politique relève directement du président de la République et intègre son domaine réservé, au nom de la « continuité » et de l'« unité nationale ». Il défend par ailleurs une loi de programmation sur quinze ans pour les territoires d'Outre-mer.`),
+      P(`Lors de son déplacement, Dominique de Villepin a évoqué les sujets qui dominent l'actualité martiniquaise - sécurité, narcotrafic, vie chère, sargasses et chlordécone - et dénoncé, dans un entretien à France Info, « un deux poids, deux mesures entre l'Hexagone et les Outre-mer ». Il avait détaillé ses propositions quelques jours plus tôt dans l'émission « Face aux Outre-mer » de La 1ère.`),
+      P(`Sa candidature a par ailleurs été rejointe par l'ancienne ministre de l'Outre-mer Brigitte Girardin, un ralliement qui confirme la place que le candidat entend donner à ces territoires - et à leurs diasporas en Hexagone - dans sa campagne.`),
+    ],
+  },
+  {
+    slug: "frais-inscription-etudiants-non-europeens-plafond-2027",
+    title: "Frais d'inscription à l'université : le plafond d'exonération pour les étudiants non-européens va se resserrer en 2027-2028",
+    standfirst:
+      "Le décret instaurant des droits différenciés pour les étudiants extra-communautaires fixe un plafond d'exonération de 30 % pour cette année universitaire, qui tombera à 25 % l'an prochain. Une réforme qui touche en premier lieu les étudiants africains, majoritaires parmi les effectifs étrangers.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-23",
+    reading: 4,
+    tags: ["Études", "France", "Étudiants africains"],
+    sources: [
+      { name: "Service-public.fr - « Frais d'inscription »", url: "https://www.service-public.gouv.fr/particuliers/actualites/A18927" },
+      { name: "Ministère de l'Enseignement supérieur - FAQ « Droits d'inscription différenciés pour les étudiants extra-communautaires »", url: "https://www.enseignementsup-recherche.gouv.fr/fr/faq-droits-d-inscription-differencies-pour-les-etudiants-extra-communautaires-103043" },
+      { name: "Fondation Jean-Jaurès - « Choose France, vraiment ? L'Afrique face à la hausse des frais universitaires »", url: "https://www.jean-jaures.org/publication/choose-france-vraiment-lafrique-face-a-la-hausse-des-frais-universitaires/" },
+      { name: "Connection Ivoirienne - « France : les frais d'inscription explosent pour les étudiants non-européens, les Africains particulièrement touchés »", url: "https://connectionivoirienne.net/2026/09/14/france-les-frais-dinscription-explosent-pour-les-etudiants-non-europeens-les-africains-particulierement-touches/" },
+    ],
+    body: [
+      P(`Un décret du 19 mai 2026 a fixé le calendrier des droits d'inscription « différenciés » applicables aux étudiants étrangers non ressortissants de l'Union européenne, de l'Espace économique européen ou de la Suisse. Chaque université peut exonérer, de sa propre initiative, une partie de ces étudiants - mais ce plafond d'exonération se resserre d'année en année : il est fixé à 30 % pour l'année universitaire 2026-2027, avant de tomber à 25 % en 2027-2028, puis à 20 % les années suivantes.`),
+      P(`Ces droits différenciés, bien supérieurs aux frais nationaux d'inscription (de l'ordre de quelques centaines d'euros), s'élèvent à plusieurs milliers d'euros par an en licence comme en master, selon les établissements. Les étudiants ayant obtenu une exonération pour 2026-2027 avant l'entrée en vigueur du décret, le 21 mai 2026, en conservent le bénéfice ; les boursiers de programmes comme Eiffel restent, eux, exonérés automatiquement.`),
+      P(`Selon une étude de la Fondation Jean-Jaurès, cette hausse touche en premier lieu les étudiants originaires du Maghreb et d'Afrique subsaharienne, qui représentaient en 2024 un peu moins de la moitié des effectifs étrangers accueillis en France ; six des dix principaux pays d'origine des étudiants étrangers en France sont africains.`),
+      P(`Pour les familles qui financent ces études depuis l'Afrique ou depuis la diaspora, la mesure change la donne : le resserrement progressif du plafond d'exonération laisse craindre, d'une rentrée à l'autre, une sélection de plus en plus marquée par les moyens financiers plutôt que par le seul mérite académique.`),
+    ],
+  },
+  {
+    slug: "academie-africaine-sciences-95-fellows-diaspora-2026",
+    title: "L'Académie africaine des sciences élargit son cercle de 95 nouveaux membres, diaspora comprise",
+    standfirst:
+      "Parmi les lauréats annoncés à la mi-décembre figurent des chercheurs installés au Canada, aux États-Unis et en Europe, aux côtés de scientifiques basés en Afrique. Le Sénégal et le Bénin comptent chacun plusieurs élus.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-23",
+    reading: 3,
+    tags: ["Sciences", "Distinction", "Diaspora"],
+    sources: [
+      { name: "Le Soleil / allAfrica - « Académie africaine des sciences : 95 nouveaux membres dont 3 Sénégalais »", url: "https://fr.allafrica.com/stories/202612180248.html" },
+      { name: "Le Soleil - « Académie africaine des sciences, 95 nouveaux membres dont 3 Sénégalais »", url: "https://lesoleil.sn/actualites/sciences/academie-africaine-des-sciences-95-nouveaux-membres-dont-3-senegalais/" },
+      { name: "Bénin Web TV - « Bénin : six scientifiques élus à l'Académie africaine des sciences »", url: "https://beninwebtv.bj/benin-six-scientifiques-elus-academie-africaine-sciences-2026/" },
+    ],
+    body: [
+      P(`L'Académie africaine des sciences (AAS) a dévoilé, à la mi-décembre, une nouvelle promotion de 95 membres - 82 « Fellows » et 13 « Associate Fellows ». L'institution continentale, qui distingue chaque année des chercheurs pour leur contribution aux savoirs scientifiques, a cette fois élu plusieurs figures de la diaspora aux côtés de scientifiques basés en Afrique.`),
+      P(`Le Sénégal compte trois élus : le professeur Diaga Diouf, spécialiste des biosciences à l'université Cheikh-Anta-Diop de Dakar, ainsi qu'Amy Bèye et Ibrahima Fall, tous deux liés à l'Institut Pasteur de Dakar - la première étant par ailleurs rattachée à la Yale School of Public Health, aux États-Unis.`),
+      P(`Le Bénin voit six de ses scientifiques distingués, issus de trois universités publiques du pays et de la diaspora. Parmi eux, Roch Glitho, chercheur béninois installé à l'université Concordia, au Canada, illustre cette dimension diasporique de la nouvelle promotion.`),
+      P(`Au-delà du symbole, cette élection rappelle le rôle que jouent les chercheurs de la diaspora dans les réseaux scientifiques africains - une passerelle que plusieurs académies et bailleurs cherchent aujourd'hui à structurer davantage, entre collaborations de recherche et transferts de compétences.`),
+    ],
+  },
+  {
+    slug: "africatech-prize-challenge-app-afrique-2026",
+    title: "RFI, France 24 et VivaTech lancent l'AfricaTech Prize pour succéder au Challenge App Afrique",
+    standfirst:
+      "Après dix éditions, 7 000 candidatures et dix lauréats, le concours historique de RFI et France 24 change de nom et de format. Les candidatures pour la première édition de l'AfricaTech Prize sont ouvertes depuis le 2 décembre.",
+    volet: "innovation",
+    kind: "info",
+    author: "La rédaction",
+    role: "Innovation",
+    date: "2026-12-23",
+    reading: 3,
+    tags: ["Startups", "Innovation", "Afrique"],
+    sources: [
+      { name: "allAfrica - « Le Challenge App Afrique évolue - Une nouvelle ère pour l'innovation africaine avec l'AfricaTech Prize »", url: "https://fr.allafrica.com/stories/202612090201.html" },
+      { name: "WeAreTech Africa - « VivaTech ouvre les candidatures pour l'AfricaTech Award 2026 à Paris »", url: "https://www.wearetech.africa/fr/fils/breves/breves-une/vivatech-ouvre-les-candidatures-pour-l-africatech-award-2026-a-paris" },
+      { name: "Afri-Carrières - « AfricaTech Prize pour startups »", url: "https://afri-carrieres.com/en/opportunites/africatech-prize-for-startups/" },
+    ],
+    body: [
+      P(`RFI et France 24 se sont associées à VivaTech pour lancer l'AfricaTech Prize, qui prend la suite du Challenge App Afrique après dix ans d'existence, 7 000 candidatures reçues et dix lauréats distingués. Le nouveau prix récompense des startups africaines développant des solutions technologiques face à des défis économiques, sociaux ou environnementaux majeurs, tous secteurs confondus.`),
+      P(`Peuvent candidater les startups fondées à partir de 2017, dont le siège se trouve en Afrique, qui comptent moins de cent salariés et ont déjà levé plus de 100 000 dollars. Selon le calendrier publié par la plateforme de candidature, les dossiers peuvent être déposés depuis le 2 décembre et jusqu'au 10 février 2027 ; les trente projets présélectionnés seraient annoncés le 18 mars, avant la désignation du lauréat le 18 juin 2027, lors d'une cérémonie à VivaTech, à Paris.`),
+      P(`Le Challenge App Afrique, qu'il remplace, avait pour thème cette année « un monde plus propre » ; ses candidatures s'étaient closes fin février 2026, pour un prix de 5 000 euros remis au lauréat. L'AfricaTech Prize affiche des ambitions plus larges, avec une sélection fondée sur cinq critères dont l'innovation et l'impact du projet.`),
+      P(`Pour l'écosystème des startups africaines, souvent financées en partie par de premiers tickets venus de la diaspora, ce changement de format - porté par deux médias francophones de référence sur le continent - est aussi un test de visibilité : reste à savoir si l'AfricaTech Prize attirera un vivier de candidatures aussi large que son prédécesseur.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
