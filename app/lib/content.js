@@ -6,6 +6,78 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "senegal-journee-diaspora-investissement-2026",
+    title: "Sénégal : la 2e Journée nationale de la diaspora veut transformer les transferts en investissements",
+    standfirst:
+      "Réunie le 17 décembre à Diamniadio, la diaspora sénégalaise a de nouveau porté ses transferts - plus de 2 200 milliards de FCFA par an - vers les investissements productifs. Elle réclame en retour des garanties juridiques plus solides.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-23",
+    reading: 3,
+    tags: ["Sénégal", "Diaspora", "Investissement"],
+    sources: [
+      { name: "allAfrica - « La diaspora est une extension dynamique de la Nation sénégalaise à travers le monde (Bassirou Diomaye Faye) »", url: "https://fr.allafrica.com/stories/202612180187.html" },
+      { name: "allAfrica - « Les Sénégalais vivant à l'étranger tiennent à être reconnus comme des acteurs majeurs du développement du pays »", url: "https://fr.allafrica.com/stories/202612180197.html" },
+      { name: "allAfrica - « Les transferts d'argent de la diaspora s'élèvent à 2 211 milliards de FCFA en 2024 »", url: "https://fr.allafrica.com/stories/202512170478.html" },
+      { name: "Le Soleil - « Le président de la République plaide pour la valorisation de l'expertise des Sénégalais de la diaspora »", url: "https://lesoleil.sn/actualites/le-president-de-la-republique-plaide-pour-la-valorisation-de-lexpertise-des-senegalais-de-la-diaspora/" },
+    ],
+    body: [
+      P(`Le président Bassirou Diomaye Faye a présidé le 17 décembre à Diamniadio, près de Dakar, la deuxième édition de la Journée nationale de la diaspora, placée sous le thème de la mobilisation du capital de la diaspora au service de la transformation nationale. Il a demandé au gouvernement de bâtir des outils permettant de transformer une partie des transferts d'argent en investissements productifs, plutôt qu'en seule consommation courante.`),
+      P(`Le chef de l'État a mis en avant deux conditions à la confiance des investisseurs de la diaspora : la transparence des procédures et la sécurité juridique. Plusieurs chantiers ont été annoncés ou rappelés à cette occasion, dont la réforme de la carte consulaire, la modernisation de la délivrance des documents administratifs, l'assurance « Sutura Diaspora » destinée aux familles endeuillées à l'étranger, et un accompagnement pour les Sénégalais qui choisissent de rentrer définitivement au pays.`),
+      P(`Les montants en jeu restent considérables : selon les chiffres cités dans la presse sénégalaise, les transferts de la diaspora ont atteint 2 211 milliards de FCFA en 2024, une partie significative du PIB du pays. Mais la majorité de ces envois reste aujourd'hui absorbée par les dépenses du quotidien des familles plutôt que par l'investissement.`),
+      P(`De leur côté, les représentants de la diaspora présents à Diamniadio ont rappelé qu'ils entendaient être reconnus comme des acteurs du développement à part entière, et non comme un simple guichet de financement : ils réclament des garanties de sécurité plus concrètes avant de s'engager davantage dans des projets productifs au Sénégal.`),
+    ],
+  },
+  {
+    slug: "guinee-forum-national-diaspora-simandou-2040",
+    title: "Guinée : le premier forum national de la diaspora s'ouvre sur fond de Simandou 2040",
+    standfirst:
+      "Organisé du 16 au 18 décembre à Conakry, ce forum inédit veut faire de la diaspora guinéenne un levier de financement et de transfert de compétences pour le programme de développement Simandou 2040.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-23",
+    reading: 3,
+    tags: ["Guinée", "Diaspora", "Simandou 2040"],
+    sources: [
+      { name: "APA News - « La Guinée veut mobiliser sa diaspora pour financer le développement »", url: "https://fr.apanews.net/business/la-guinee-veut-mobiliser-sa-diaspora-pour-financer-le-developpement/" },
+      { name: "Le360 Afrique - « Forum de la diaspora : les Guinéens du Maroc veulent mettre leur expertise au service du pays »", url: "https://afrique.le360.ma/societe/forum-de-la-diaspora-les-guineens-du-maroc-veulent-mettre-leur-expertise-au-service-du-pays_6X7FSPP3YNA6LMQIQLGMEGL4GI/" },
+    ],
+    body: [
+      P(`La Guinée a organisé du 16 au 18 décembre, au Palais du Peuple à Conakry, son premier Forum national de la diaspora, placé sous le thème « une diaspora au service du développement de la République de Guinée ». La cérémonie d'ouverture a été présidée par le Premier ministre Amadou Oury Bah, à l'initiative du ministère des Affaires étrangères et de l'Intégration africaine.`),
+      P(`L'objectif affiché est de mobiliser les Guinéens établis à l'étranger autour de trois leviers : le financement, le transfert de compétences et les partenariats économiques, en lien avec Simandou 2040, le programme gouvernemental censé organiser les retombées du mégaprojet minier de Simandou sur quinze ans. Les autorités guinéennes présentent cette rencontre comme la première d'un rendez-vous appelé à devenir annuel.`),
+      P(`Une délégation de Guinéens établis au Maroc a fait le déplacement pour y porter une demande précise : un rôle plus large dans la définition des politiques de développement du pays, construit autour de l'entrepreneuriat, du transfert de compétences et de la mobilisation des réseaux professionnels de la diaspora, selon le compte rendu qu'en a fait Le360 Afrique le 21 décembre.`),
+      P(`Le pari reste à concrétiser : contrairement au Sénégal ou au Burkina Faso, qui disposent déjà de dispositifs rodés de collecte de l'épargne de leur diaspora, la Guinée part d'une page largement blanche, à l'heure où Simandou doit mobiliser des financements bien supérieurs à ce que l'aide publique ou le budget national peuvent fournir seuls.`),
+    ],
+  },
+  {
+    slug: "melenchon-tournee-antilles-presidentielle-2027",
+    title: "Présidentielle 2027 : Jean-Luc Mélenchon en tournée aux Antilles, entre mémoire de l'esclavage et vie chère",
+    standfirst:
+      "Arrivé en Martinique le 11 décembre pour lancer son étape antillaise, le candidat a croisé le fer avec Emmanuel Macron, en déplacement simultané, avant de décliner ses propositions sur la vie chère et l'eau en Guadeloupe et Martinique.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-23",
+    reading: 4,
+    tags: ["Présidentielle 2027", "Martinique", "Guadeloupe", "Outre-mer"],
+    sources: [
+      { name: "Euronews - « Antilles : Jean-Luc Mélenchon souhaite bonne chance à Emmanuel Macron pour sa tournée d'excuses »", url: "https://fr.euronews.com/2026/12/12/antilles-jean-luc-melenchon-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-dexcus" },
+      { name: "DH Les Sports+ - « Présidentielle : Mélenchon est arrivé en Martinique pour lancer son étape antillaise »", url: "https://www.dhnet.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/" },
+      { name: "La Gazette France - « “Jamais le peuple français n'a voulu l'esclavage”, lance Mélenchon depuis la Martinique »", url: "https://www.lagazettefrance.fr/article/jamais-le-peuple-francais-n-a-voulu-l-esclavage-lance-melenchon-depuis-la-martinique" },
+    ],
+    body: [
+      P(`Jean-Luc Mélenchon est arrivé le vendredi 11 décembre en Martinique pour lancer l'étape antillaise de sa campagne en vue de la présidentielle de 2027. Sa venue a coïncidé avec une tournée d'Emmanuel Macron dans les mêmes territoires, du 11 au 13 décembre, que le candidat a ironiquement qualifiée de « tournée d'excuses » : « Je lui souhaite bonne chance pour sa tournée d'excuses », a-t-il lancé à son arrivée.`),
+      P(`Depuis la Martinique, Jean-Luc Mélenchon a aussi pris position sur la mémoire de l'esclavage, affirmant : « Jamais le peuple français n'a voulu l'esclavage ». Une déclaration qui s'inscrit dans un débat toujours vif sur la reconnaissance et les réparations liées à la traite transatlantique, aux Antilles comme au niveau international.`),
+      P(`Sur le fond, le candidat a mis en avant la vie chère, le prix des billets d'avion et les échouages de sargasses comme priorités de son programme pour les Outre-mer. Il a notamment annoncé vouloir déclarer d'intérêt national, s'il est élu, la rénovation des réseaux d'eau potable en Guadeloupe et en Martinique - un sujet qui mobilise régulièrement les populations locales.`),
+      P(`L'enjeu électoral n'est pas neutre pour le candidat : il avait recueilli 56,16 % des suffrages exprimés au premier tour de 2022 en Guadeloupe et 53,10 % en Martinique, des scores qui contrastent avec une abstention élevée dans ces territoires. Sa tournée antillaise intervient alors que plusieurs autres candidats déclarés à la présidentielle de 2027, dont Dominique de Villepin, ont eux aussi multiplié ces dernières semaines les déplacements et les annonces à destination des Outre-mer.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
