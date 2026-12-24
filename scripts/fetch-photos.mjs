@@ -19,6 +19,9 @@ const UA = "diaspora-chuchote/1.0 (https://diaspora-chuchote.vercel.app; diasmec
 
 // Termes de recherche Wikimedia Commons par slug (sinon : tags puis titre).
 const QUERIES = {
+  "luamba-cour-supreme-profilage-racial-quebec": "Montreal police car street",
+  "senegal-diaspora-epargne-investissement-diomaye-faye": "Dakar Senegal skyline",
+  "adina-sommet-accra-capitaux-diaspora-2026": "Accra Ghana city",
   "nahel-cassation-requalification-2026": "courthouse France building",
   "miss-univers-2025-polemiques-olivia-yace": "beauty pageant stage",
   "ouragan-melissa-caraibes-reconstruction": "hurricane damage Caribbean",
