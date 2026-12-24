@@ -6,6 +6,81 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "luamba-cour-supreme-profilage-racial-quebec",
+    title: "Canada : la Cour suprême invalide les contrôles routiers sans motif, une victoire contre le profilage racial",
+    standfirst:
+      "Dans un arrêt rendu le 18 décembre, la Cour suprême du Canada a jugé inconstitutionnel le pouvoir policier d'intercepter un véhicule sans aucun motif au Québec. Le jugement, qui conclut un parcours judiciaire de quatre ans porté par un automobiliste noir de Montréal, reconnaît un risque de « profilage racial généralisé et systémique ».",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-24",
+    reading: 5,
+    tags: ["Profilage racial", "Canada", "Québec", "Justice"],
+    sources: [
+      { name: "Le Droit - « La Cour suprême du Canada se prononce sur les contrôles aléatoires »", url: "https://www.ledroit.com/actualites/2026/12/18/la-cour-supreme-du-canada-se-prononce-sur-les-controles-aleatoires-HUVMYVNLCNAEHJSTGNZLFO2N7Y/" },
+      { name: "La Presse - « Le pouvoir de « profiler » et de discriminer »", url: "https://www.lapresse.ca/actualites/chroniques/2026-12-19/le-pouvoir-de-profiler-et-de-discriminer.php" },
+      { name: "Africa Presse - « La Cour suprême tranche : les interpellations sans motif violent la Charte et ouvrent la voie au profilage racial »", url: "https://africapresse.com/la-cour-supreme-tranche-les-interpellations-sans-motif-violent-la-charte-et-ouvrent-la-voie-au-profilage-racial/" },
+      { name: "Virtulex Avocats - « Interceptions routières sans motif : ce que change (et ne change pas) l'arrêt Luamba »", url: "https://www.virtulexavocats.com/interceptions-routieres-sans-motif-cour-supreme-luamba-profilage-racial/" },
+    ],
+    body: [
+      P(`Le 18 décembre 2026, la Cour suprême du Canada a rendu sa décision dans l'affaire Québec (Procureure générale) c. Luamba. Au cœur du dossier : Joseph-Christopher Luamba, automobiliste noir de Montréal, intercepté à de multiples reprises sans qu'aucune infraction ne soit jamais relevée. En octobre 2022, la Cour supérieure du Québec lui avait déjà donné raison ; la Cour d'appel avait confirmé ce jugement en 2024. La Cour suprême, plus haute juridiction du pays, devait trancher en dernier ressort.`),
+      P(`Les juges ont conclu que l'article du Code de la sécurité routière autorisant les policiers à intercepter un véhicule sans motif viole à la fois la protection contre la détention arbitraire et le droit à l'égalité garantis par la Charte canadienne. Selon la majorité, l'absence de critères objectifs encadrant ce pouvoir ouvre la voie à un profilage racial généralisé, et ce même lorsque les agents agissent de bonne foi, les biais en cause étant souvent inconscients.`),
+      P(`La décision revient sur l'arrêt Ladouceur de 1990, qui avait qualifié ce type d'interception de simple « inconvénient mineur ». La Cour suprême a estimé que les constats sociaux et juridiques accumulés depuis sur le profilage racial changent fondamentalement les termes du débat.`),
+      P(`Au Québec, l'organisation Sommet Jeunes Afro a salué un jugement « historique » et réclame désormais la fin pure et simple des interpellations aléatoires. Dans sa chronique, La Presse rappelle que M. Luamba avait été arrêté une dizaine de fois dans sa voiture sans jamais commettre la moindre infraction.`),
+      P(`Les commentateurs juridiques nuancent toutefois la portée de l'arrêt : il n'établit pas qu'un contrôle visant un automobiliste noir constitue automatiquement un profilage racial. Une allégation de profilage dans un cas précis devra encore être démontrée selon les règles de preuve habituelles devant les tribunaux.`),
+    ],
+  },
+  {
+    slug: "senegal-diaspora-epargne-investissement-diomaye-faye",
+    title: "Sénégal : Diomaye Faye veut transformer l'épargne de la diaspora en moteur d'investissement",
+    standfirst:
+      "À l'occasion de la deuxième Journée nationale de la diaspora, le président sénégalais a demandé à son gouvernement d'engager une réflexion sur l'accompagnement des investissements des Sénégalais de l'extérieur, qui envoient chaque année plus de 2 500 milliards de FCFA au pays.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-24",
+    reading: 4,
+    tags: ["Sénégal", "Diaspora", "Investissement", "Transferts de fonds"],
+    sources: [
+      { name: "APS - « Le président Faye instruit le gouvernement d'engager une réflexion sur l'accompagnement des investissements des Sénégalais de l'extérieur »", url: "https://aps.sn/le-president-faye-instruit-le-gouvernement-dengager-une-reflexion-sur-laccompagnement-des-investissements-des-senegalais-de-lexterieur/" },
+      { name: "Afrique-sur7 - « Diaspora sénégalaise : sur 2 500 milliards, 77 % au quotidien »", url: "https://www.afrique-sur7.fr/diaspora-senegalaise-transferts-investissement-diomaye-faye" },
+      { name: "Benin Web TV - « Sénégal : Diomaye Faye veut mieux orienter l'épargne de la diaspora vers l'investissement »", url: "https://beninwebtv.com/senegal-diomaye-faye-epargne-diaspora-investissement-decembre-2026/" },
+    ],
+    body: [
+      P(`Le 17 décembre 2026, lors de la deuxième Journée nationale de la diaspora organisée à Diamniadio, le président Bassirou Diomaye Faye a demandé à son gouvernement d'engager une réflexion sur de nouveaux mécanismes de soutien aux projets portés par les Sénégalais établis à l'étranger. Le ministère chargé des Sénégalais de l'extérieur doit travailler sur ce dossier avec celui de l'Économie et des Finances.`),
+      P(`L'enjeu financier est considérable : selon les chiffres cités lors de l'événement, les transferts de la diaspora ont atteint environ 2 523 milliards de FCFA en 2025, dont 77 % sont absorbés par les dépenses courantes des familles. Une faible part seulement se transforme aujourd'hui en investissement productif.`),
+      P(`Le chef de l'État a insisté sur trois conditions pour inverser cette tendance : des procédures administratives claires, une sécurité juridique pour les investissements et un accès facilité à l'information utile. Selon certains comptes rendus, l'accompagnement devrait pouvoir s'exercer depuis le pays de résidence, sans obliger les porteurs de projets à se déplacer systématiquement à Dakar.`),
+      P(`Plusieurs outils déjà annoncés ont été évoqués en toile de fond : l'assurance Sutura Diaspora, une future carte consulaire biométrique et des projets de logements baptisés « Cités Diaspora ». M. Faye a par ailleurs qualifié les Sénégalais de l'étranger de « quinzième région », dont le capital pourrait, selon lui, financer entreprises, infrastructures et emplois.`),
+      P(`Les annonces restent pour l'instant déclaratives : aucune source ne mentionne de calendrier précis ni de dispositif juridique finalisé. La mise en œuvre concrète de ces mécanismes dépendra des travaux que le gouvernement doit encore mener.`),
+    ],
+  },
+  {
+    slug: "adina-sommet-accra-capitaux-diaspora-2026",
+    title: "Sommet ADINA 2026 - Accra",
+    standfirst:
+      "Le 29 décembre, la capitale ghanéenne accueille le sommet ADINA, qui vise à orienter les capitaux de la diaspora africaine vers l'immobilier, l'agriculture et les infrastructures du continent.",
+    volet: "agenda",
+    kind: "agenda",
+    author: "La rédaction",
+    role: "Agenda",
+    date: "2026-12-24",
+    reading: 1,
+    eventStart: "2026-12-29",
+    eventEnd: "2026-12-29",
+    place: "Accra, Ghana",
+    price: "Sur inscription",
+    tags: ["Diaspora", "Investissement", "Accra"],
+    sources: [
+      { name: "Africa News Agency - « Ghana : Accra accueille le 29 décembre 2026 le sommet ADINA pour mobiliser les capitaux de la diaspora africaine »", url: "https://africa-news-agency.com/ghana-accra-accueille-le-29-decembre-2026-le-sommet-adina-pour-mobiliser-les-capitaux-de-la-diaspora-africaine/" },
+      { name: "We Are Tech - « Accra accueillera le sommet d'investissement de la diaspora africaine ADINA le 29 décembre »", url: "https://www.wearetech.africa/fr/fils/breves/breves-une/accra-accueillera-le-sommet-dinvestissement-de-la-diaspora-africaine-adina-le-29-decembre" },
+    ],
+    body: [
+      P(`Organisé par le cabinet de conseil Bridge Partners, le sommet ADINA réunit décideurs publics, investisseurs et chefs d'entreprise autour d'un objectif commun : canaliser l'épargne de la diaspora africaine vers des projets concrets d'immobilier, d'agriculture et d'infrastructures sur le continent. Après Amsterdam, Londres et Dubaï, Accra accueille cette nouvelle édition.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
