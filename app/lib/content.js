@@ -6,6 +6,129 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "etats-unis-fin-tps-soudan-expulsion-refugies-somaliens",
+    title: "États-Unis : fin du statut protégé des Soudanais, Washington ouvre la voie à l'expulsion de milliers de Somaliens",
+    standfirst:
+      "En deux jours, mi-décembre, l'administration Trump a porté deux coups aux protections migratoires de ressortissants de la Corne de l'Afrique : fin du TPS pour le Soudan le 16, feu vert à l'expulsion de réfugiés somaliens le 18.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-24",
+    reading: 4,
+    tags: ["États-Unis", "Soudan", "Somalie", "Immigration", "Réfugiés"],
+    sources: [
+      { name: "Al Jazeera - « US to end temporary legal status for Sudan despite humanitarian disaster »", url: "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster" },
+      { name: "Anchorage Daily News (AP) - « Trump administration is ending temporary deportation protections for Sudanese nationals »", url: "https://www.adn.com/nation-world/2026/12/16/trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals/" },
+      { name: "OPB - « Rubio says Somali refugees are a 'threat,' moves to deport thousands »", url: "https://www.opb.org/article/2026/12/19/rubio-says-somali-refugees-are-a-threat-moves-to-deport-thousands/" },
+      { name: "Nation Africa - « Rubio lays groundwork to deport Somali refugees from US »", url: "https://nation.africa/kenya/news/africa/rubio-lays-groundwork-to-deport-somali-refugees-from-us-11254886" },
+    ],
+    body: [
+      P(`Le 16 décembre 2026, le département de la Sécurité intérieure (DHS) a publié au Federal Register la fin du Statut de protection temporaire (TPS) accordé au Soudan depuis 1997. Le secrétaire Markwayne Mullin a jugé que le pays « ne remplit plus les conditions légales » pour cette protection, qualifiée au passage de « programme d'amnistie de fait ». Environ 2 018 bénéficiaires sont concernés ; la mesure prendra effet après une période de transition de 60 jours, à la mi-février 2027.`),
+      P(`Deux jours plus tard, le 18 décembre, le secrétaire d'État Marco Rubio a pris une détermination ouvrant la voie à l'expulsion de réfugiés somaliens n'ayant pas obtenu la résidence permanente aux États-Unis, estimant que leur présence entraînerait de « graves conséquences pour la politique étrangère » américaine. Selon la Maison Blanche, la décision pourrait concerner plus de 4 400 ressortissants somaliens arrivés sous statut de réfugié.`),
+      P(`Cette mesure s'ajoute à une première décision de janvier 2026 qui avait mis fin au TPS d'environ 1 100 Somaliens, alors que 1 400 autres demandes étaient en instance. La représentante démocrate Ilhan Omar, elle-même née en Somalie, a dénoncé « un abus de pouvoir inacceptable et une atteinte directe à la Constitution » ; l'association d'accueil de réfugiés Global Refuge a qualifié la décision de « cruelle ».`),
+      P(`Ces annonces s'inscrivent dans une vague plus large d'expulsions de ressortissants africains vers des pays tiers documentée depuis 2025, qui inquiète associations et diasporas somalienne et soudanaise installées aux États-Unis, déjà confrontées à l'incertitude judiciaire sur la légalité de ces transferts.`),
+    ],
+  },
+  {
+    slug: "flandre-diplomes-etrangers-forfait-payant",
+    title: "Belgique : la Flandre met fin à la gratuité de la reconnaissance des diplômes étrangers",
+    standfirst:
+      "Gratuite dans près de 80 % des cas jusqu'ici, l'équivalence d'un diplôme obtenu hors Union européenne passera par un forfait d'au moins 60 euros, pouvant grimper à 500 euros pour les dossiers les plus complexes - au premier rang desquels les professions de santé et d'enseignement.",
+    volet: "emploi",
+    kind: "info",
+    author: "La rédaction",
+    role: "Emploi",
+    date: "2026-12-24",
+    reading: 3,
+    tags: ["Belgique", "Flandre", "Diplômes étrangers", "Emploi", "NARIC"],
+    sources: [
+      { name: "DH Les Sports+ - « Le gouvernement flamand rend payante la reconnaissance des diplômes étrangers »", url: "https://www.dhnet.be/dernieres-depeches/2026/12/07/le-gouvernement-flamand-rend-payante-la-reconnaissance-des-diplomes-etrangers-TLPE4QA6RRGBRK6DGYGHOJ5UZQ/" },
+      { name: "The Brussels Times - « Flanders to make recognition of foreign degrees subject to a fee »", url: "https://www.brusselstimes.com/2439311/flanders-to-make-recognition-of-foreign-degrees-subject-to-a-fee" },
+      { name: "Qazinform (Belga) - « Flanders put end to free foreign degree checks, introduce universal fees up to €500 »", url: "https://qazinform.com/news/flanders-put-end-to-free-foreign-degree-checks-introduce-universal-fees-up-to-500-352056" },
+      { name: "DH Les Sports+ - « Un quart des nouveaux médecins et dentistes ont un diplôme étranger »", url: "https://www.dhnet.be/dernieres-depeches/2026/10/14/un-quart-des-nouveaux-medecins-et-dentistes-ont-un-diplome-etranger-4PU22YF7EJFYHMJVMD6UDAT7UA/" },
+    ],
+    body: [
+      P(`La ministre flamande de l'Emploi et de l'Enseignement Zuhal Demir (N-VA) a annoncé le 7 décembre 2026 la fin de la gratuité de la reconnaissance d'équivalence des diplômes étrangers en Flandre, confiée à l'organisme NARIC-Vlaanderen. Un tarif de référence de 60 euros s'appliquera désormais à la quasi-totalité des demandes - jusqu'ici gratuites dans près de 80 % des cas -, avec des frais pouvant atteindre 500 euros pour les dossiers nécessitant un examen approfondi, notamment dans les professions réglementées comme la médecine, les soins infirmiers ou l'enseignement.`),
+      P(`La mesure répond à un déficit structurel : selon les chiffres cités par la ministre, le traitement de l'ensemble des demandes a coûté plus de cinq millions d'euros en 2025, pour seulement 200 000 euros de recettes tirées des contributions des demandeurs. L'objectif affiché est aussi de recentrer les équivalents temps plein du NARIC sur les dossiers les plus complexes plutôt que sur des vérifications de routine.`),
+      P(`Cette réforme s'inscrit dans la continuité d'une promesse faite en janvier 2026 par la même ministre d'accélérer les procédures, notamment via une base de données mutualisant les résultats d'analyses d'équivalence déjà réalisées.`),
+      P(`Le changement touche en premier lieu des professionnels formés hors Union européenne qui cherchent à faire reconnaître leur diplôme pour travailler en Belgique : en Belgique, un quart des nouveaux médecins et dentistes agréés entre 2020 et 2025 détenaient un diplôme de base obtenu à l'étranger. Pour une partie de la diaspora africaine et antillaise installée en Flandre, la gratuité disparue représentait jusqu'ici un facteur facilitant l'accès aux professions réglementées.`),
+    ],
+  },
+  {
+    slug: "haiti-carrefour-exode-combats-gangs",
+    title: "Haïti : exode à Carrefour, verrou stratégique aux portes de Port-au-Prince repris aux gangs",
+    standfirst:
+      "Après l'arrivée de troupes salvadoriennes venues épauler la force multinationale, plus de 10 000 habitants de Carrefour ont fui les combats contre le gang Ti Bois en une semaine, mi-décembre. Écoles fermées, hôpital à l'arrêt : une crise humanitaire de plus, alors que le calendrier électoral reste incertain.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-24",
+    reading: 4,
+    tags: ["Haïti", "Caraïbes", "Sécurité", "Déplacés", "Diaspora haïtienne"],
+    sources: [
+      { name: "Al Jazeera - « Haiti evacuates thousands from city near capital as forces battle gangs »", url: "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs" },
+      { name: "The Boston Globe - « Thousands evacuated from a city near Haiti's capital as international forces battle local gangs »", url: "https://www.bostonglobe.com/2026/12/13/world/thousands-evacuated-community-near-haitis-capital-forces-battle-local-gangs/" },
+      { name: "Rio Times - « Carrefour, Haiti: residents trapped by gang offensive »", url: "https://riotimesonline.com/carrefour-haiti-residents-trapped-gang-offensive" },
+    ],
+    body: [
+      P(`Carrefour, commune d'environ 500 000 habitants à l'entrée ouest de Port-au-Prince et verrou vers le sud-ouest d'Haïti, est le théâtre depuis début décembre d'une offensive contre le gang Ti Bois, qui y contrôlait une large partie du territoire depuis près de trois ans sous la houlette d'un chef surnommé « Krisla ». Selon l'office migratoire haïtien, 10 785 personnes, soit 2 696 familles, ont fui la zone entre le 6 et le 14 décembre, la plupart par bateau - un exode déclenché par l'arrivée, une semaine plus tôt, de troupes salvadoriennes envoyées par le président Nayib Bukele pour épauler la force multinationale, aux côtés de la police et de l'armée haïtiennes et de la société de sécurité privée Vectus Global.`),
+      P(`Les décomptes divergent selon les sources : l'ONU et l'Organisation internationale pour les migrations évoquaient de leur côté environ 2 586 déplacés depuis le 30 novembre, un chiffre bien inférieur à celui de l'office haïtien, ce qui illustre la difficulté à évaluer une situation mouvante.`),
+      P(`Les combats ont fait suspendre l'activité d'un hôpital et fermé près de 90 % des établissements scolaires de la commune. Pierre Espérance, du Réseau national de défense des droits humains (RNDDH), a qualifié la situation d'« inacceptable ».`),
+      P(`Cette nouvelle crise s'ajoute à un calendrier électoral déjà fragile, où la participation de la diaspora - nombreuse en France, aux États-Unis et au Canada - reste débattue entre le Conseil électoral provisoire et le ministère des Haïtiens vivant à l'étranger, et à une reconstruction encore inachevée après le passage de l'ouragan Melissa fin 2025.`),
+    ],
+  },
+  {
+    slug: "can-2027-dossier-zagre-caf-delai-depasse",
+    title: "CAN 2027 : le dossier Arthur Zagré s'enlise à la CAF, le délai du 9 décembre dépassé",
+    standfirst:
+      "Saisie par la Mauritanie sur l'éligibilité du défenseur burkinabè Arthur Zagré, la Confédération africaine de football devait trancher avant le 9 décembre. Deux semaines plus tard, aucune décision n'a été rendue publique, alors qu'une défaite sur tapis vert changerait la physionomie du groupe.",
+    volet: "sport",
+    kind: "info",
+    author: "La rédaction",
+    role: "Sport",
+    date: "2026-12-24",
+    reading: 3,
+    tags: ["CAN 2027", "Burkina Faso", "Mauritanie", "CAF", "Football"],
+    sources: [
+      { name: "Africa Top Sports - « Élim. CAN 2027 : la CAF attendue sur le dossier Arthur Zagré au plus tard le 9 décembre »", url: "https://africatopsports.com/football/elim-can-2027-la-caf-attendue-sur-le-dossier-arthur-zagre-au-plus-tard-le-9-decembre/" },
+      { name: "Afrik-Foot - « CAN 2027, Q : le Burkina Faso peine à se défendre pour Arthur Zagré, les sanctions de la CAF inévitables »", url: "https://www.afrik-foot.com/can-2027-q-le-burkina-faso-peine-a-se-defendre-pour-arthur-zagre-les-sanctions-de-la-caf-inevitables" },
+      { name: "Koaci - « Burkina Faso : CAN 2027, les Étalons sous la menace d'une élimination sur tapis vert après la plainte de la Mauritanie »", url: "https://www.koaci.com/article/2026/11/26/burkina-faso/sport/burkina-faso-can-2027-les-etalons-sous-la-menace-dune-elimination-sur-tapis-vert-apres-la-plainte-de-la-mauritanie_203071.html" },
+    ],
+    body: [
+      P(`La Fédération mauritanienne de football a saisi la Confédération africaine de football (CAF) le 19 novembre 2026 pour contester l'éligibilité du défenseur burkinabè Arthur Zagré, passé par le centre de formation du PSG, qui a disputé les deux confrontations face à la Mauritanie comptant pour les éliminatoires de la CAN 2027 (victoire 1-0 le 13 novembre, puis 3-1 le 17). Le litige porte sur la question de savoir si la Fédération internationale (FIFA) avait bien autorisé son changement d'association avant ces deux matches.`),
+      P(`Le Burkina Faso a répliqué le 26 novembre en contestant à son tour l'éligibilité de deux internationaux mauritaniens, Abdoullah Ba et Jordan Lefort, la Fédération mauritanienne faisant valoir qu'une décision du Tribunal du football de la FIFA, rendue le 23 septembre 2026, avait bien autorisé le changement d'association de Ba avant les rencontres visées.`),
+      P(`L'enjeu sportif est important : la sanction habituelle pour alignement d'un joueur inéligible est une défaite sur tapis vert (3-0) pour chaque match concerné, ce qui ferait chuter le Burkina Faso, leader du groupe, vers le bas du classement. Selon Pan Africa Football, la CAF devait se prononcer au plus tard le 9 décembre ; au 24 décembre, aucune décision officielle n'a été relayée par la presse spécialisée suivant le dossier.`),
+      P(`Les deux fédérations ne sont pas à leur coup d'essai en la matière : en 2023 déjà, la Mauritanie avait perdu deux rencontres sur tapis vert dans une affaire similaire, après une plainte de la RD Congo visant le défenseur Khadim Diaw.`),
+    ],
+  },
+  {
+    slug: "proces-zecler-racisme-policiers-condamnes",
+    title: "Agression de Michel Zecler : la justice retient le mobile raciste contre des policiers, peines de prison ferme",
+    standfirst:
+      "Six ans après les coups portés au producteur de musique dans son studio parisien, trois policiers ont été condamnés le 20 novembre pour violences aggravées par le racisme et faux en écriture publique - une décision saluée comme une première, alors que le débat sur les violences policières reste vif en France.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-24",
+    reading: 4,
+    tags: ["Violences policières", "Racisme", "Justice", "France"],
+    sources: [
+      { name: "Al Jazeera - « Three French police officers sentenced over racist assault on Black man »", url: "https://www.aljazeera.com/news/2026/11/21/three-french-police-officers-sentenced-over-racist-assault-on-black-man" },
+      { name: "DH Les Sports+ - « Au procès Zecler, le racisme retenu, prison ferme pour trois policiers »", url: "https://www.dhnet.be/dernieres-depeches/2026/11/20/au-proces-zecler-le-racisme-retenu-prison-ferme-pour-trois-policiers-XHLR74XURFD7LBNLNG4455TLNE/" },
+      { name: "DH Les Sports+ - « Procès Zecler : les policiers condamnés à des peines de un à deux ans de prison ferme »", url: "https://www.dhnet.be/dernieres-depeches/2026/11/20/proces-zecler-les-policiers-condamnes-a-des-peines-de-un-a-deux-ans-de-prison-ferme-ERBEOQAHOJBZNHPA7O5MIW7AME/" },
+      { name: "Benin Web TV - « France : trois policiers condamnés pour l'agression raciste de Michel Zecler »", url: "https://beninwebtv.bj/france-trois-policiers-condamnes-pour-lagression-raciste-de-michel-zecler/" },
+    ],
+    body: [
+      P(`La cour criminelle départementale de Paris a condamné, le 20 novembre 2026, trois policiers - Aurélien Lapersonne, Philippe Tondeux et Pierre Plantier - pour les violences infligées en novembre 2020 au producteur de musique Michel Zecler dans son studio parisien, une scène filmée par des caméras de vidéosurveillance qui avait déclenché une vague d'indignation à l'époque. Les trois fonctionnaires ont été reconnus coupables de violences volontaires aggravées et de faux en écriture publique ; la cour a retenu la circonstance aggravante de racisme, une décision présentée par plusieurs médias comme une première dans ce type d'affaire.`),
+      P(`Les peines, convergentes selon les comptes rendus disponibles, s'échelonnent entre un et deux ans de prison ferme pour les trois policiers, avec exécution provisoire ordonnée : les peines fermes s'appliquent donc sans attendre l'issue d'un éventuel appel. Le parquet avait requis des peines nettement plus lourdes, de quatre à six ans de prison ferme.`),
+      P(`À l'audience, l'un des policiers, Philippe Tondeux, a reconnu que le procès-verbal rédigé après l'intervention comportait des éléments fabriqués de toutes pièces pour la justifier - un aveu qui a pesé dans la qualification de faux en écriture publique retenue par la cour.`),
+      P(`Les condamnés disposaient de dix jours à compter du verdict pour faire appel. L'affaire, qui avait relancé en 2020 le débat sur le racisme au sein des forces de l'ordre, intervient alors que la question des violences policières reste sensible en France, entre nouvelles procédures judiciaires et discussions parlementaires sur l'usage de la force.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
