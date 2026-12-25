@@ -8,6 +8,102 @@ const P = (s) => s.trim();
 export const ARTICLES = [
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
+    slug: "zlecaf-ocde-accord-paris-decembre-2026",
+    title: "La ZLECAf s'associe à l'OCDE pour accélérer l'intégration économique africaine",
+    standfirst:
+      "Un protocole d'accord signé le 8 décembre à Paris doit aider les pays africains à mettre en œuvre les règles de la zone de libre-échange continentale sur l'investissement, la concurrence et le commerce numérique.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-25",
+    reading: 4,
+    tags: ["ZLECAf", "OCDE", "Investissement"],
+    sources: [
+      { name: "OCDE - « OECD and African Continental Free Trade Area Secretariat sign memorandum of understanding to strengthen co-operation »", url: "https://www.oecd.org/en/about/news/announcements/2026/12/oecd-and-african-continental-free-trade-area-secretariat-sign-memorandum-of-understanding-to-strengthen-co-operation.html" },
+      { name: "Ahram Online - « African trade bloc enlists OECD to help put digital trade rules into practice »", url: "https://english.ahram.org.eg/News/585495.aspx" },
+      { name: "ACP - « Zlecaf : signature d'un protocole d'accord pour attirer plus d'investissements »", url: "https://acp.cd/business/zlecaf-signature-dun-protocole-daccord-pour-attirer-plus-dinvestissements/" },
+    ],
+    body: [
+      P(`Le secrétaire général de la Zone de libre-échange continentale africaine (ZLECAf), Wamkele Mene, et celui de l'OCDE, Mathias Cormann, ont signé le 8 décembre un protocole d'accord au siège parisien de l'organisation. Le texte porte sur quatre axes : le protocole ZLECAf sur l'investissement, celui sur la politique de concurrence, celui sur le commerce numérique, ainsi que la recherche et les statistiques.`),
+      P(`L'objectif affiché est d'aider les 54 États membres à transposer dans leur droit national des règles encore largement théoriques. Une enquête conjointe du secrétariat de la ZLECAf et de l'OCDE indique que 76,2 % des juridictions africaines disposent déjà d'un cadre législatif sur la concurrence, un socle sur lequel le partenariat veut s'appuyer pour harmoniser les pratiques.`),
+      P(`Le protocole sur le commerce numérique, adopté par l'Union africaine en février 2024 puis complété par huit annexes en février 2025 (identité numérique, paiements transfrontaliers, transferts de données, cybersécurité), doit bénéficier en priorité de cet appui technique. Aucun calendrier de projets précis n'a toutefois été communiqué à ce stade.`),
+      P(`Pour les entrepreneurs et investisseurs de la diaspora, qui réclament depuis des années davantage de sécurité juridique pour leurs opérations transfrontalières sur le continent, la mise en musique effective de ces protocoles - plus que leur simple adoption - reste le point à surveiller.`),
+    ],
+  },
+  {
+    slug: "bresil-inegalites-raciales-postes-direction-ibge",
+    title: "Brésil : les Noirs et métis toujours tenus à l'écart des postes de direction, selon l'IBGE",
+    standfirst:
+      "Une étude de l'institut statistique brésilien publiée le 18 novembre montre que les personnes noires et métisses, 55 % de la population active, n'occupent que 30,7 % des postes de gestion et à peine 19,6 % des postes de direction les mieux rémunérés.",
+    volet: "emploi",
+    kind: "info",
+    author: "La rédaction",
+    role: "Emploi",
+    date: "2026-12-25",
+    reading: 4,
+    tags: ["Brésil", "Afrodescendants", "Inégalités"],
+    sources: [
+      { name: "IstoÉ - « Negros ocupam só 30,7% dos cargos de chefia no Brasil, revela IBGE »", url: "https://istoe.com.br/negros-cargos-chefia-desigualdade-racial-ibge-2026" },
+      { name: "Correio da Manhã - « IBGE mostra desigualdade racial em cargos de chefia »", url: "https://www.correiodamanha.com.br/economia/2026/11/amp/338041-ibge-mostra-desigualdade-racial-em-cargos-de-chefia.html" },
+      { name: "The Rio Times - « Brazil: Black workers hold fewer manager jobs despite majority in workforce, IBGE says »", url: "https://riotimesonline.com/brazil-black-workers-manager-jobs-ibge-2025-race-inequality" },
+    ],
+    body: [
+      P(`L'Institut brésilien de géographie et de statistique (IBGE) a publié le 18 novembre son étude annuelle sur les inégalités sociales par couleur ou race, portant sur les données de 2025. Le constat est net : les personnes noires et métisses (« pretos e pardos ») représentaient 55,1 % de la population en emploi, mais seulement 30,7 % des postes de gestion.`),
+      P(`L'écart se creuse encore au sommet de la hiérarchie : parmi les 20 % de postes de direction les mieux rémunérés du pays, 19,6 % étaient occupés par des personnes noires ou métisses contre 78,3 % par des personnes blanches. Cette part progresse lentement - elle était de 14,6 % en 2021 - mais reste très inférieure au poids démographique de cette population, majoritaire au Brésil.`),
+      P(`L'IBGE distingue deux mécanismes à l'œuvre : la « segregação », qui oriente les personnes noires et métisses vers des filières moins rémunératrices comme l'enseignement ou le travail social, et la « discriminação », qui dresse des barrières à la progression de carrière une fois en poste. L'étude relie ces écarts à la pauvreté : 31,5 % des personnes noires et métisses vivaient sous le seuil de pauvreté en 2025, contre 16,1 % des personnes blanches.`),
+      P(`Le Brésil compte la plus importante population afrodescendante hors du continent africain. Ces chiffres nourrissent le débat, porté notamment par les mouvements afro-brésiliens, sur l'efficacité des politiques de discrimination positive adoptées depuis les années 2000 dans la fonction publique et l'enseignement supérieur, mais encore peu étendues au secteur privé.`),
+    ],
+  },
+  {
+    slug: "pas-afrodescendiente-foncier-amerique-latine",
+    title: "Amérique latine : un plan régional pour accélérer la reconnaissance des terres afrodescendantes",
+    standfirst:
+      "Lancé par le Brésil et la Colombie, le plan PAS Afrodescendiente (2026-2030) vise un million d'hectares titrés ou régularisés. Les communautés concernées réclament des engagements plus contraignants.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-25",
+    reading: 5,
+    tags: ["Amérique latine", "Afrodescendants", "Droits fonciers"],
+    sources: [
+      { name: "Rights and Resources Initiative - « Governments of Brazil and Colombia launch plan to accelerate solutions for Afro-descendant peoples at COP30 »", url: "https://rightsandresources.org/blog/governments-of-brazil-and-colombia-launch-plan-to-accelerate-solutions-for-afro-descendant-peoples-at-cop30/" },
+      { name: "Gouvernement du Brésil - communiqué conjoint Brésil-Colombie, plan d'accélération pour les peuples afrodescendants à la COP30", url: "https://www.gov.br/igualdaderacial/pt-br/assuntos/copy2_of_noticias/governos-do-brasil-e-da-colombia-anunciam-plano-de-aceleracao-de-solucoes-para-povos-afrodescendentes-na-cop30/20251119NotaAImprensaBRCO.pdf" },
+      { name: "WRI - « Land Rights and Forest Outcomes in Afrodescendant Communities in Brazil, Colombia, and Suriname »", url: "https://www.wri.org/index%2Ephp/research/land-rights-and-forest-outcomes-afrodescendant-communities-brazil-colombia-and-suriname" },
+    ],
+    body: [
+      P(`Annoncé à la COP30 de Belém par les gouvernements brésilien et colombien, avec l'appui technique de la Rights and Resources Initiative (RRI), le plan régional « PAS Afrodescendiente » fixe pour 2026-2030 l'objectif d'un million d'hectares titrés ou régularisés au bénéfice des peuples afrodescendants d'Amérique latine et des Caraïbes. Il vise aussi 10 millions d'hectares supplémentaires placés sous une gestion environnementale communautaire renforcée.`),
+      P(`Le plan s'organise autour de quatre axes : la régularisation foncière proprement dite, le renforcement institutionnel et l'harmonisation réglementaire entre pays, la gestion communautaire des terres et de l'environnement, et la prévisibilité des financements. Un objectif de 35 millions de dollars de financements publics, privés et philanthropiques est également annoncé, la RRI assurant le secrétariat technique de la plateforme.`),
+      P(`L'enjeu est d'ampleur : selon une étude de la RRI et du World Resources Institute, les peuples afrodescendants occupent ou revendiquent environ 205 millions d'hectares en Amérique latine et dans les Caraïbes, dont seulement 5 % environ bénéficient d'une reconnaissance foncière formelle.`),
+      P(`Des représentants de communautés afrodescendantes, dont Katia Penha, de la Coordination nationale des communautés noires rurales quilombolas (CONAQ) et de CITAFRO, saluent l'initiative mais réclament des cibles « claires, finançables et vérifiables ». D'autres voix rappellent qu'un plan volontaire ne remplace pas une reconnaissance juridique formelle et des engagements contraignants de la part des États.`),
+    ],
+  },
+  {
+    slug: "quebec-immigration-2027-baisse-seuils",
+    title: "Québec : nouvelle baisse des seuils d'immigration annoncée pour 2027",
+    standfirst:
+      "La ministre de l'Immigration Catherine Gentilcore a annoncé le 10 décembre une réduction des volumes d'immigration permanente et temporaire, invoquant la pression sur les services publics. Le plan détaillé sera déposé le 2 février.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-25",
+    reading: 4,
+    tags: ["Québec", "Immigration", "Canada"],
+    sources: [
+      { name: "Gouvernement du Québec - « Dépôt du Plan d'immigration du Québec 2027 : réduire les volumes pour alléger la pression sur les services publics »", url: "https://www.quebec.ca/nouvelles/actualites/details/depot-du-plan-dimmigration-du-quebec-2027-reduire-les-volumes-pour-alleger-la-pression-sur-les-services-publics-73464" },
+      { name: "Global News - « Quebec to drop permanent immigration »", url: "https://globalnews.ca/news/11214943/quebec-to-drop-permanent-immigration" },
+      { name: "CBC - « Quebec floats cutting services for non-permanent residents »", url: "https://www.cbc.ca/lite/story/1.7553762" },
+    ],
+    body: [
+      P(`La ministre québécoise de l'Immigration, de la Francisation et de l'Intégration, Catherine Gentilcore, a annoncé le 10 décembre une nouvelle réduction des seuils d'immigration pour 2027, invoquant la pression exercée sur les services publics, notamment à Montréal et à Laval. Le plan détaillé doit être déposé à l'Assemblée nationale le 2 février.`),
+      P(`Le gouvernement maintient l'objectif de 35 000 admissions permanentes par an fixé dans la planification pluriannuelle 2026-2029 - déjà en retrait par rapport aux 45 000 admissions annuelles du cycle précédent - et fixe cette fois une trajectoire pour l'immigration temporaire, avec l'ambition de réduire de moitié le nombre de résidents non permanents au Québec d'ici 2030.`),
+      P(`Cette planification pluriannuelle avait déjà introduit, pour la première fois, des cibles chiffrées pour l'immigration temporaire : une baisse d'environ 13 % du nombre de détenteurs de permis du Programme des travailleurs étrangers temporaires et du Programme des étudiants étrangers d'ici 2029, par rapport à 2024. Le Programme de l'expérience québécoise, une voie d'accès à la résidence permanente très utilisée par les étudiants et travailleurs internationaux, a par ailleurs pris fin le 19 novembre 2025.`),
+      P(`Ces resserrements successifs touchent directement une partie significative de la diaspora africaine francophone, pour qui le Québec reste une destination de choix d'études et d'installation : associations et étudiants originaires d'Afrique subsaharienne et du Maghreb font partie des publics qui suivent de près ces annonces, en particulier les règles transitoires applicables aux personnes déjà présentes sur le territoire.`),
+    ],
+  },
+  {
     slug: "nahel-cassation-requalification-2026",
     title: "Mort de Nahel : la Cour de cassation annule la requalification, le procès en suspens",
     standfirst:
