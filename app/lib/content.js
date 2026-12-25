@@ -6,6 +6,78 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "presidentielle-2027-outre-mer-vote-veille",
+    title: "Présidentielle 2027 : les dates avancées au 11 et 25 avril, un jour plus tôt dans plusieurs Outre-mer",
+    standfirst:
+      "L'Élysée a annoncé le 23 décembre le recul d'une semaine du calendrier électoral. En Guadeloupe, en Martinique, en Guyane et dans d'autres territoires à décalage horaire, le scrutin se tiendra la veille, les 10 et 24 avril.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-25",
+    reading: 4,
+    tags: ["Présidentielle 2027", "Outre-mer", "Guadeloupe", "Martinique", "Guyane"],
+    sources: [
+      { name: "La Libre / Belga - « Les dates de la présidentielle avancées aux 11 et 25 avril »", url: "https://www.lalibre.be/dernieres-depeches/2026/12/23/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-GPBLL5U66FCJBDKKLQN23QELHQ/" },
+      { name: "Outremers360 - « Présidentielle 2027 : les dates avancées aux 11 et 25 avril, 10 et 24 avril dans certains Outre-mer »", url: "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-les-dates-avancees-aux-11-et-25-avril-10-et-24-avril-dans-certains-outre-mer" },
+      { name: "Euronews - « Outre-mer : Macron fait ses adieux, Mélenchon et Le Pen à la conquête des voix »", url: "https://fr.euronews.com/2026/12/11/outre-mer-macron-fait-ses-adieux-melenchon-et-le-pen-a-la-conquete-des-voix" },
+    ],
+    body: [
+      P(`L'Élysée a annoncé le 23 décembre 2026 que l'élection présidentielle de 2027 serait avancée d'une semaine par rapport au calendrier initialement envisagé : le premier tour aura lieu le dimanche 11 avril 2027 en France métropolitaine, et le second le dimanche 25 avril, et non plus les 18 avril et 2 mai comme une partie de la presse l'évoquait jusque-là.`),
+      P(`Dans les territoires où le décalage horaire avec la métropole est négatif - Guadeloupe, Martinique, Guyane, mais aussi Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et la Polynésie française -, le vote se tiendra la veille, les samedis 10 et 24 avril, selon une règle déjà appliquée lors des scrutins précédents pour que les bureaux ferment avant la diffusion des résultats métropolitains.`),
+      P(`Le motif avancé pour ce resserrement du calendrier est d'éviter que le second tour ne tombe au lendemain des traditionnels défilés du 1er mai, jugés par nature politiques en pleine campagne. La France insoumise a de son côté critiqué un calendrier jugé tardif : en déplacement aux Antilles début décembre, Jean-Luc Mélenchon avait dit redouter une élection « menacée de chaos » compte tenu des délais resserrés pour les parrainages et les inscriptions sur les listes électorales.`),
+      P(`Pour les électeurs ultramarins, dont l'abstention a longtemps dépassé la moyenne nationale lors des scrutins présidentiels, ce nouveau calendrier, à peine plus de trois mois avant le premier tour, laisse peu de temps aux partis pour organiser leur campagne locale.`),
+    ],
+  },
+  {
+    slug: "kenya-fmi-alerte-dette-croissance-2026",
+    title: "Kenya : le FMI alerte sur le poids de la dette malgré une croissance de 4,8 %",
+    standfirst:
+      "Au terme d'une mission à Nairobi début décembre, le Fonds monétaire international juge que le service de la dette publique kényane, qui absorbe 34 % des recettes de l'État, réduit les marges de manœuvre budgétaires du pays.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-25",
+    reading: 4,
+    tags: ["Kenya", "FMI", "Dette publique", "Croissance"],
+    sources: [
+      { name: "APA News - « Kenya : le FMI alerte sur le poids de la dette malgré une croissance de 4,8 % »", url: "https://fr.apanews.net/business/kenya-le-fmi-alerte-sur-le-poids-de-la-dette-malgre-une-croissance-de-48/" },
+      { name: "The Standard - « IMF warns Kenya as debt interest swallows 34pc of government revenue »", url: "https://www.standardmedia.co.ke/national/article/2001564427/imf-warns-kenya-as-debt-interest-swallows-34pc-of-government-revenue" },
+      { name: "Kenyans.co.ke - « IMF Calls for Major Fiscal Reforms to Address Kenya's Rising Debt Burden »", url: "https://kenyans.co.ke/news/130336-imf-calls-major-fiscal-reforms-address-kenyas-rising-debt-burden" },
+    ],
+    body: [
+      P(`Une mission du Fonds monétaire international s'est rendue à Nairobi du 30 novembre au 11 décembre 2026, dans le cadre de la consultation annuelle dite « au titre de l'article IV ». À son issue, l'institution table sur une croissance de 4,8 % pour l'économie kényane en 2026, mais alerte sur la trajectoire de la dette publique.`),
+      P(`Selon le FMI, les intérêts de la dette ont absorbé 34 % des recettes publiques sur l'exercice budgétaire clos en juin 2026. La dette totale du pays dépasserait, selon plusieurs estimations reprises par la presse kényane, les 13 000 milliards de shillings, soit autour de 70 % du produit intérieur brut - des chiffres qui varient légèrement selon les sources et la période de référence retenue.`),
+      P(`La mission, dirigée par Pablo Lopez-Murphy, pointe aussi des difficultés persistantes de mobilisation des recettes fiscales. Le FMI recommande un effort crédible d'assainissement budgétaire ainsi que des réformes institutionnelles, sans toutefois qu'un nouveau programme de financement avec Nairobi soit à ce stade sur la table : le gouverneur de la banque centrale kényane a indiqué qu'aucune date n'était fixée pour d'éventuelles discussions en ce sens.`),
+      P(`Pour la diaspora kényane, dont les transferts de fonds comptent parmi les principales sources de devises du pays, ce nouvel avertissement du FMI s'ajoute à une série de mises en garde similaires depuis l'échec, fin 2024, d'un précédent programme de 800 millions de dollars.`),
+    ],
+  },
+  {
+    slug: "mayotte-deux-ans-chido-reconstruction-ralentie",
+    title: "Mayotte : deux ans après le cyclone Chido, une reconstruction toujours au ralenti",
+    standfirst:
+      "Logements neufs trop peu nombreux, dossiers de financement bloqués, prêts à taux zéro qui tardent à être débloqués : le bilan dressé mi-décembre reste, selon plusieurs élus locaux, très en deçà des besoins de l'archipel.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-25",
+    reading: 4,
+    tags: ["Mayotte", "Cyclone Chido", "Reconstruction", "Outre-mer"],
+    sources: [
+      { name: "Ministère de l'Intérieur - « Se reconstruire après Chido et Dikeledi : bilan d'étape à Mayotte »", url: "https://www.interieur.gouv.fr/actualites/actualites-du-ministere/se-reconstruire-apres-chido-et-dikeledi-bilan-detape-a-mayotte" },
+      { name: "AFP / Fortuneo - « Deux ans après le cyclone Chido, la reconstruction de Mayotte avance difficilement »", url: "https://bourse.fortuneo.fr/actualites/deux-ans-apres-le-cyclone-chido-la-reconstruction-de-mayotte-avance-difficilement-950224" },
+      { name: "Mayotte Hebdo - « Deux ans après Chido, Mayotte toujours en chantier »", url: "https://www.mayottehebdo.com/actualite/societe/deux-ans-apres-chido-mayotte-toujours-en-chantier/" },
+    ],
+    body: [
+      P(`Le 14 décembre 2024, le cyclone Chido dévastait Mayotte, faisant au moins 40 morts selon le bilan officiel, et des dizaines de disparus. Deux ans plus tard, une dépêche de l'AFP publiée à la mi-décembre 2026 décrit une reconstruction qui « avance difficilement », freinée notamment par des retards de financement : selon le ministère des Outre-mer, 817 logements neufs ont été mis en chantier au cours de l'année 2026, un chiffre jugé très insuffisant au regard de l'ampleur des destructions.`),
+      P(`Le sénateur de Mayotte Saïd Omar Oili, qui a de nouveau interpellé le gouvernement le 9 décembre sur la lenteur des travaux, qualifie ce bilan de « profondément alarmant ». La préfecture a dû engager une revue complète des 309 dossiers financés par le fonds de reconstruction de Mayotte afin d'identifier les blocages qui retardent les versements.`),
+      P(`Sur le terrain, les prêts à taux zéro promis aux ménages sinistrés pour reconstruire leur logement peinent toujours à être débloqués par les banques, selon plusieurs témoignages recueillis localement. Le président de l'association des maires de Mayotte estime par ailleurs que l'enveloppe de reconstruction, de l'ordre de plusieurs milliards d'euros, reste insuffisante face à l'ampleur des dégâts, dans un contexte marqué par la succession de plusieurs ministres des Outre-mer depuis la catastrophe.`),
+      P(`Pour la diaspora mahoraise et comorienne installée en métropole, très mobilisée au lendemain de la catastrophe, ce bilan d'étape confirme un sentiment déjà exprimé un an plus tôt par des chercheurs de l'université de Montpellier : au-delà de l'urgence, la reconstruction structurelle de l'archipel n'a, deux ans après, toujours pas véritablement commencé.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
