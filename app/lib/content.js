@@ -6,6 +6,103 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "haiti-tps-expulsions-cap-haitien-hrw-2026",
+    title: "Haïti : au moins 1 373 personnes expulsées vers Cap-Haïtien depuis la fin du TPS, alerte Human Rights Watch",
+    standfirst:
+      "Dans un rapport publié le 16 décembre, l'ONG documente 17 vols d'expulsion organisés par Washington depuis la fin du statut de protection temporaire, et les dangers qui attendent les personnes renvoyées dans un pays toujours en proie aux gangs.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-26",
+    reading: 4,
+    tags: ["Haïti", "TPS", "Migrations", "États-Unis"],
+    sources: [
+      { name: "Human Rights Watch - « États-Unis : les Haïtiens expulsés luttent pour survivre »", url: "https://www.hrw.org/fr/news/2026/12/16/etats-unis-les-haitiens-expulses-luttent-pour-survivre" },
+      { name: "WLRN - « Human Rights Watch urges halt to U.S. deportations of Haitians as violence worsens in Haiti »", url: "https://www.wlrn.org/immigration/2026-12-16/human-rights-watch-urges-halt-to-u-s-deportations-of-haitians-as-violence-worsens-in-haiti" },
+      { name: "Human Rights Watch - « US Deported Haitians Struggle to Survive »", url: "https://hrw.org/news/2026/12/16/us-deported-haitians-struggle-to-survive" },
+    ],
+    body: [
+      P(`Le 16 décembre 2026, Human Rights Watch a publié un rapport fondé sur des entretiens menés entre octobre et début décembre avec 23 personnes expulsées vers Haïti, alertant sur les risques encourus par les ressortissants haïtiens renvoyés depuis la fin de leur statut de protection temporaire (TPS) aux États-Unis, fin juillet 2026.`),
+      P(`Depuis cette date, 17 vols d'expulsion ont atterri à Cap-Haïtien plutôt qu'à Port-au-Prince, où l'administration fédérale de l'aviation américaine interdit aux appareils de se poser en raison de l'activité des gangs armés - une interdiction prolongée jusqu'en mars 2027. Selon des données du Bureau national de la migration haïtien et de l'Organisation internationale pour les migrations reprises par l'ONG, ces vols ont transporté 1 373 personnes, dont 1 206 hommes, 149 femmes et 18 enfants voyageant en famille, parmi lesquels au moins sept citoyens américains.`),
+      P(`Les personnes interrogées par Human Rights Watch décrivent un pays où la violence des gangs continue de frapper la capitale et sa périphérie, avec un risque d'extorsion aux barrages, des difficultés à se reloger et un accès très limité aux soins ou à un emploi dès l'arrivée.`),
+      P(`L'ONG demande la suspension immédiate des vols d'expulsion et le rétablissement du TPS pour les Haïtiens, dont la prolongation a déjà été votée par la Chambre des représentants mais reste, à ce stade, en attente d'un vote au Sénat américain.`),
+    ],
+  },
+  {
+    slug: "montreal-spvm-racisme-poste-39-enquete-publique",
+    title: "Montréal : nouvelles révélations sur des pratiques racistes au SPVM, la pression monte pour une enquête publique",
+    standfirst:
+      "Des policiers du poste de quartier 39, à Montréal-Nord, auraient conservé des mèches de cheveux de citoyens racisés comme des « trophées ». Après le congédiement de sept agents, Québec solidaire réclame une commission d'enquête publique et indépendante.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-26",
+    reading: 4,
+    tags: ["Racisme", "Police", "Québec", "Canada"],
+    sources: [
+      { name: "CTV News - « 'Completely unacceptable': Montreal police officers allegedly kept dreadlocks in lockers as trophies »", url: "https://www.ctvnews.ca/montreal/article/completely-unacceptable-montreal-police-officers-allegedly-kept-dreadlocks-in-lockers-as-trophies/" },
+      { name: "Gouvernement du Québec - « Allégation de racisme au SPVM : c'est absolument révoltant, réagit Québec solidaire »", url: "https://www.quebec.ca/nouvelles/actualites/details/allegation-de-racisme-au-spvm-cest-absolument-revoltant-reagit-quebec-solidaire-73338" },
+      { name: "Gouvernement du Québec - « Racisme policier et profilage racial : Québec solidaire réclame une commission d'enquête publique »", url: "https://www.quebec.ca/nouvelles/actualites/details/racisme-policier-et-profilage-racial-quebec-solidaire-reclame-une-commission-denquete-publique-73407" },
+      { name: "Narcity - « Racisme au SPVM à Montréal-Nord : on te résume toute l'histoire »", url: "https://www.narcity.com/fr/montreal/racisme-spvm-montreal-nord-resume" },
+    ],
+    body: [
+      P(`Depuis juin 2026, le Service de police de la Ville de Montréal (SPVM) est visé par une série d'allégations de racisme systémique concernant une unité du poste de quartier 39, à Montréal-Nord, un arrondissement à forte population racisée. Selon des révélations relayées par plusieurs médias québécois, des policiers de cette unité auraient conservé dans leurs casiers des mèches de cheveux - tresses ou dreadlocks - coupées à des citoyens lors d'interventions, comme autant de « trophées ».`),
+      P(`L'affaire a conduit au démantèlement de l'unité visée et au congédiement de sept policiers, annoncé en novembre 2026 ; le dossier a depuis été transmis au Directeur des poursuites criminelles et pénales pour d'éventuelles suites judiciaires.`),
+      P(`De nouvelles révélations début décembre ont relancé la mobilisation. Le 3 décembre, Québec solidaire a jugé la situation « absolument révoltante » et répété que les congédiements ne suffisaient pas, à eux seuls, à régler un problème de racisme systémique. Le 8 décembre, le parti a réclamé une commission d'enquête publique et indépendante, élargie à l'ensemble des corps policiers visés par des plaintes de profilage racial - une demande également portée, depuis juin, par une lettre rassemblant près de 800 signataires.`),
+      P(`La première ministre du Québec, Christine Fréchette, n'a pas fermé la porte à une enquête publique sans toutefois en annoncer une à ce stade. Le Parti libéral du Québec propose de confier l'enquête à la Sûreté du Québec, tandis que la mairesse de Montréal, Soraya Martinez Ferrada, a elle aussi demandé un examen indépendant du dossier.`),
+    ],
+  },
+  {
+    slug: "can-2027-ouganda-stade-namboole-retard",
+    title: "CAN 2027 : l'Ouganda course contre la montre pour achever le stade Mandela de Namboole",
+    standfirst:
+      "À six mois du coup d'envoi, le principal stade ougandais de la Coupe d'Afrique des nations affiche un taux de réalisation de 80 %. La livraison, promise pour le 31 décembre, est désormais annoncée fin janvier 2027.",
+    volet: "sport",
+    kind: "info",
+    author: "La rédaction",
+    role: "Sport",
+    date: "2026-12-26",
+    reading: 3,
+    tags: ["CAN 2027", "Ouganda", "Football"],
+    sources: [
+      { name: "Le Matin (Maroc) - « CAN 2027 : l'Ouganda met les bouchées doubles pour rattraper son retard »", url: "https://lematin.ma/sports/can-2027-louganda-met-les-bouchees-doubles-pour-rattraper-son-retard/382664" },
+      { name: "Nation Media Group - « Uganda races against time to have Namboole stadium ready for 2027 AFCON »", url: "https://nation.africa/kenya/sports/football/uganda-races-against-time-to-have-namboole-stadium-ready-for-2027-afcon-5612838" },
+      { name: "Africa Top Sports - « CAN 2027 / Ouganda : le gouvernement en colère face aux retards »", url: "https://africatopsports.com/football/can-2027-ouganda-le-gouvernement-en-colere-face-aux-retards/" },
+    ],
+    body: [
+      P(`À moins de six mois du coup d'envoi de la CAN 2027 (19 juin - 17 juillet), coorganisée par le Kenya, la Tanzanie et l'Ouganda, le chantier du stade Mandela, à Namboole, dans l'agglomération de Kampala, reste le principal point de tension côté ougandais. Selon le ministre des Sports Peter Ogwang, cité le 23 décembre par le site marocain Le Matin, le stade de Hoima est désormais achevé et celui d'Akii-Bua affiche un taux de réalisation de 96 %, contre 80 % pour Namboole.`),
+      P(`L'échéance du 31 décembre 2026, que les autorités ougandaises s'étaient elles-mêmes fixée pour la livraison de Namboole, doit être reportée à la fin du mois de janvier 2027 - un nouveau glissement dans un chantier déjà marqué par plusieurs reports depuis son lancement. Les travaux se poursuivent nuit et jour pour tenter de tenir ce nouveau délai.`),
+      P(`Le gouvernement ougandais a publiquement fait part de son agacement face à la lenteur des travaux, selon le site spécialisé Africa Top Sports, tandis que la presse régionale décrit un pays en course contre la montre pour que son enceinte principale soit homologuée à temps par la Confédération africaine de football.`),
+      P(`L'enjeu dépasse le seul calendrier sportif : un retard prolongé exposerait l'Ouganda à voir une partie de ses matches délocalisés vers le Kenya ou la Tanzanie, les deux autres pays hôtes, ce qui priverait Kampala d'une partie des retombées économiques et symboliques attendues de cette CAN organisée à trois.`),
+    ],
+  },
+  {
+    slug: "cote-ivoire-budget-2027-croissance-senat",
+    title: "Côte d'Ivoire : le budget 2027 fixé à 18 466 milliards de FCFA, pari sur 6,6 % de croissance",
+    standfirst:
+      "Le Sénat a adopté à l'unanimité, le 11 décembre, un budget en hausse de 6,4 % par rapport à 2026, avec l'ambition de ramener le déficit public à 3,5 % du PIB et de lancer un fonds souverain.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-26",
+    reading: 4,
+    tags: ["Côte d'Ivoire", "Budget", "Croissance"],
+    sources: [
+      { name: "KOACI - « Côte d'Ivoire : budget 2027, Adama Coulibaly annonce aux sénateurs une enveloppe de 18 466 milliards FCFA et mise sur 6,6 % de croissance »", url: "https://www.koaci.com/article/2026/12/07/cote-divoire/economie/cote-divoire-budget-2027-adama-coulibaly-annonce-aux-senateurs-une-enveloppe-de-18-466-milliards-fcfa-et-mise-sur-66-de-croissance_203430.html" },
+      { name: "KOACI - « Côte d'Ivoire : budget 2027, 18 466,1 milliards FCFA, le Sénat valide à l'unanimité le projet du gouvernement »", url: "https://www.koaci.com/article/2026/12/11/cote-divoire/politique/cote-divoire-budget-2027-18-4661-milliards-fcfa-le-senat-valide-a-lunanimite-le-projet-du-gouvernement_203584.html" },
+      { name: "Fraternité Matin - « Finances publiques, exercice budgétaire 2027 : le budget passe à 18 466,1 milliards de FCFA »", url: "https://www.fratmat.info/article/2645779/politique/finances-publiques-exercice-budgetaire-2027le-budget-passe-a-18-4661-milliards-de-fcfa" },
+    ],
+    body: [
+      P(`Le Sénat ivoirien a adopté à l'unanimité, le 11 décembre 2026, le projet de budget de l'État pour 2027, arrêté à 18 466,1 milliards de FCFA (environ 28,15 milliards d'euros), ainsi que son annexe fiscale, au terme de quatre jours d'examen des budgets ministériels.`),
+      P(`Présenté aux sénateurs le 7 décembre par le ministre de l'Économie, des Finances et du Budget, Adama Coulibaly, ce budget progresse de 6,4 % par rapport à l'enveloppe 2026 (17 350 milliards de FCFA) et repose sur une hypothèse de croissance économique de 6,6 % pour 2027, avec une trajectoire moyenne de 6,8 % visée sur la période 2027-2029.`),
+      P(`Le gouvernement table sur une réduction progressive du déficit budgétaire à 3,5 % du PIB et sur des recettes fiscales de 10 496 milliards de FCFA. Les dépenses d'investissement représentent 25,1 % de l'enveloppe globale, soit 4 638,4 milliards de FCFA, et une dotation de 100 milliards de FCFA doit permettre de lancer le Fonds souverain de Côte d'Ivoire.`),
+      P(`Pour la diaspora ivoirienne et les investisseurs qui suivent l'une des économies les plus dynamiques d'Afrique de l'Ouest, ce budget confirme une trajectoire de croissance soutenue depuis plusieurs années : en juin 2026, l'agence de notation Fitch avait confirmé la note souveraine du pays à BB, assortie d'une perspective stable.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
