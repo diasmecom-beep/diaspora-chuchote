@@ -6,6 +6,79 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "cote-ivoire-diaspora-bonds-900-milliards-2027",
+    title: "Côte d'Ivoire : les premiers « Diaspora Bonds » attendus au premier trimestre 2027",
+    standfirst:
+      "Abidjan prépare un emprunt obligataire réservé à ses ressortissants de l'étranger pour financer une partie du Plan national de développement 2026-2030. Devise, durée et rendement restent à arrêter, à l'issue d'une consultation menée via les consulats.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-26",
+    reading: 4,
+    tags: ["Côte d'Ivoire", "Diaspora bond", "PND 2026-2030"],
+    sources: [
+      { name: "APA News - « RCI : des Diaspora Bonds seront émis au 1er trimestre 2027 »", url: "https://fr.apanews.net/diplomacy/rci-des-diaspora-bonds-seront-emis-au-1er-trimestre-2027/" },
+      { name: "Capmad - « Côte d'Ivoire : le gouvernement actera ses premiers « Diaspora Bonds » au 1er trimestre 2027 »", url: "https://www.capmad.com/article/cote-divoire-le-gouvernement-actera-ses-premiers-diaspora-bonds-au-1er-trimestre-2027" },
+      { name: "Agence ivoirienne de presse (AIP) - « PND 2026-2030 : le gouvernement veut faire de la diaspora un moteur du développement économique de la Côte d'Ivoire »", url: "https://www.aip.ci/aip-inter-pnd-2026-2030-le-gouvernement-veut-faire-de-la-diaspora-un-moteur-du-developpement-economique-de-la-cote-divoire/" },
+      { name: "NotreAfrik - « Diaspora bond ivoirien : 900 milliards FCFA visés en 2027 »", url: "https://notreafrik.com/diaspora-bond-cote-divoire-pnd/" },
+    ],
+    body: [
+      P(`Le ministère ivoirien du Plan et du Développement confirme la préparation d'un emprunt obligataire réservé à la diaspora - un « Diaspora Bond » - dont le lancement est désormais annoncé pour le premier trimestre 2027. L'instrument doit contribuer au financement du Plan national de développement (PND) 2026-2030, chiffré à environ 114 838 milliards de FCFA d'investissements.`),
+      P(`Le montant indicatif avancé par plusieurs sources ivoiriennes est de 900 milliards de FCFA, un chiffre qui renvoie au volume des transferts annuels de la diaspora ivoirienne vers le pays. L'objectif affiché par les autorités est de canaliser une partie de cette épargne, jusqu'ici surtout orientée vers l'immobilier et la consommation des ménages, vers des projets structurants alignés sur le PND.`),
+      P(`Les paramètres précis de l'émission restent cependant à fixer. Une note diffusée par le consulat général de Côte d'Ivoire à New York indique qu'une enquête a été menée auprès des Ivoiriens de l'étranger pour éclairer le choix de la devise, de la durée et du rendement attendu, ainsi que les canaux de souscription envisagés. Ni le montant définitif, ni le coupon, ni la maturité n'ont été arrêtés à ce stade.`),
+      P(`Pour les autorités ivoiriennes, ce futur emprunt doit venir compléter les instruments déjà mobilisés pour financer le PND - eurobonds et emprunt « samouraï » notamment - tout en offrant à la diaspora un placement patriotique. D'autres pays de la région, comme le Burkina Faso, ont déjà testé ce type d'instrument, avec des taux proposés de 6,75 % à 6,85 % selon la maturité.`),
+    ],
+  },
+  {
+    slug: "haiti-carrefour-isolee-msf-ocha-decembre-2026",
+    title: "Haïti : à Carrefour, des centaines de milliers d'habitants isolés par l'offensive contre les gangs",
+    standfirst:
+      "L'ONU évalue à 340 000 le nombre de personnes ayant besoin d'une aide urgente après trois semaines d'opérations militaires dans cette commune de la périphérie de Port-au-Prince. Médecins sans frontières a dû évacuer son centre d'urgence fin novembre.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-26",
+    reading: 4,
+    tags: ["Haïti", "Carrefour", "Crise humanitaire", "Gangs"],
+    sources: [
+      { name: "Le Temps - « En Haïti, 340 000 personnes ont besoin d'une aide urgente, dit l'ONU »", url: "https://www.letemps.ch/monde/en-haiti-340-000-personnes-ont-besoin-d-une-aide-urgente-dit-l-onu" },
+      { name: "EWN - « 'Urgent assistance' needed for 340,000 people in Haiti: UN »", url: "https://www.ewn.co.za/2026/12/24/urgent-assistance-needed-for-340-000-people-in-haiti-un" },
+      { name: "Médecins Sans Frontières - « Haiti: Carrefour residents face isolation and violence »", url: "https://www.doctorswithoutborders.org/latest/haiti-carrefour-residents-face-isolation-and-violence" },
+    ],
+    body: [
+      P(`Trois semaines après le lancement d'une vaste offensive des forces de sécurité contre les gangs armés à Carrefour, commune côtière d'environ 500 000 habitants de l'agglomération de Port-au-Prince, l'ONU estime qu'environ 340 000 personnes y ont besoin d'une aide urgente. Le Bureau de la coordination des affaires humanitaires (OCHA) a annoncé un plan de 60 millions de dollars destiné à venir en aide à 184 000 d'entre elles.`),
+      P(`Carrefour, qui était sous le contrôle quasi total des gangs depuis 2024, est le théâtre d'une opération à laquelle participent notamment des soldats salvadoriens envoyés fin octobre à l'appel des autorités haïtiennes. Plus de 39 000 personnes ont fui la zone des combats, selon les Nations unies, tandis que les routes terrestres et maritimes restent en grande partie coupées pour celles qui demeurent sur place.`),
+      P(`Médecins sans frontières, qui avait rouvert son centre d'urgence à Carrefour en mai 2026, a dû évacuer l'ensemble de ses activités sur ce site le 28 novembre en raison des risques liés aux combats. L'organisation alerte sur l'isolement de centaines de milliers d'habitants, alors que les autres hôpitaux de référence de la commune sont également fermés, à l'exception d'un établissement sans capacité chirurgicale.`),
+      P(`Cette crise s'ajoute à une année 2026 déjà marquée, pour la diaspora haïtienne, par la fin du statut de protection temporaire aux États-Unis et la reprise des vols d'expulsion vers Cap-Haïtien. Elle alimente l'inquiétude de familles installées en Amérique du Nord, en Europe ou dans la Caraïbe, pour qui les nouvelles de proches restés à Port-au-Prince et dans sa périphérie se font plus rares à mesure que les communications se dégradent.`),
+    ],
+  },
+  {
+    slug: "loftyinc-alpha-fund-60-millions-startups-africaines",
+    title: "Capital-risque : LoftyInc Capital boucle un fonds de 60 millions de dollars pour les start-up africaines",
+    standfirst:
+      "Porté par un fondateur nigérian de la diaspora technologique, ce quatrième véhicule du fonds panafricain vise à combler le « graduation gap » qui empêche les jeunes pousses de passer de l'amorçage à la Série A.",
+    volet: "innovation",
+    kind: "info",
+    author: "La rédaction",
+    role: "Innovation",
+    date: "2026-12-26",
+    reading: 4,
+    tags: ["Capital-risque", "Start-up", "Afrique", "Diaspora tech"],
+    sources: [
+      { name: "TechEconomy - « LoftyInc Capital closes $60 million fund for African startups »", url: "https://techeconomy.ng/loftyinc-capital-60-million-fund-african-startups" },
+      { name: "Pulse2 - « LoftyInc Raises More Than $60 Million To Help African Startups Reach Series A »", url: "https://pulse2.com/loftyinc-raises-more-than-60-million-to-help-african-startups-reach-series-a/" },
+      { name: "allAfrica - « LoftyInc Capital clôture un fonds de 60 millions de dollars destiné à soutenir les start-ups africaines »", url: "https://fr.allafrica.com/stories/202612030576.html" },
+    ],
+    body: [
+      P(`La société de capital-risque panafricaine LoftyInc Capital a annoncé la clôture de son quatrième fonds, baptisé Alpha, à plus de 60 millions de dollars. Ce véhicule cible des start-up actives dans l'infrastructure économique du continent : logistique, mobilité, technologies destinées aux entreprises, paiements et cybersécurité.`),
+      P(`Fondée par Idris Ayodeji Bello, entrepreneur nigérian lui-même issu de la diaspora technologique africaine, LoftyInc décrit l'ambition du fonds comme celle de combler le « graduation gap » : ce passage délicat, pour une jeune pousse africaine, entre un tour d'amorçage réussi et l'accès à une Série A, faute d'investisseurs locaux capables de suivre sur des tickets plus importants. Alpha prévoit d'investir dans au moins vingt entreprises d'ici 2029, avec un ticket moyen d'environ un million de dollars.`),
+      P(`Le tour de table associe des investisseurs institutionnels, dont le groupe français Bpifrance via son véhicule Averroès Africa Ventures, aux côtés du Ci Gaba Fund of Funds. Il fait suite à un premier closing de 43 millions de dollars annoncé en mars 2025, et le portefeuille du fonds compte déjà neuf entreprises réparties entre l'Égypte, le Maroc, la Tunisie, la Guinée, le Nigeria, le Kenya et l'Afrique du Sud.`),
+      P(`Pour l'écosystème entrepreneurial africain, où plusieurs centaines de levées de fonds ont été recensées en 2026, cette clôture illustre une tendance de fond : l'arrivée d'investisseurs institutionnels européens aux côtés de fonds panafricains fondés par des membres de la diaspora, pour tenter de fixer sur le continent des start-up jusqu'ici tentées de se domicilier ailleurs une fois la Série A en vue.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
