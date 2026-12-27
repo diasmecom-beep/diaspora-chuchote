@@ -6,6 +6,57 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "rdc-inondations-kinshasa-decembre-2026",
+    title: "RDC : au moins 115 morts dans des inondations meurtrières à Kinshasa",
+    standfirst:
+      "Quatre jours de pluies diluviennes ont emporté des routes et enseveli des habitations sous la boue dans la capitale congolaise. Plus de 5 600 ménages sont touchés, dans une ville habituée à ces catastrophes récurrentes.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-27",
+    reading: 4,
+    featured: "top",
+    tags: ["RDC", "Catastrophe climatique", "Kinshasa"],
+    sources: [
+      { name: "DH / La Libre (AFP) - « Pluies diluviennes en RDC : au moins 115 morts et 12 disparus à Kinshasa »", url: "https://www.dhnet.be/actu/monde/2026/12/25/catastrophe-humanitaire-en-rdc-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa-LTGFHJ6VGREVZB6WKZ27YCDP2A/" },
+      { name: "Al Jazeera - « Floods kill at least 115 in DR Congo's capital, affecting 5,600 households »", url: "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households" },
+      { name: "Anadolu Ajansı - « Floods kill 115 in DR Congo, 12 remain missing »", url: "https://www.aa.com.tr/en/africa/floods-kill-115-in-dr-congo-12-remain-missing/4170593" },
+      { name: "OMS Afrique - « RDC : se reconstruire après les inondations »", url: "https://www.afro.who.int/fr/countries/democratic-republic-of-congo/news/rdc-se-reconstruire-apres-les-inondations" },
+    ],
+    body: [
+      P(`Depuis le 20 décembre, des pluies diluviennes se sont abattues quatre jours durant sur Kinshasa, emportant des routes et ensevelissant des habitations sous la boue. Le bilan provisoire communiqué par les autorités congolaises, relayé par l'AFP, fait état d'au moins 115 morts et 12 disparus ; 81 décès ont été recensés dans la seule nuit du 23 au 24 décembre, dont 34 dans le quartier de Matadi Kibala, commune de Mont-Ngafula.`),
+      P(`Plus de 5 600 ménages seraient touchés selon les autorités provinciales citées par Al Jazeera. Quelques jours plus tôt, le 22 décembre, des glissements de terrain distincts avaient déjà fait une vingtaine de morts, dont huit enfants, aux abords de la capitale. D'autres inondations avaient frappé en novembre les provinces du Tanganyika, du Sud-Ubangi, de l'Équateur et de la Tshopo.`),
+      P(`Mégalopole d'environ 17 millions d'habitants, Kinshasa subit régulièrement des épisodes de ce type - un précédent comparable, en décembre 2022, avait fait au moins 120 morts. Urbanisation non maîtrisée, érosion des collines et réseaux d'évacuation des eaux défaillants sont régulièrement pointés du doigt par les organisations humanitaires. L'OMS appuie désormais le ministère de la Santé pour prévenir les risques épidémiques, notamment de choléra, dans les zones sinistrées.`),
+      P(`Pour la diaspora congolaise, particulièrement nombreuse en France, en Belgique et au Canada, chaque nouvel épisode ravive les collectes de solidarité et relance, une fois de plus, la question de la prévention d'un risque pourtant bien identifié.`),
+    ],
+  },
+  {
+    slug: "senegal-fmi-sonko-faye-tensions-decembre-2026",
+    title: "Sénégal : l'accord avec le FMI ravive la fracture entre Diomaye Faye et Sonko",
+    standfirst:
+      "Le conseil d'administration du Fonds a approuvé le 21 décembre un nouveau programme de 2,1 milliards de dollars sur trois ans. Le président a salué un signal de confiance retrouvé ; Ousmane Sonko, écarté de Matignon en mai, conteste la méthode et met en garde sur le coût social.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-27",
+    reading: 5,
+    tags: ["Sénégal", "FMI", "Dette publique"],
+    sources: [
+      { name: "Financial Afrik - « Breaking news. Sénégal : le FMI approuve le programme de 2,1 milliards de dollars sur trois ans »", url: "https://www.financialafrik.com/2026/12/22/breaking-news-senegal-le-fmi-approuve-le-programme-de-21-milliards-de-dollars-sur-trois-ans/" },
+      { name: "The Guardian (Nigeria) - « Senegal: Sonko condemns IMF's $2bn loan approval »", url: "https://guardian.ng/news/world/africa/senegal-sonko-condemns-imfs-2bn-loan-approval/" },
+      { name: "Wakat Séra - « Sénégal : Sonko conteste l'accord de 2 milliards de dollars avec le FMI et accentue son bras de fer avec Diomaye Faye »", url: "https://www.wakatsera.com/senegal-sonko-conteste-laccord-de-2-milliards-de-dollars-avec-le-fmi-et-accentue-son-bras-de-fer-avec-diomaye-faye/" },
+      { name: "Alwihda Info - « Sénégal : un accord avec le FMI à 2 milliards $ ravive les tensions entre Bassirou Diomaye Faye et Sonko »", url: "https://www.alwihdainfo.com/senegal-un-accord-avec-le-fmi-a-2-milliards-ravive-les-tensions-entre-bassirou-diomaye-faye-et-sonko/" },
+    ],
+    body: [
+      P(`Le 21 décembre 2026, le conseil d'administration du FMI a approuvé un nouveau programme triennal en faveur du Sénégal : une facilité élargie de crédit d'environ 2,1 milliards de dollars, assortie d'un premier décaissement immédiat de l'ordre de 370 millions de dollars. Le président Bassirou Diomaye Faye y a vu un « signal de confiance » retrouvé des partenaires internationaux, après la crise ouverte en 2024 par la découverte d'une sous-déclaration de la dette publique sous l'administration précédente.`),
+      P(`L'accord a cependant ravivé les tensions au sommet de l'État. Ousmane Sonko, écarté de la primature le 22 mai 2026 et devenu depuis président de l'Assemblée nationale, a dit regretter que l'institution ait été tenue à l'écart de la préparation du programme : « on n'adopte pas un budget par décret », a-t-il déclaré, demandant au gouvernement de s'expliquer publiquement sur les conditions posées par le Fonds.`),
+      P(`Sans se dire hostile à l'institution - « nous ne sommes pas des adversaires ou des ennemis du FMI », a-t-il précisé -, l'ancien Premier ministre a mis en garde contre de nouvelles mesures fiscales et une possible hausse généralisée des prix de l'énergie à partir de 2027, en lien avec la pression sur les subventions. Il a par ailleurs revendiqué la paternité des résultats budgétaires salués par le Fonds, obtenus selon lui par son propre gouvernement entre 2024 et le premier semestre 2026.`),
+      P(`Pour la diaspora sénégalaise, régulièrement sollicitée via les emprunts obligataires ou les transferts de fonds pour soutenir les finances publiques du pays, cette fracture au sommet de l'État interroge sur la lisibilité d'une trajectoire budgétaire déjà fragilisée par le scandale de la dette cachée.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
