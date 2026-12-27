@@ -6,6 +6,106 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  // ─────────────────────  VEILLE DU 27/12/2026 (MATIN)  ─────────────────────
+  {
+    slug: "haiti-onu-340000-personnes-aide-urgente-2026",
+    title: "Haïti : l'ONU alerte sur 340 000 personnes ayant besoin d'une aide urgente",
+    standfirst:
+      "Trois semaines après le lancement d'une vaste offensive sécuritaire contre les gangs à Port-au-Prince, les Nations unies signalent une aggravation de la crise humanitaire, notamment autour du quartier de Carrefour.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-27",
+    reading: 4,
+    tags: ["Haïti", "Crise humanitaire", "ONU"],
+    sources: [
+      { name: "Le Temps (AFP) - « En Haïti, 340 000 personnes ont besoin d'une aide urgente, dit l'ONU »", url: "https://www.letemps.ch/monde/en-haiti-340-000-personnes-ont-besoin-d-une-aide-urgente-dit-l-onu" },
+      { name: "EWN - « 'Urgent assistance' needed for 340,000 people in Haiti: UN »", url: "https://www.ewn.co.za/2026/12/24/urgent-assistance-needed-for-340-000-people-in-haiti-un" },
+      { name: "Noovo Info - « Haïti : 340 000 personnes ont besoin d'une aide urgente, alerte l'ONU »", url: "https://www.noovo.info/nouvelles/international/article/haiti-340-000-personnes-ont-besoin-dune-aide-urgente-alerte-lonu/" },
+      { name: "International Rescue Committee - « Haiti: 30,000 flee homes in 2 days as violence spreads beyond Port-au-Prince »", url: "https://www.rescue.org/press-release/haiti-30000-flee-homes-2-days-violence-spreads-beyond-port-au-prince" },
+    ],
+    body: [
+      P(`L'ONU a alerté le 23 décembre sur la situation d'environ 340 000 personnes ayant besoin d'une « aide urgente » en Haïti, trois semaines après le début d'une vaste offensive menée par les forces de sécurité haïtiennes, appuyées par des soldats salvadoriens envoyés par le président Nayib Bukele, contre les gangs qui contrôlent une partie de Port-au-Prince.`),
+      P(`Le quartier de Carrefour, au sud de la capitale, concentre une bonne part de cette détresse : selon l'International Rescue Committee, plus de 30 000 personnes en ont fui les combats en l'espace de deux jours à la mi-décembre, un nombre qui aurait presque doublé entre le 13 et le 15 décembre selon d'autres décomptes onusiens. Les déplacés peinent à accéder à l'eau potable, à la nourriture et aux soins.`),
+      P(`L'ONU indique vouloir déployer des distributions de vivres et de biens de première nécessité dans les deux secteurs les plus touchés par l'opération. Le recours à des soldats étrangers dans cette offensive, inédit par son ampleur, inquiète par ailleurs certains observateurs des droits humains, qui s'interrogent sur les méthodes employées.`),
+      P(`Cette alerte s'ajoute à une série de rapports des Nations unies et d'organisations humanitaires qui, depuis l'été, documentent une dégradation continue de la situation sécuritaire et sanitaire en Haïti, sur fond de poursuite des expulsions de ressortissants haïtiens depuis les États-Unis.`),
+    ],
+  },
+  {
+    slug: "outre-mer-passeport-retour-billet-pris-en-charge-2027",
+    title: "Outre-mer : le « passeport pour le retour » doit entrer en vigueur le 1ᵉʳ janvier",
+    standfirst:
+      "Un arrêté publié mi-décembre fixe les modalités de cette nouvelle aide à la mobilité professionnelle : billet d'avion pris en charge et allocation d'installation pour les ultramarins de l'Hexagone qui rentrent travailler au pays.",
+    volet: "emploi",
+    kind: "info",
+    author: "La rédaction",
+    role: "Emploi",
+    date: "2026-12-27",
+    reading: 4,
+    tags: ["Outre-mer", "Mobilité", "LADOM"],
+    sources: [
+      { name: "Outremers360 - « Outre-mer : le passeport retour prêt début 2027 sous condition d'un budget »", url: "https://outremers360.com/bassin-atlantique-appli/outre-mer-le-passeport-retour-pret-debut-2027-sous-condition-dun-budget" },
+      { name: "Outremers360 - « Outre-mer : jusqu'à 3 700 euros d'allocation pour faciliter le retour en 2027 »", url: "https://outremers360.com/bassin-atlantique-appli/outre-mer-jusqua-3-700-euros-dallocation-pour-faciliter-le-retour-en-2027" },
+      { name: "Econostrum - « Jusqu'à 3 700 euros pour rentrer vivre en outre-mer : qui pourra toucher cette nouvelle aide ? »", url: "https://econostrum.info/3-700-euros-pour-rentrer-en-outre-mer/" },
+      { name: "LNC.nc - « Un billet d'avion pris en charge à 100 % pour revenir travailler au pays »", url: "https://www.lnc.nc/article/un-billet-d-avion-pris-en-charge-a-100-pour-revenir-travailler-au-pays" },
+    ],
+    body: [
+      P(`Un arrêté signé le 14 décembre fixe les modalités du « passeport pour le retour », une nouvelle aide à la mobilité professionnelle destinée aux ultramarins installés dans l'Hexagone qui souhaitent rentrer dans leur territoire d'origine pour y occuper un emploi, créer ou reprendre une entreprise. Son entrée en vigueur est fixée au 1ᵉʳ janvier 2027, après plusieurs mois où la ministre des Outre-mer Naïma Moutchou en avait conditionné le lancement au vote du budget.`),
+      P(`Concrètement, LADOM (l'Agence de l'outre-mer pour la mobilité) prend en charge directement le billet d'avion aller simple, dans la classe tarifaire la plus économique disponible, sans avance de frais pour le bénéficiaire. S'y ajoute une allocation d'installation forfaitaire de 1 500 euros, pouvant être complétée par une prise en charge des frais de déménagement, jusqu'à 3 700 euros au total.`),
+      P(`Le dispositif est réservé à des publics ciblés : il s'adresse en priorité aux personnes ayant déjà bénéficié, par le passé, d'un passeport mobilité pour étudier ou se former hors de leur territoire, et son octroi est soumis à des conditions de ressources dont le détail doit encore être précisé par LADOM.`),
+      P(`Ce « passeport retour » s'inscrit dans un paquet plus large de trois nouvelles aides à la mobilité pour les ultramarins, annoncées en 2026 pour tenter de répondre à une demande récurrente des élus d'outre-mer : faciliter financièrement le retour au pays, plutôt que seulement le départ vers l'Hexagone.`),
+    ],
+  },
+  {
+    slug: "aes-forum-diaspora-ouagadougou-haut-conseil-2026",
+    title: "Sahel : l'Alliance des États (Mali, Burkina Faso, Niger) veut doter sa diaspora d'un « Haut Conseil »",
+    standfirst:
+      "Réuni les 18 et 19 décembre à Ouagadougou, le premier forum de la diaspora de la confédération sahélienne a recommandé la création d'une instance dédiée aux ressortissants des trois pays établis à l'étranger.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-27",
+    reading: 4,
+    tags: ["Sahel", "AES", "Diaspora"],
+    sources: [
+      { name: "Sidwaya - « Forum de la diaspora AES : une dynamique commune au service du développement confédéral »", url: "https://www.sidwaya.info/2026/12/21/forum-de-la-diaspora-aes-une-dynamique-commune-au-service-du-developpement-confederal/" },
+      { name: "Wakat Séra - « Forum de la diaspora AES : une dynamique commune au service du développement confédéral »", url: "https://www.wakatsera.com/forum-de-la-diaspora-aes-une-dynamique-commune-au-service-du-developpement-confederal/" },
+      { name: "APA News - « AES : vers la création d'un Haut Conseil de la diaspora »", url: "https://fr.apanews.net/diplomacy/aes-vers-la-creation-dun-haut-conseil-de-la-diaspora/" },
+      { name: "La Nouvelle Tribune - « Sommet de l'AES : CEDEAO, banque commune, sécurité, les décisions prises à Ouagadougou »", url: "https://lanouvelletribune.info/2026/12/sommet-de-laes-cedeao-banque-commune-securite-les-decisions-prises-a-ouagadougou/" },
+    ],
+    body: [
+      P(`Le premier forum de la diaspora de l'Alliance des États du Sahel (AES) - qui réunit le Mali, le Burkina Faso et le Niger depuis leur rupture avec la CEDEAO - s'est tenu les 18 et 19 décembre à Ouagadougou. Il a rassemblé des ressortissants des trois pays établis à l'étranger, invités à réfléchir à une meilleure organisation et une meilleure valorisation du potentiel de cette diaspora confédérale.`),
+      P(`Principale recommandation issue des travaux : la création d'un « Haut Conseil de la diaspora » de l'AES. Selon l'agence panafricaine APA, les ministres concernés ont déjà examiné un projet de texte définissant les missions et le fonctionnement de cette instance, et se sont engagés à poursuivre les consultations avec les communautés concernées avant sa mise en place effective.`),
+      P(`Les participants ont également recommandé la constitution d'un registre confédéral des compétences et la mise en place d'une plateforme numérique commune, destinés à mieux recenser et mobiliser les savoir-faire des Maliens, Burkinabè et Nigériens de l'étranger.`),
+      P(`Ce forum précède de quelques jours le troisième sommet des chefs d'État de l'AES, tenu le 23 décembre à Ouagadougou, où la diaspora a figuré parmi les priorités affichées aux côtés de la culture et du sport - signe de l'ambition de la confédération de consolider ses institutions propres, alors que tout retour des trois pays au sein de la CEDEAO reste écarté par les deux parties.`),
+    ],
+  },
+  {
+    slug: "usa-fin-reunification-familiale-haiti-caraibes-2026",
+    title: "États-Unis : Washington met fin aux programmes de réunification familiale pour Haïtiens et six autres nationalités",
+    standfirst:
+      "Le Department of Homeland Security a annoncé la fin des « Family Reunification Parole » pour sept pays, dont Haïti et Cuba, effective depuis le 11 décembre. Des associations caribéennes dénoncent une décision supplémentaire fragilisant les familles séparées.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-27",
+    reading: 4,
+    tags: ["États-Unis", "Haïti", "Immigration"],
+    sources: [
+      { name: "Jamaica Observer - « Caribbean advocates condemn US termination of family reunification programmes »", url: "https://www.jamaicaobserver.com/2026/12/12/caribbean-advocates-condemn-us-termination-family-reunification-programmes/" },
+      { name: "News in America - « U.S. Ends Family Reunification Programs for Seven Countries »", url: "https://newsinamerica.com/en/headlinenews/2026/u-s-ends-family-reunification-programs-for-seven-countries/" },
+      { name: "Caribbean National Weekly - « United States Ends 'Haitian Family Reunification Parole Programme' »", url: "https://www.caribbeannationalweekly.com/caribbean-breaking-news-featured/united-states-ends-haitian-family-reunification-parole-programme/" },
+    ],
+    body: [
+      P(`Le Department of Homeland Security (DHS) américain a annoncé, le 10 décembre, la fin des programmes de « Family Reunification Parole » (FRP) pour sept pays - Colombie, Cuba, Équateur, El Salvador, Guatemala, Haïti et Honduras - avec une entrée en vigueur fixée au 11 décembre 2026. Cette décision remplace un avis publié en décembre 2025, dont la mise en œuvre avait été partiellement bloquée par une cour fédérale en janvier 2026.`),
+      P(`Pour Haïti, ce programme remontait à 2014 : il permettait à des citoyens ou résidents permanents américains de faire venir certains membres de leur famille pendant l'instruction de leur demande de visa, afin d'éviter une longue séparation. Le dispositif souffrait déjà de retards importants, aggravés par la fermeture des services consulaires américains en Haïti.`),
+      P(`Le DHS justifie cette décision par des motifs de fraude et de sécurité nationale. Des organisations de défense des migrants caribéens, citées notamment par le Jamaica Observer, ont dénoncé un nouveau coup porté à la réunification familiale pour les diasporas haïtienne et cubaine, déjà fragilisées par la fin du statut de protection temporaire (TPS) pour plusieurs nationalités cette année.`),
+      P(`Cette mesure s'ajoute à une série de restrictions migratoires américaines touchant des ressortissants caribéens et africains en 2026 - fins de TPS, limitations de voyage, accords d'expulsion vers des pays tiers - qui redessinent, pièce par pièce, les voies légales d'installation aux États-Unis pour ces diasporas.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",

@@ -15,10 +15,14 @@ const OUT_DIR = path.join(ROOT, "public", "veille");
 const CREDITS = path.join(ROOT, "app", "lib", "photos.json");
 const FORCE = process.argv.includes("--force");
 const ONLY = (process.argv.find((a) => a.startsWith("--only=")) || "").slice(7).split(",").filter(Boolean);
-const UA = "diaspora-chuchote/1.0 (https://diaspora-chuchote.vercel.app; diasmecom@gmail.com)";
+const UA = `diaspora-chuchote/1.0 (https://diaspora-chuchote.vercel.app${process.env.FETCH_PHOTOS_CONTACT ? `; ${process.env.FETCH_PHOTOS_CONTACT}` : ""})`;
 
 // Termes de recherche Wikimedia Commons par slug (sinon : tags puis titre).
 const QUERIES = {
+  "haiti-onu-340000-personnes-aide-urgente-2026": "Port-au-Prince Haiti street",
+  "outre-mer-passeport-retour-billet-pris-en-charge-2027": "airport departure plane",
+  "aes-forum-diaspora-ouagadougou-haut-conseil-2026": "Ouagadougou Burkina Faso city",
+  "usa-fin-reunification-familiale-haiti-caraibes-2026": "airport immigration terminal",
   "nahel-cassation-requalification-2026": "courthouse France building",
   "miss-univers-2025-polemiques-olivia-yace": "beauty pageant stage",
   "ouragan-melissa-caraibes-reconstruction": "hurricane damage Caribbean",
