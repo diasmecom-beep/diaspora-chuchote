@@ -6,6 +6,104 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "kenya-sifuna-diaspora-etats-unis-financement-2027",
+    title: "Kenya 2027 : les présidentiables partent chercher argent et légitimité dans la diaspora américaine",
+    standfirst:
+      "L'opposant Edwin Sifuna a bouclé une tournée de deux semaines aux États-Unis pour mobiliser les Kényans de l'étranger avant la présidentielle de 2027. Gachagua et Kalonzo courtisent la même diaspora, selon la presse kényane.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-28",
+    reading: 4,
+    tags: ["Kenya", "Diaspora", "Élection 2027"],
+    sources: [
+      { name: "Nation Africa - « US filings reveal Sifuna diaspora fundraising plan »", url: "https://nation.africa/kenya/news/politics/us-filings-reveal-sifuna-diaspora-fundraising-plan-5681640" },
+      { name: "Citizen Digital - « US-based Kenyan pledges to rally diaspora to raise Ksh.100 million for Sifuna »", url: "https://citizen.digital/article/us-based-kenyan-pledges-to-rally-diaspora-to-raise-ksh100-million-for-sifuna-n394340" },
+      { name: "allAfrica - « Kenya: Sifuna Says Linda Mwananchi U.S. Tour Goes Beyond Fundraising As Team Engages Kenyans in Dallas »", url: "https://allafrica.com/stories/202611300031.html" },
+      { name: "The Standard - « Why Gachagua, Sifuna and Kalonzo are courting the US ahead of 2027 polls »", url: "https://standardmedia.co.ke/sports/amp/politics/2001562761/why-gachagua-sifuna-and-kalonzo-are-courting-the-us-ahead-of-2027-polls" },
+    ],
+    body: [
+      P(`L'opposant kényan Edwin Sifuna, figure du mouvement Linda Mwananchi, a mené fin novembre une tournée de deux semaines aux États-Unis - New Jersey, Pennsylvanie, Maryland, Washington DC, Texas, État de Washington et Californie - pour rencontrer les Kényans de la diaspora à l'approche de la présidentielle de 2027. Selon des documents déposés par ses lobbyistes américains et consultés par Nation Africa, la collecte de fonds figure en bonne place dans l'agenda du déplacement.`),
+      P(`Sur place, les promesses se sont enchaînées : un Kényan installé aux États-Unis s'est engagé à mobiliser jusqu'à 100 millions de shillings (environ 700 000 euros) auprès de la diaspora, estimant que de futurs investisseurs voudraient travailler avec une administration Sifuna via des partenariats public-privé. L'intéressé a lui-même tenu à minimiser l'enjeu financier, affirmant que son passage à Dallas visait aussi, selon allAfrica, à « engager » les Kényans expatriés au-delà de la seule collecte, et balayant les estimations évoquant un besoin de 6 milliards de shillings pour sa campagne.`),
+      P(`Il n'est pas le seul à faire le voyage : la presse kényane relève que Rigathi Gachagua et Kalonzo Musyoka multiplient eux aussi les déplacements à Washington, où se trouve l'une des diasporas kényanes les plus importantes au monde - des transferts estimés à 650 milliards de shillings en 2023 selon la Banque centrale du Kenya. Des analystes cités par The Standard notent que cette diaspora pèse peu en voix (le vote à l'étranger reste marginal), mais beaucoup en dollars, convertibles en moyens de campagne et en visibilité auprès des décideurs américains.`),
+      P(`Pour les communautés kényanes d'Amérique du Nord, sollicitées à la fois comme bailleurs de fonds et comme relais d'influence, la séquence illustre un phénomène plus large sur le continent : à l'approche d'un scrutin, la diaspora devient un point de passage obligé de la campagne, parfois avant même l'électorat national.`),
+    ],
+  },
+  {
+    slug: "haiti-renvois-forces-2026-bilan-oim",
+    title: "Haïti : plus de 297 000 personnes renvoyées de force en 2026, un record selon l'OIM",
+    standfirst:
+      "L'Organisation internationale pour les migrations fait état d'un nombre inédit de retours forcés depuis les autres pays des Amériques cette année, tandis que Human Rights Watch documente les difficultés des personnes expulsées des États-Unis.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-28",
+    reading: 4,
+    tags: ["Haïti", "Migrations", "Déplacement"],
+    sources: [
+      { name: "Diario Libre - « OIM: Más de 297,000 haitianos devueltos a la fuerza a su país este año »", url: "https://www.diariolibre.com/mundo/haiti/2026/12/21/oim-mas-de-297000-haitianos-devueltos-a-la-fuerza-a-su-pais-este-ano/3755464" },
+      { name: "Human Rights Watch - « États-Unis : les Haïtiens expulsés luttent pour survivre »", url: "https://www.hrw.org/fr/news/2026/12/16/etats-unis-les-haitiens-expulses-luttent-pour-survivre" },
+      { name: "ONU Info - actualité Haïti", url: "https://news.un.org/fr/story/2026/06/1158940" },
+    ],
+    body: [
+      P(`Plus de 297 000 personnes ont été renvoyées de force en Haïti depuis d'autres pays des Amériques au cours de l'année 2026, a annoncé l'Organisation internationale pour les migrations (OIM) le 21 décembre - un total que plusieurs médias de la région présentent comme un record. L'agence onusienne signale aussi que la violence armée a provoqué le déplacement d'environ 30 000 personnes supplémentaires depuis fin novembre, et dit avoir besoin de 76,8 millions de dollars pour financer un plan combinant aide d'urgence et réponses de plus long terme aux causes des déplacements.`),
+      P(`Ce chiffre global de retours forcés s'ajoute à une pression spécifique exercée depuis les États-Unis. Human Rights Watch a publié le 16 décembre un rapport sur les difficultés rencontrées par les personnes haïtiennes expulsées pour se réinstaller et survivre dans un pays où les gangs contrôlent de larges portions du territoire. Selon l'organisation, les autorités américaines avaient effectué, au 10 décembre, dix-sept vols de rapatriement vers Cap-Haïtien depuis la fin du statut de protection temporaire (TPS) des ressortissants haïtiens, décidée fin juillet.`),
+      P(`Cette accumulation de retours intervient alors que le pays reste marqué par un déplacement interne massif lié aux gangs - recensé à près d'1,5 million de personnes par l'OIM selon des bilans antérieurs - et par une offensive sécuritaire en cours à Port-au-Prince, appuyée par des renforts salvadoriens, qui a elle-même provoqué de nouveaux départs dans la commune de Carrefour.`),
+      P(`Pour la diaspora haïtienne des Amériques, la situation crée un effet ciseau : des départs forcés qui s'accélèrent depuis l'étranger, vers un pays où l'accès au logement, à l'emploi et à la sécurité reste, selon HRW, extrêmement précaire pour les personnes renvoyées.`),
+    ],
+  },
+  {
+    slug: "grammy-2027-nominations-artistes-africains",
+    title: "Grammy 2027 : les artistes africains raflent quatre nominations sur cinq au meilleur album global",
+    standfirst:
+      "Davido, Ayra Starr, Tems et Angélique Kidjo dominent la catégorie « Best Global Music Album » des 69es Grammy Awards, annoncés le 16 novembre. Une percée saluée, mais qui relance aussi le débat sur la place réservée à la musique africaine dans ces catégories à part.",
+    volet: "culture",
+    kind: "info",
+    author: "La rédaction",
+    role: "Culture",
+    date: "2026-12-28",
+    reading: 4,
+    tags: ["Grammy Awards", "Musique", "Afrobeats"],
+    sources: [
+      { name: "allAfrica - « Kenya: 2027 Grammys - African Stars Take Over the Global Stage As Nominations Drop »", url: "https://allafrica.com/stories/202611170134.html" },
+      { name: "Africanews - « 2027 Grammy nominations: African artists take four of five global album spots »", url: "https://www.africanews.com/2026/11/17/2027-grammy-nominations-african-artists-take-four-of-five-global-album-spots/" },
+      { name: "OkayAfrica - « Opinion: The Grammys Officially Have a Worrying Trend for African Music Representation »", url: "https://www.okayafrica.com/opinion-the-grammys-officially-have-a-worrying-trend-for-african-music-representation/1441978" },
+    ],
+    body: [
+      P(`La Recording Academy a dévoilé le 16 novembre les nominations des 69es Grammy Awards, dont la cérémonie se tiendra le 7 février 2027 au Crypto.com Arena de Los Angeles. Dans la catégorie « Best Global Music Album », quatre des cinq nommés viennent du continent ou de sa diaspora : les Nigérians Davido, Ayra Starr et Tems, et la Béninoise Angélique Kidjo, aux côtés de la seule non-africaine de la liste, la Brésilienne Anitta.`),
+      P(`La chanteuse nigériane Tems se distingue particulièrement : avec les nominations de cette édition, elle devient la première femme nigériane à obtenir quatre nominations en une seule année, pour un total de douze nominations aux Grammy sur l'ensemble de sa carrière. Dans la catégorie « Best African Music Performance », l'artiste nigérian Asake est nommé pour le titre « Gratitude » et, en duo avec Wizkid, pour « Jogodo », tandis qu'Angélique Kidjo et Ayra Starr concourent pour « Aye Kan (Are You Coming Back ?) ».`),
+      P(`Burna Boy, Wizkid et Davido - déjà habitués des sélections précédentes - figurent également parmi les artistes africains les plus cités cette année, aux côtés de noms moins médiatisés à l'international comme le Ghanéen Rocky Dawuni.`),
+      P(`Cette razzia dans les catégories « musique africaine » et « musique globale » nourrit cependant une critique récurrente, reprise par OkayAfrica : en cantonnant les artistes africains à des catégories séparées plutôt qu'aux catégories généralistes (album de l'année, chanson de l'année), les Grammy continueraient, selon ce point de vue, à traiter leur succès commercial mondial comme une curiosité régionale plutôt que comme une musique populaire à part entière.`),
+    ],
+  },
+  {
+    slug: "maurice-sommet-etats-unis-afrique-bad-dfc",
+    title: "Maurice : la BAD et la DFC américaine scellent un accord de co-investissement pour l'Afrique",
+    standfirst:
+      "En marge du sommet des affaires États-Unis-Afrique, tenu début décembre à Maurice, la Banque africaine de développement et l'agence de financement du développement américaine ont signé un accord-cadre pour mobiliser davantage de capitaux privés sur le continent.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-28",
+    reading: 4,
+    tags: ["Investissement", "BAD", "DFC"],
+    sources: [
+      { name: "U.S. DFC - « At U.S.-Africa Business Forum, DFC Announces Active Commitments in Africa Top $11 Billion »", url: "https://www.dfc.gov/media/press-releases/us-africa-business-forum-dfc-announces-active-commitments-africa-top-11" },
+      { name: "allAfrica - « African Development Bank Group and U.S. DFC Open Up New Opportunities for Co-Investment in Africa »", url: "https://allafrica.com/stories/202612170016.html" },
+      { name: "The Guardian (Nigeria) - « U.S. pledges $5.9b investment deals at Africa Business Summit »", url: "https://guardian.ng/news/u-s-pledges-5-9b-investment-deals-at-africa-business-summit/" },
+      { name: "APA News - « Investissements : la BAD et Washington renforcent leur coopération »", url: "https://fr.apanews.net/news/investissements-la-bad-et-washington-renforcent-leur-cooperation/" },
+    ],
+    body: [
+      P(`La Banque africaine de développement (BAD) et l'agence américaine de financement du développement (DFC) ont signé le 7 décembre, en marge du sommet des affaires États-Unis-Afrique organisé à Maurice, un accord préliminaire destiné à élargir leurs possibilités de co-investissement sur le continent. Le texte a été paraphé par le président de la BAD, Sidi Ould Tah, et par la directrice de la stratégie de la DFC, Caroline Vik.`),
+      P(`Dans un communiqué, la DFC indique que ses engagements actifs en Afrique dépassent désormais 11 milliards de dollars, et que l'accord doit faciliter l'identification conjointe de projets avec la BAD. L'agence américaine avait ouvert en décembre 2024 un bureau à Abidjan dédié aux pays francophones d'Afrique de l'Ouest et du Centre, pensé en partie pour resserrer ces liens.`),
+      P(`Au-delà de ce seul accord, la presse économique panafricaine évalue à 5,9 milliards de dollars l'ensemble des engagements d'investissement annoncés lors du sommet mauricien, selon le quotidien nigérian The Guardian. Les deux institutions prévoient de faire un premier bilan des capitaux réellement mobilisés et des emplois créés lors du prochain sommet États-Unis-Afrique, qui doit se tenir à Abidjan en 2027.`),
+      P(`Pour les diasporas africaines actives dans l'investissement ou l'entrepreneuriat transatlantique, ce type d'accord interbancaire reste indirect : il ne finance pas directement leurs projets, mais il élargit le volume de capitaux-risque et de garanties disponibles sur les marchés où elles cherchent, de plus en plus souvent, à investir aux côtés des bailleurs institutionnels.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
