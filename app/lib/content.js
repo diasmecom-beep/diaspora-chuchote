@@ -6,6 +6,103 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  // ─────────────────────  MATIN 28/12  ─────────────────────
+  {
+    slug: "rdc-est-combats-frn-uvira-decembre-2026",
+    title: "RDC : l'ex-M23 progresse vers Uvira, la trêve de plus en plus fictive",
+    standfirst:
+      "Malgré les accords de Washington et de Doha, les combats se sont intensifiés en décembre entre l'armée congolaise et la coalition FRN, héritière du M23, dans le Sud et le Nord-Kivu. Human Rights Watch alerte sur la protection des civils.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-28",
+    reading: 4,
+    tags: ["RDC", "Conflit", "Grands Lacs"],
+    sources: [
+      { name: "La Libre / Belga - « Violences dans l'est de la RDC : combats intenses entre l'armée congolaise et l'ex-M23 »", url: "https://www.lalibre.be/dernieres-depeches/2026/12/22/violences-dans-lest-de-la-rdc-combats-intenses-entre-larmee-congolaise-et-lex-m23-U4WWUHHTUJBQLLOBQZWGWVCMPI" },
+      { name: "Human Rights Watch - « En RD Congo, la reprise des combats ravive les inquiétudes concernant la protection »", url: "https://www.hrw.org/fr/news/2026/12/11/en-rd-congo-la-reprise-des-combats-ravive-les-inquietudes-concernant-la-protection" },
+      { name: "allAfrica - « Congo-Kinshasa : Violents combats entre les Wazalendo et les rebelles du FRN à Masisi »", url: "https://fr.allafrica.com/stories/202612130034.html" },
+      { name: "allAfrica - « Congo-Kinshasa : Combats au Kivu - Le FRN occupe Luvungi, les FARDC et les Wazalendo reprennent Bunyakiri et Kalonge »", url: "https://fr.allafrica.com/stories/202611300451.html" },
+    ],
+    body: [
+      P(`Depuis la fin novembre, les combats se sont intensifiés dans l'est de la République démocratique du Congo. Le 30 novembre, la coalition armée aujourd'hui désignée FRN - héritière du M23, longtemps soutenu par le Rwanda selon l'ONU et plusieurs gouvernements occidentaux, ce que Kigali conteste - s'est emparée de Luvungi, à une quarantaine de kilomètres d'Uvira (Sud-Kivu), tandis que l'armée congolaise (FARDC) et les milices Wazalendo reprenaient Bunyakiri et Kalonge.`),
+      P(`La tension est restée vive tout le mois de décembre : les 11 et 12, de nouveaux affrontements ont opposé Wazalendo et FRN autour de Masisi, dans le Nord-Kivu. Le 22 décembre, l'armée congolaise faisait état de combats intenses depuis plusieurs jours en direction d'Uvira, cité stratégique du Sud-Kivu que la coalition rebelle cherche à atteindre.`),
+      P(`Pour Human Rights Watch, cette reprise des combats ravive les inquiétudes sur la protection des civils : des familles fuient vers le Burundi voisin, dans une région déjà marquée par des déplacements massifs depuis fin 2025.`),
+      P(`Ces affrontements interviennent alors que plusieurs processus sont censés encadrer la crise : l'accord de Washington signé en décembre 2025 entre Kinshasa et Kigali, la feuille de route négociée à Doha avec le FRN en 2026, et un accord d'avril 2026 sur l'accès humanitaire. Un baromètre de suivi indépendant estimait fin 2026 qu'à peine un peu plus d'un cinquième des engagements pris à Washington avaient été tenus - un écart entre les textes signés et la réalité du terrain qui nourrit la frustration d'une diaspora congolaise mobilisée de longue date en Europe et en Amérique du Nord sur le sort de l'est du pays.`),
+    ],
+  },
+  {
+    slug: "senegal-budget-2027-decret-faye-fmi",
+    title: "Sénégal : le budget 2027 entre en vigueur par décret, après son rejet à l'Assemblée",
+    standfirst:
+      "Le président Bassirou Diomaye Faye a eu recours au décret pour faire appliquer la loi de finances 2027, après son rejet par les députés. Dakar doit boucler ce budget avant l'examen par le FMI d'un prêt de 2,2 milliards de dollars.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-28",
+    reading: 4,
+    tags: ["Sénégal", "Budget", "FMI"],
+    sources: [
+      { name: "Al Jazeera - « Senegal's Faye bypasses parliament to enact 2027 budget for IMF bailout »", url: "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout" },
+      { name: "Le Soleil - « Budget 2027 : le président Diomaye Faye met la loi de finances en vigueur par décret après son rejet à l'Assemblée »", url: "https://lesoleil.sn/actualites/economie/budget-2027-le-president-diomaye-faye-met-la-loi-de-finances-en-vigueur-par-decret-apres-son-rejet-a-lassemblee/" },
+      { name: "Ndarinfo - « Assemblée nationale : la résolution de Pastef sur le décret du budget 2027 examinée le 30 décembre »", url: "https://www.ndarinfo.com/Assemblee-nationale-la-resolution-de-Pastef-sur-le-decret-du-budget-2027-examinee-le-30-decembre_a47572.html" },
+    ],
+    body: [
+      P(`Le 18 novembre 2026, l'Assemblée nationale sénégalaise a rejeté la première partie du projet de loi de finances 2027 - consacrée aux recettes, au plafond des dépenses et à la dette publique - par 126 voix contre, 18 pour et 3 abstentions.`),
+      P(`La Constitution sénégalaise impose un délai de 60 jours pour l'adoption d'une loi de finances ; ce délai a expiré le 11 décembre sans qu'un nouveau texte ne soit voté. Le président Bassirou Diomaye Faye a alors mis la loi de finances 2027 en vigueur par décret, le 14 décembre, via le décret n° 2026-2809 - un recours déjà utilisé début novembre pour la loi de finances rectificative 2026.`),
+      P(`Selon plusieurs médias, dont Al Jazeera, le calendrier n'est pas neutre : le conseil d'administration du FMI ne doit examiner le programme de 2,2 milliards de dollars négocié avec Dakar qu'une fois le budget 2027 formellement en vigueur.`),
+      P(`Fait notable, la contestation ne vient pas seulement de l'opposition : le Bureau de l'Assemblée nationale, présidé par Ousmane Sonko - par ailleurs chef du parti au pouvoir Pastef -, a déclaré recevable le 16 décembre une résolution déposée par le groupe parlementaire Pastef lui-même contre ce décret. Son examen, prévu le 30 décembre, dira si la majorité présidentielle reste unie sur la méthode budgétaire du chef de l'État.`),
+    ],
+  },
+  {
+    slug: "quebec-plan-immigration-2027-reduction",
+    title: "Québec confirme une nouvelle baisse de ses seuils d'immigration pour 2027",
+    standfirst:
+      "Après un resserrement en 2026, le gouvernement québécois annonce vouloir réduire encore les volumes d'immigration permanente et temporaire. Une orientation qui touche directement les candidats francophones venus d'Afrique.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-28",
+    reading: 4,
+    tags: ["Québec", "Immigration francophone", "Canada"],
+    sources: [
+      { name: "Gouvernement du Québec - « Dépôt du Plan d'immigration du Québec 2027 : réduire les volumes pour alléger la pression sur les services publics »", url: "https://www.quebec.ca/nouvelles/actualites/details/depot-du-plan-dimmigration-du-quebec-2027-reduire-les-volumes-pour-alleger-la-pression-sur-les-services-publics-73464" },
+      { name: "Gouvernement du Québec - « Planification pluriannuelle de l'immigration 2026-2029 : Québec baisse ses seuils d'immigration »", url: "https://www.quebec.ca/nouvelles/actualites/details/planification-pluriannuelle-et-plan-dimmigration-2026-quebec-baisse-ses-seuils-dimmigration-66857" },
+      { name: "Actualités UL (Université Laval) - « Quatre chiffres sur la planification de l'immigration au Québec et au Canada »", url: "https://nouvelles.ulaval.ca/2025/11/10/quatre-chiffres-sur-la-planification-de-limmigration-au-quebec-et-au-canada-79fbe858-5560-4171-a6ce-b99ad45a2ff9" },
+    ],
+    body: [
+      P(`Le gouvernement du Québec a annoncé, le 10 décembre 2026, le dépôt de son Plan d'immigration 2027. Porté par la ministre de l'Immigration, de la Francisation et de l'Intégration Catherine Gentilcore, le texte confirme la volonté de réduire les volumes d'immigration permanente et temporaire pour alléger la pression sur les services publics, dans la continuité des orientations pluriannuelles 2026-2029 déjà annoncées.`),
+      P(`Pour 2026, ces orientations prévoyaient l'admission de 45 000 résidents permanents, dont une tranche d'environ 28 800 admissions économiques par an (fourchette de 27 500 à 30 100). Québec affichait aussi l'objectif de porter à 100 % la part de l'immigration économique francophone.`),
+      P(`Ce resserrement intervient alors que le fédéral vise, de son côté, une cible de 9 % d'admissions de résidents permanents francophones hors Québec en 2026, en hausse progressive vers 12 % d'ici 2029 - deux politiques qui, mises bout à bout, redessinent les portes d'entrée disponibles pour les candidats francophones originaires d'Afrique subsaharienne et du Maghreb.`),
+      P(`Une autre annonce du même mois illustre la même logique : Québec veut aussi réorienter le traitement du Programme de l'expérience québécoise vers les dossiers qui répondent aux besoins de main-d'œuvre des régions, plutôt que vers Montréal. Pour la diaspora africaine francophone, déjà présente dans les filières santé, construction et technologies de l'information, ces ajustements successifs rendent la trajectoire vers la résidence permanente plus incertaine qu'il y a deux ans.`),
+    ],
+  },
+  {
+    slug: "zlecaf-ocde-accord-investissement-paris-2026",
+    title: "La ZLECAf et l'OCDE signent un accord pour attirer davantage d'investissements",
+    standfirst:
+      "Un protocole d'accord signé à Paris le 10 décembre engage le secrétariat de la zone de libre-échange continentale africaine et l'OCDE sur l'investissement, la concurrence et le commerce numérique.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-28",
+    reading: 3,
+    tags: ["ZLECAf", "OCDE", "Investissement"],
+    sources: [
+      { name: "OCDE - « OECD and African Continental Free Trade Area Secretariat sign memorandum of understanding to strengthen co-operation »", url: "https://www.oecd.org/en/about/news/announcements/2026/12/oecd-and-african-continental-free-trade-area-secretariat-sign-memorandum-of-understanding-to-strengthen-co-operation.html" },
+      { name: "ACP (Agence congolaise de presse) - « Zlecaf : signature d'un protocole d'accord pour attirer plus d'investissements »", url: "https://acp.cd/business/zlecaf-signature-dun-protocole-daccord-pour-attirer-plus-dinvestissements/" },
+    ],
+    body: [
+      P(`Le secrétariat de la Zone de libre-échange continentale africaine (ZLECAf) et l'Organisation de coopération et de développement économiques (OCDE) ont signé, le 10 décembre 2026 à Paris, un protocole d'accord destiné à renforcer leur coopération, en marge d'une rencontre de l'OCDE consacrée à l'investissement.`),
+      P(`Le texte a été signé par le secrétaire général de l'OCDE, Mathias Cormann, et le secrétaire général de la ZLECAf, Wamkele Mene. Il couvre plusieurs domaines prioritaires : le protocole ZLECAf sur l'investissement, la politique de concurrence, le commerce numérique, ainsi que la recherche et les statistiques.`),
+      P(`L'objectif affiché est de renforcer la prévisibilité réglementaire sur le continent, afin d'attirer des investissements aussi bien africains qu'étrangers. Le protocole sur l'investissement de la ZLECAf avait été adopté par les chefs d'État africains en février 2023 ; depuis le début de l'année 2026, plusieurs États membres ont engagé des audits réglementaires pour aligner leurs cadres nationaux d'investissement sur ce texte.`),
+      P(`Pour les investisseurs issus de la diaspora, souvent freinés par l'hétérogénéité des règles d'un pays à l'autre, ce partenariat technique ne change rien dans l'immédiat - mais il s'inscrit dans l'ambition affichée par la ZLECAf depuis son lancement : un marché unique capable de canaliser l'épargne et l'investissement africains et diasporiques vers la production locale plutôt que vers l'importation.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
