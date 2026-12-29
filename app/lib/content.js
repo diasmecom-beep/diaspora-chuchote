@@ -6,6 +6,103 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  // ─────────────────────  VEILLE DU 29/12/2026 (MATIN)  ─────────────────────
+  {
+    slug: "centrafrique-expulses-latino-americains-bangui",
+    title: "Centrafrique : le \"mauvais film\" des Latino-Américains expulsés des États-Unis à Bangui",
+    standfirst:
+      "Devenue depuis juin 2026 le dernier « pays tiers » des expulsions américaines, la Centrafrique a accueilli plus de 200 personnes, surtout latino-américaines, livrées à elles-mêmes dans des centres d'hébergement à Bangui.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-29",
+    reading: 4,
+    tags: ["Centrafrique", "États-Unis", "Migrations"],
+    sources: [
+      { name: "La Libre (AFP) - « En Centrafrique, le \"mauvais film\" vécu par les Latino-Américains expulsés par Trump »", url: "https://www.lalibre.be/dernieres-depeches/2026/12/22/en-centrafrique-le-mauvais-film-vecu-par-les-latino-americains-expulses-par-trump-7SVDWCS3AJF3DK6FK75JMEGKEA/" },
+      { name: "Human Rights Watch - « La République centrafricaine devient le dernier \"pays tiers\" pour des personnes expulsées des États-Unis »", url: "https://www.hrw.org/fr/news/2026/06/29/la-republique-centrafricaine-devient-le-dernier-pays-tiers-pour-des-personnes" },
+      { name: "Amnesty International - « Les États africains doivent refuser de se rendre complices de la politique américaine d'expulsions de force »", url: "https://www.amnesty.org/fr/latest/news/2026/07/tribune-politique-americaine/" },
+    ],
+    body: [
+      P(`Depuis le premier vol arrivé le 12 juin 2026 avec 18 personnes à son bord, la République centrafricaine est devenue, selon Human Rights Watch, le dernier « pays tiers » recevant des personnes expulsées des États-Unis vers un pays qui n'est pas le leur. Un reportage de l'AFP publié le 22 décembre par La Libre et plusieurs médias partenaires fait état de plus de 200 personnes envoyées à Bangui depuis fin juin, pour l'essentiel des ressortissants latino-américains - de nombreux Cubains notamment - mais aussi des Afghans, des Turcs, des Bangladais et des Népalais.`),
+      P(`Sans passeport ni argent pour repartir, sans droit de travailler et ne maîtrisant ni le sango ni le français, ces personnes vivent dans des centres d'hébergement dont l'entrée est contrôlée par des gardes qu'elles doivent parfois rémunérer pour pouvoir sortir. L'une d'elles confie à l'AFP vivre « un cauchemar » depuis son arrivée : « J'ai très peur, je crains pour ma sécurité et pour celle de nous tous ici. »`),
+      P(`Selon la plateforme Third Country Deportation Watch, citée dans l'enquête, l'Organisation internationale pour les migrations a reçu un financement américain de 85 millions de dollars pour ses activités en Centrafrique peu avant l'arrivée des premiers expulsés - mais les personnes interrogées disent avoir eu très peu de contacts avec l'organisation depuis. Human Rights Watch rappelle que, lors du premier transfert, la quasi-totalité des personnes concernées bénéficiaient pourtant de protections ordonnées par des tribunaux américains contre un renvoi vers leur pays d'origine.`),
+      P(`Amnesty International a appelé les dirigeants africains à refuser de se rendre complices d'une politique qu'elle juge contraire au droit international. Paradoxe relevé par l'enquête de l'AFP : le département d'État américain lui-même déconseille les déplacements en Centrafrique, citant les risques terroristes, les enlèvements et la présence de mines - dans un pays censé offrir un nouveau départ à des personnes expulsées de force.`),
+    ],
+  },
+  {
+    slug: "cameroun-canada-immigration-record-2026",
+    title: "Canada : la demande camerounaise de résidence permanente bondit de 62 % malgré un repli mondial",
+    standfirst:
+      "Entre 2021 et 2025, le nombre de Camerounais obtenant la résidence permanente au Canada a été multiplié par neuf. Ottawa ouvre 5 500 nouvelles places dès 2027 pour des travailleurs qualifiés.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-29",
+    reading: 4,
+    tags: ["Cameroun", "Canada", "Immigration"],
+    sources: [
+      { name: "Journal du Cameroun - « L'immigration économique pousse près de 23 000 Camerounais à résider au Canada en 2025 »", url: "https://fr.journalducameroun.com/limmigration-economique-pousse-pres-de-23-000-camerounais-a-resider-au-canada-en-2025/" },
+      { name: "Cameroun24 - « Immigration au Canada : un nouveau programme ouvre 5 500 places permanentes aux travailleurs étrangers en 2027 »", url: "https://cameroun24.net/article/76961-immigration-au-canada-un-nouveau-programme-ouvre-5-500-places-permanentes-aux-travailleurs-etrangers-en-2027.html" },
+      { name: "Ecomatin - « Immigration : 10 355 nouveaux Camerounais s'installent au Canada au premier semestre 2025 »", url: "https://ecomatin.net/immigration-10-355-nouveaux-camerounais-sinstallent-au-canada-au-premier-semestre-2025" },
+    ],
+    body: [
+      P(`Alors que les demandes de résidence permanente adressées au Canada reculent de 13,8 % à l'échelle mondiale entre les neuf premiers mois de 2025 et la même période de 2026, celles déposées par des ressortissants camerounais progressent de 62,4 % sur la même période, selon une analyse de données d'Immigration, Réfugiés et Citoyenneté Canada relayée par la presse camerounaise. Le nombre de Camerounais ayant obtenu la résidence permanente est passé d'environ 2 565 en 2021 à près de 22 925 en 2025, l'immigration économique expliquant 99 % de cette hausse.`),
+      P(`Ce paradoxe apparent - la demande grimpe alors que le Cameroun recule du 3e au 5e rang des pays d'origine des nouveaux résidents permanents en 2026 - traduit un marché migratoire de plus en plus concurrentiel : le Canada a resserré ses objectifs globaux d'admission, visés à 395 000 résidents permanents en 2025, 380 000 en 2026 et 365 000 en 2027, tout en continuant de cibler les candidats francophones.`),
+      P(`Dans ce contexte, la ministre fédérale de l'Immigration Lena Metlege Diab a annoncé le 9 novembre 2026 la pérennisation d'un programme pilote de mobilité économique régionale : 5 500 places de résidence permanente seront ouvertes en 2027 à des travailleurs qualifiés disposant d'une offre d'emploi et d'un soutien communautaire, sans restriction de nationalité annoncée. Les candidatures doivent s'ouvrir en janvier 2027.`),
+      P(`Pour la diaspora camerounaise, déjà l'une des plus dynamiques d'Amérique du Nord francophone, ces chiffres confirment une dynamique entamée depuis plusieurs années, entre volonté croissante d'émigrer et sélectivité accrue du système canadien.`),
+    ],
+  },
+  {
+    slug: "mayotte-deux-ans-cyclone-chido-reconstruction-retard",
+    title: "Mayotte : deux ans après le cyclone Chido, une reconstruction qui \"avance difficilement\"",
+    standfirst:
+      "817 logements mis en chantier en 2026, seulement 54 des 674 millions d'euros budgétés engagés : le bilan de la reconstruction de l'archipel, deux ans après la catastrophe, inquiète jusqu'au Sénat.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-29",
+    reading: 5,
+    tags: ["Mayotte", "Outre-mer", "Reconstruction"],
+    sources: [
+      { name: "AFP (Outremers360) - « Deux ans après le cyclone Chido, la reconstruction de Mayotte avance difficilement »", url: "https://outremers360.com/bassin-indien-appli/deux-ans-apres-le-cyclone-chido-la-reconstruction-de-mayotte-avance-difficilement" },
+      { name: "Mayotte Hebdo - « Reconstruction : l'État accélère les financements et renforce son appui aux communes »", url: "https://www.mayottehebdo.com/actualite/breves/reconstruction-letat-accelere-les-financements-et-renforce-son-appui-aux-communes/" },
+      { name: "Gouvernement français - « Reconstruire Mayotte : la reconstruction »", url: "https://www.info.gouv.fr/reconstruire-mayotte/la-reconstruction" },
+    ],
+    body: [
+      P(`Deux ans après le passage du cyclone Chido, qui a dévasté l'archipel le 14 décembre 2024, la reconstruction de Mayotte « avance difficilement », selon un bilan d'étape diffusé par l'AFP début décembre. Le ministère des Outre-mer recense 817 logements neufs mis en chantier en 2026, un rythme jugé trop lent par le Premier ministre Sébastien Lecornu lui-même lors d'une visite sur place en août.`),
+      P(`Sur le plan financier, seuls 54 millions d'euros avaient alors été engagés sur les 674 millions inscrits au budget 2026 pour la reconstruction - des retards de paiement qui pénalisent les entreprises locales, notamment celles travaillant pour les collectivités. Fin novembre, la préfecture a lancé une revue complète des 309 dossiers financés par le fonds de reconstruction, avec l'appui de 15 consultants mobilisés par l'Agence nationale de la cohésion des territoires jusqu'au 23 décembre.`),
+      P(`Le sénateur de Mayotte Saïd Omar Oili a qualifié ce bilan de « profondément alarmant », dénonçant une gouvernance confuse et un manque de transparence sur les dépenses de grands chantiers comme le second hôpital de l'île ou l'usine de dessalement.`),
+      P(`La loi d'urgence du 24 février 2025 reste le cadre juridique principal de la reconstruction : elle a créé un établissement public chargé de coordonner les travaux et confie au représentant de l'État à Mayotte, jusqu'au 31 décembre 2030, la direction de l'action des services publics sur l'archipel - un dispositif dérogatoire dont l'efficacité reste à démontrer.`),
+    ],
+  },
+  {
+    slug: "caf-awards-2026-hakimi-chawinga-lagos",
+    title: "CAF Awards 2026 : Hakimi conserve son trône, Chawinga sacrée à Lagos",
+    standfirst:
+      "Le défenseur marocain du PSG a été réélu Meilleur joueur africain de l'année, devant un parterre de stars réunies au Nigeria. Chez les femmes, la Malawite Temwa Chawinga décroche le titre.",
+    volet: "sport",
+    kind: "info",
+    author: "La rédaction",
+    role: "Sport",
+    date: "2026-12-29",
+    reading: 3,
+    tags: ["CAF Awards", "Football", "Hakimi"],
+    sources: [
+      { name: "allAfrica - « CAF Awards 2026 - Temwa Chawinga et Achraf Hakimi, élus Meilleure joueuse et Meilleur joueur de l'année »", url: "https://fr.allafrica.com/stories/202612030169.html" },
+      { name: "Cameroun24 - « CAF Awards 2026 : Hakimi conserve son trône, le Cameroun et le Maroc brillent à Lagos »", url: "https://cameroun24.net/article-amp/77189-caf-awards-2026-hakimi-conserve-son-trone-le-cameroun-et-le-maroc-brillent-a-lagos.html" },
+      { name: "Hespress - « CAF Awards 2026 : Sadio Mané reçoit le prix d'excellence du président de la CAF »", url: "https://fr.hespress.com/498934-caf-awards-2026-sadio-mane-recoit-le-prix-dexcellence-du-president-de-la-caf.html" },
+    ],
+    body: [
+      P(`La Confédération africaine de football a distingué ses meilleurs joueurs de l'année lors d'une cérémonie organisée le 2 décembre 2026 à Lagos, au Nigeria. Le Marocain Achraf Hakimi, défenseur du Paris Saint-Germain, a conservé son trophée de Meilleur joueur africain de l'année, devenant l'un des rares joueurs à s'imposer deux années de suite.`),
+      P(`Chez les femmes, la Malawite Temwa Chawinga, attaquante vedette du championnat chinois, a été sacrée Joueuse africaine de l'année. La gardienne camerounaise Michaely Bihina a reçu le trophée de Gardienne africaine de l'année, quelques mois après avoir remporté le Gant d'or lors de la Coupe d'Afrique des nations féminine 2026.`),
+      P(`L'ancien international sénégalais Sadio Mané a reçu le prix d'excellence du président de la CAF, une distinction honorifique saluant sa carrière, tandis que plusieurs joueurs camerounais et marocains ont été récompensés dans d'autres catégories lors de cette soirée - confirmation, pour les organisateurs, du poids croissant du football nord et ouest-africain sur la scène continentale.`),
+      P(`Pour les diasporas africaines du football, suiveuses assidues de ces trajectoires entre clubs européens et sélections nationales, cette soirée des CAF Awards reste l'un des rares moments où le continent célèbre lui-même ses propres stars, loin des cérémonies parisiennes ou londoniennes du Ballon d'Or.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
