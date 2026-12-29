@@ -6,6 +6,77 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "haiti-cote-ivoire-750-soldats-repression-gangs",
+    title: "Haïti : la Côte d'Ivoire envoie ses premiers soldats contre les gangs, une première hors d'Afrique",
+    standfirst:
+      "Les premiers éléments d'un contingent de 750 militaires se sont envolés mardi 29 décembre vers Haïti pour rejoindre la Force de répression des gangs. Jamais l'armée ivoirienne n'avait été projetée hors du continent africain.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-29",
+    reading: 4,
+    tags: ["Haïti", "Côte d'Ivoire", "Sécurité", "Diaspora"],
+    sources: [
+      { name: "Koaci - « Côte d'Ivoire : 750 soldats en partance pour Haïti, premier départ le 29 décembre »", url: "https://www.koaci.com/article/2026/12/26/cote-divoire/politique/cote-divoire-750-soldats-en-partance-pour-haiti-premier-depart-le-29-decembre_204113.html" },
+      { name: "Le360 Afrique - « 750 soldats, 9 mois de préparation : premier déploiement hors du continent africain de l'armée ivoirienne »", url: "https://afrique.le360.ma/politique/750-soldats-9-mois-de-preparation-et-un-mandat-sous-tension-en-haiti-premier-deploiement-hors-du_GZD5JWFLWFG7TNEBMGR75GE4GE/" },
+      { name: "Agence ivoirienne de presse (AIP) - « La Côte d'Ivoire déploie un contingent de 750 militaires pour la sécurité en Haïti »", url: "https://www.aip.ci/aip-la-cote-divoire-deploie-un-contingent-de-750-militaires-pour-la-securite-en-haiti/" },
+    ],
+    body: [
+      P(`Les premiers éléments d'un contingent de 750 militaires des Forces armées de Côte d'Ivoire (FACI) se sont envolés mardi 29 décembre pour Haïti, où ils doivent rejoindre la Force de répression des gangs (FRG). Cette force multinationale, autorisée par le Conseil de sécurité de l'ONU en septembre 2025 pour succéder à la mission dirigée par le Kenya, peut mener des opérations ciblées contre les groupes armés, seule ou aux côtés de la Police nationale haïtienne.`),
+      P(`Le contingent ivoirien a suivi neuf mois de préparation, dont une partie consacrée au créole haïtien. Le 24 décembre à Abidjan, le chef d'état-major général, le général Lassina Doumbia, lui a remis le drapeau national en l'exhortant à préserver l'honneur des FACI et l'image de la Côte d'Ivoire durant la mission. Le mandat court jusqu'au 31 mars 2027 et prévoit, outre les opérations contre les gangs, la sécurisation de sites stratégiques comme les ports et aéroports.`),
+      P(`Il s'agit de la première projection de l'armée ivoirienne hors du continent africain, après des missions antérieures au Mali, en Guinée-Bissau ou en Centrafrique. L'annonce avait suscité des réserves côté haïtien : une pétition contre l'arrivée de ces soldats avait recueilli plusieurs milliers de signatures, et les autorités ivoiriennes avaient longtemps entretenu le flou sur l'ampleur réelle de leur engagement, un précédent bilan évoquant plutôt 812 hommes pour six mois.`),
+      P(`Ce renfort intervient alors que la situation sécuritaire haïtienne reste critique, les gangs contrôlant toujours de larges portions de Port-au-Prince et de ses environs. La force, qui comptait déjà plus de 2 750 hommes en uniforme fin décembre pour un plafond fixé à environ 5 500, doit encore monter en puissance dans les prochains mois.`),
+    ],
+  },
+  {
+    slug: "mali-diaspora-1000-milliards-fcfa-contribution-economie",
+    title: "Mali : la diaspora créditée d'une contribution de 1 000 milliards de FCFA par an à l'économie",
+    standfirst:
+      "Lors de la Nuit des migrants à Bamako, le 24 décembre, le ministre des Maliens établis à l'extérieur a avancé un chiffre très supérieur aux transferts officiellement recensés par la banque centrale - signe, selon lui, du poids réel de la diaspora dans l'économie nationale.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-29",
+    reading: 4,
+    tags: ["Mali", "Diaspora", "Transferts d'argent", "Économie"],
+    sources: [
+      { name: "APA News - « Mali : la contribution annuelle de la diaspora estimée à 1 000 milliards FCFA »", url: "https://fr.apanews.net/news/mali-la-contribution-annuelle-de-la-diaspora-estimee-a-1-000-milliards-fcfa/" },
+      { name: "Koaci - « Mali : la diaspora injecte 1 000 milliards FCFA par an dans l'économie »", url: "https://www.koaci.com/article/2026/12/28/mali/economie/mali-la-diaspora-injecte-1-000-milliards-fcfa-par-an-dans-leconomie_204166.html" },
+      { name: "Mali24 - « Diaspora malienne : un levier économique estimé à 1 000 milliards de FCFA par an »", url: "https://mali24.info/diaspora-malienne-un-levier-economique-estime-a-1-000-milliards-de-fcfa-par-an/" },
+    ],
+    body: [
+      P(`À l'occasion de la Nuit des migrants, organisée le 24 décembre à Bamako avec la radio Klédu, le ministre des Maliens établis à l'extérieur et de l'Intégration africaine, Mossa Ag Attaher, a avancé une estimation de 1 000 milliards de FCFA (environ 1,63 milliard de dollars) de contribution annuelle de la diaspora à l'économie nationale.`),
+      P(`Le chiffre dépasse largement les montants que recense la Banque centrale des États de l'Afrique de l'Ouest (BCEAO) pour les seuls transferts d'argent formels : 610,6 milliards de FCFA en 2025, contre 601 milliards en 2024. L'écart s'explique, selon plusieurs relais locaux, par le fait que les circuits informels et les investissements directs de la diaspora échappent aux statistiques bancaires.`),
+      P(`Le gouvernement malien multiplie depuis plusieurs années les initiatives pour mobiliser cette manne : forums internationaux de la diaspora à Bamako, cadre de concertation avec l'État, incitations à transformer les envois en investissements structurants plutôt qu'en seule consommation. Un précédent bilan, présenté lors d'un Forum international de la diaspora, évoquait plutôt près de 800 milliards de FCFA par an, avec un record de 793 milliards atteint en 2022.`),
+      P(`La méthode de calcul retenue par le ministère n'a pas été détaillée publiquement, ce qui explique en partie l'écart avec les données de la BCEAO. Le chiffre de 1 000 milliards reste donc, à ce stade, une estimation officielle avancée en marge d'un événement grand public, davantage qu'un résultat statistique vérifiable de façon indépendante.`),
+    ],
+  },
+  {
+    slug: "sommet-heritage-noir-entrepreneuriat-ottawa-2027",
+    title: "Un premier sommet international sur l'héritage noir et l'entrepreneuriat se prépare pour Ottawa en 2027",
+    standfirst:
+      "Porté par l'entrepreneuse sociale Nella Mokia, le Sommet sur l'héritage noir, l'entrepreneuriat et l'impact social tiendra sa première édition les 27 et 28 février 2027 dans la capitale canadienne, après des pré-sommets à Bruxelles et à Kinshasa.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-29",
+    reading: 3,
+    tags: ["Diaspora", "Canada", "Entrepreneuriat", "Culture"],
+    sources: [
+      { name: "Agence congolaise de presse (ACP) - « Ottawa accueille en 2027 le premier sommet international sur l'héritage noir et l'entrepreneuriat »", url: "https://acp.cd/culture/ottawa-accueille-en-2027-le-premier-sommet-international-sur-lheritage-noir-et-lentrepreneuriat/" },
+      { name: "Agence congolaise de presse (ACP) - « RDC : organisation d'un pré-sommet international pour la promotion des petites et moyennes entreprises »", url: "https://acp.cd/business/rdc-organisation-dun-pre-sommet-international-pour-la-promotion-des-petites-et-moyennes-entreprises/" },
+    ],
+    body: [
+      P(`La première édition du Sommet sur l'héritage noir, l'entrepreneuriat et l'impact social se tiendra les 27 et 28 février 2027 à Ottawa, selon l'annonce faite le 11 septembre 2026 par sa fondatrice, Nella Mokia, entrepreneuse sociale et présidente de la structure Green Esteem, qui organise l'événement avec le soutien de partenaires institutionnels, communautaires, culturels, médiatiques et économiques.`),
+      P(`Deux pré-sommets doivent préparer le rendez-vous canadien : l'un à Bruxelles, le 3 octobre 2026, l'autre à Kinshasa, le 28 novembre 2026 - présenté par l'Agence congolaise de presse comme la deuxième étape continentale de l'initiative après celle organisée en Europe, et consacré au financement des projets, au réseautage et aux partenariats autour des petites et moyennes entreprises congolaises.`),
+      P(`Le programme de l'édition d'Ottawa doit s'articuler autour de six panels portant notamment sur l'héritage noir comme moteur de développement économique, l'entrepreneuriat afrodescendant, l'impact social et la transformation communautaire. L'organisatrice dit vouloir mobiliser des investisseurs et soutenir en particulier les femmes et les jeunes porteurs de projets.`),
+      P(`Nella Mokia présente son ambition comme celle d'une plateforme internationale permanente de dialogue, de visibilité, de réseautage et d'action entre les communautés noires d'Amérique du Nord, d'Europe et d'Afrique. À ce stade, l'initiative reste portée par une seule structure et n'a pas encore fait l'objet d'une couverture médiatique indépendante en dehors de l'agence congolaise qui l'a présentée.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
