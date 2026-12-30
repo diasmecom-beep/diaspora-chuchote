@@ -6,6 +6,101 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "metiers-en-tension-regularisation-fin-2026",
+    title: "Régularisation par les « métiers en tension » : le dispositif s'éteint le 31 décembre, sans relève votée",
+    standfirst:
+      "Le Sénat a rejeté le 5 novembre une proposition de loi qui aurait pérennisé cette voie d'admission exceptionnelle au séjour. Des dizaines de milliers de travailleurs sans papiers, dont beaucoup originaires d'Afrique subsaharienne et du Maghreb, basculent vers une procédure plus incertaine.",
+    volet: "emploi",
+    kind: "info",
+    author: "La rédaction",
+    role: "Emploi",
+    date: "2026-12-30",
+    reading: 4,
+    tags: ["Régularisation", "Métiers en tension", "France", "Sans-papiers"],
+    sources: [
+      { name: "La France Agricole - « Le Sénat rejette la régularisation des étrangers travaillant en agriculture »", url: "https://www.lafranceagricole.fr/emploi/article/905912/le-senat-rejette-la-regularisation-des-etrangers-travaillant-en-agriculture" },
+      { name: "Economie Matin - « Métiers en tension : la commission du Sénat écarte la régularisation de plein droit »", url: "https://www.economiematin.fr/metiers-tension-commission-senat-regularisation-plein-droit-20261102-1338" },
+      { name: "Sénat - Proposition de loi n° ppl24-865 (texte intégral)", url: "https://www.senat.fr/leg/ppl24-865.pdf" },
+    ],
+    body: [
+      P(`Instaurée à titre expérimental par la loi « immigration » du 26 janvier 2024, la voie de régularisation par le travail prévue à l'article L. 435-4 du code de l'entrée et du séjour des étrangers (Ceseda) devait s'éteindre au 31 décembre 2026. Une proposition de loi visant à la pérenniser, et à faciliter plus largement l'emploi d'étrangers dans les secteurs en tension, a été rejetée en commission des lois du Sénat le 28 octobre, puis en séance le 5 novembre, avec les voix du centre, de la droite et de l'extrême droite.`),
+      P(`Le texte, porté notamment par la sénatrice Maryse Carrère, prévoyait dans son article 1er de transformer cette admission exceptionnelle au séjour en un droit, dès lors que le demandeur justifiait d'un emploi et d'une ancienneté suffisante de présence en France ; son article 2 levait, dans les métiers identifiés comme en tension, l'interdiction d'employer un étranger non autorisé à travailler. Selon une réponse ministérielle publiée en mai, seuls 1 655 titres avaient été délivrés sur ce fondement depuis l'entrée en vigueur du dispositif - un bilan que les partisans du texte jugeaient trop modeste pour le préfet.`),
+      P(`Faute de disposition transitoire votée, les dossiers non instruits au 31 décembre devront être réexaminés via l'admission exceptionnelle au séjour de droit commun (article L. 435-1 du Ceseda), à l'appréciation du préfet plutôt que sur des critères automatiques. Les secteurs concernés - bâtiment, hôtellerie-restauration, aide à la personne, logistique - emploient une proportion importante de travailleurs originaires d'Afrique de l'Ouest et du Maghreb, pour qui la procédure se referme sans visibilité sur une alternative.`),
+      P(`Les associations de défense des travailleurs sans papiers, qui réclamaient l'inverse - une pérennisation, voire un élargissement du dispositif -, dénoncent un retour en arrière. Les partisans du statu quo, eux, estiment que l'admission exceptionnelle au séjour reste une voie suffisante, au cas par cas.`),
+    ],
+  },
+  {
+    slug: "startups-africaines-bilan-2026-repli",
+    title: "Startups africaines : un bilan 2026 en repli, la pire année depuis le creux post-Covid",
+    standfirst:
+      "Selon le décompte d'Africa: The Big Deal relayé par la presse économique tunisienne, les jeunes pousses du continent ont levé 2,6 milliards de dollars sur l'année, en baisse d'environ 7 % - et le nombre d'opérations reste inférieur à celui de 2025.",
+    volet: "innovation",
+    kind: "info",
+    author: "La rédaction",
+    role: "Innovation",
+    date: "2026-12-30",
+    reading: 4,
+    tags: ["Startups", "Levées de fonds", "Afrique", "Venture capital"],
+    sources: [
+      { name: "Managers.tn - « 383 levées de fonds et 40 exits effectués par les startups africaines en 2026 »", url: "https://managers.tn/2026/12/11/383-levees-de-fonds-et-40-exits-effectues-par-les-startups-africaines-en-2026/" },
+      { name: "TechCabal - « 1.44 milliard de dollars levés au premier semestre 2026 »", url: "https://techcabal.com/fr/2026/07/03/1-44-milliard-leves-au-premier-semestre-2026/" },
+      { name: "La Presse (Tunisie) - « Dette à 139 millions de dollars pour les startups africaines en novembre »", url: "https://www.lapresse.tn/2026/12/12/dette-a-139-millions-de-dollars-pour-les-startups-africaines-en-novembre-un-sommet-pour-2026/" },
+    ],
+    body: [
+      P(`Au 11 décembre, selon le décompte d'Africa: The Big Deal cité par Managers.tn, 383 startups africaines avaient levé au moins 100 000 dollars depuis janvier, pour un total cumulé de 2,6 milliards de dollars sur l'année - un repli d'environ 7 % par rapport à 2025. Le mois de novembre, à lui seul, n'a rassemblé que 281 millions de dollars sur 46 opérations, l'un des volumes mensuels les plus faibles de l'année. Quarante sorties (rachats, fusions) ont par ailleurs été recensées en 2026.`),
+      P(`Le ralentissement s'inscrit dans une tendance déjà perceptible au premier semestre : TechCabal évaluait à 1,44 milliard de dollars les montants levés entre janvier et juin, un chiffre jugé « stable » par les acteurs du secteur après plusieurs années de baisse plus sévère, mais loin des records de 2021-2022. La dette, de son côté, a représenté 139 millions de dollars rien qu'en novembre, signe que les startups recourent davantage à ce type de financement quand les tours de table en capital se raréfient.`),
+      P(`Le nombre d'investisseurs actifs identifiés aurait par ailleurs reculé d'environ 15 % sur un an, selon les données reprises par la presse économique régionale. Les secteurs fintech et énergie restent les mieux financés du continent, mais la concentration des montants sur un nombre restreint de pays - Nigeria, Kenya, Égypte, Afrique du Sud - continue de limiter l'accès au capital pour les écosystèmes francophones et les startups portées par des fondateurs de la diaspora hors de ces places fortes.`),
+      P(`Pour les investisseurs de la diaspora, qui ont multiplié ces dernières années les fonds d'amorçage dédiés au continent, ce repli confirme un resserrement général des conditions de financement plutôt qu'un désintérêt structurel : les montants restent très supérieurs à ceux d'il y a cinq ans, mais la trajectoire de croissance rapide des années précédentes marque un palier.`),
+    ],
+  },
+  {
+    slug: "fiba-afrique-bal-2027-nouvelle-division",
+    title: "Basketball : la Ligue africaine (BAL) prépare sa saison 2027, une deuxième division continentale en vue",
+    standfirst:
+      "Réuni à Abidjan le 9 décembre pour sa dernière séance de l'année, le bureau régional de la FIBA Afrique a validé l'organisation de la saison 2027 de la BAL - avec l'Afrique du Sud et le Rwanda comme hôtes - et annoncé la création d'une compétition de clubs de deuxième division.",
+    volet: "sport",
+    kind: "info",
+    author: "La rédaction",
+    role: "Sport",
+    date: "2026-12-30",
+    reading: 3,
+    tags: ["Basketball", "BAL", "FIBA Afrique", "Rwanda", "Afrique du Sud"],
+    sources: [
+      { name: "FIBA - « FIBA Regional Office Africa holds its final board meeting of 2026 »", url: "https://about.fiba.basketball/en/news/fiba-regional-office-africa-holds-its-final-board-meeting-of-2026" },
+      { name: "EWN - « South Africa to lead the way as Basketball Africa League announces 2027 season »", url: "https://www.ewn.co.za/2026/12/10/south-africa-to-lead-the-way-as-basketball-africa-league-announces-2027-season" },
+      { name: "The New Times (Rwanda) - « FIBA Africa announces major basketball reforms, competitions for 2027 »", url: "https://www.newtimes.co.rw/article/41198/sports/basketball/fiba-africa-announces-major-basketball-reforms-competitions-for-2027" },
+    ],
+    body: [
+      P(`Le bureau régional Afrique de la FIBA a tenu sa dernière réunion de l'année le 9 décembre à Abidjan, où il a validé le calendrier et le format de la septième saison de la Basketball Africa League (BAL), compétition continentale lancée en 2021 en partenariat avec la NBA. La saison 2027 s'ouvrira le 19 mars, avec une phase de groupes de la conférence Kalahari organisée au SunBet Arena de Pretoria (Afrique du Sud) jusqu'au 28 mars ; le Rwanda accueillera une autre étape du tournoi. Les villes hôtes des playoffs et de la finale, ainsi que les douze équipes qualifiées, seront annoncées ultérieurement.`),
+      P(`La saison 2026, remportée en mai par les RSSB Tigers du Rwanda - sacre inédit pour un club rwandais, face aux Angolais de Petro de Luanda en finale à Kigali -, avait attiré plus de 110 000 spectateurs cumulés, avec des affluences record dans les étapes sud-africaine et marocaine. Le bureau a aussi confirmé qu'un système de franchises, en discussion depuis plusieurs saisons, entrera en vigueur à partir de 2028, sans toucher au format de qualification « Road to BAL » qui reste inchangé pour cette échéance.`),
+      P(`Fait nouveau annoncé lors de cette même réunion : la FIBA Afrique va lancer une compétition de clubs de deuxième division à l'échelle du continent, destinée à élargir l'accès des clubs n'ayant pas encore les moyens sportifs ou financiers de viser la BAL. Aucun calendrier précis n'a été communiqué pour son lancement. Le bureau a également évoqué l'avancement du chantier de l'Académie d'excellence de la FIBA Afrique à Abidjan, dont la construction a débuté le 27 novembre.`),
+    ],
+  },
+  {
+    slug: "jeunesse-africaine-sondage-2026-emigration-temporaire",
+    title: "Sondage : les jeunes Africains envisagent moins de partir, mais veulent repartir plus vite",
+    standfirst:
+      "Selon l'African Youth Survey 2026 de la Fondation Ichikowitz, 52 % des 18-24 ans interrogés dans 16 pays se disent prêts à émigrer dans les trois ans, contre 62 % en 2024 - et la majorité d'entre eux envisagent désormais un départ temporaire plutôt qu'une installation définitive.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-30",
+    reading: 4,
+    tags: ["Jeunesse", "Émigration", "Sondage", "Afrique"],
+    sources: [
+      { name: "TimesLIVE - « Young Africans want skills abroad, but see future at home »", url: "https://www.timeslive.co.za/news/business/2026-12-19-young-africans-want-skills-abroad-but-see-future-at-home/" },
+      { name: "IOL - « The surprising shift in young Africans' plans to leave home »", url: "https://iol.co.za/lifestyle/2026-12-04-the-surprising-shift-in-young-africans-plans-to-leave-home/" },
+      { name: "GSM Global News - « African Youth Survey 2026: US Leads Overseas Destinations at 45% »", url: "https://gsmglobalnews.com/article/d20261203-africayouth1.html" },
+    ],
+    body: [
+      P(`Publiée début décembre, la neuvième édition de l'African Youth Survey, menée par PSB Insights pour la Fondation Ichikowitz auprès de 4 901 jeunes de 18 à 24 ans dans seize pays (dont le Nigeria, le Kenya, l'Afrique du Sud, la RDC, le Ghana et le Rwanda), fait apparaître un recul net de l'intention d'émigrer : 52 % des sondés se disent très ou plutôt susceptibles de quitter leur pays dans les trois prochaines années, contre 62 % lors de l'édition 2024.`),
+      P(`Le profil de cette mobilité change aussi de nature. Parmi ceux qui envisagent de partir, 68 % décrivent un projet de séjour temporaire, contre seulement 27 % qui visent une installation définitive à l'étranger. Beaucoup disent vouloir acquérir des compétences et un capital à l'étranger avant de rentrer investir dans leur pays d'origine - un motif de plus en plus mis en avant par les répondants, selon les auteurs de l'enquête.`),
+      P(`Côté destinations hors du continent, les États-Unis arrivent en tête avec 45 % des intentions citées, loin devant l'Europe de l'Ouest (17 %) - désormais talonnée par la Chine, à 16 %, signe d'une recomposition des pôles d'attraction migratoire longtemps dominés par les anciennes puissances coloniales. Au sein même du continent, l'Afrique du Sud reste la destination la plus citée, à 25 %.`),
+      P(`L'enquête relève par ailleurs un regain d'optimisme générationnel : 78 % des sondés estiment qu'ils connaîtront une vie meilleure que celle de leurs parents, et la proportion de jeunes optimistes quant à l'avenir du continent progresse à 43 %. Des chiffres qui nuancent le récit d'une jeunesse africaine massivement tournée vers la seule option du départ définitif.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
