@@ -19,6 +19,8 @@ const UA = "diaspora-chuchote/1.0 (https://diaspora-chuchote.vercel.app; diasmec
 
 // Termes de recherche Wikimedia Commons par slug (sinon : tags puis titre).
 const QUERIES = {
+  "senegal-338-milliards-obligations-cotees-brvm": "Abidjan stock exchange building",
+  "cour-comptes-outremer-cap-clair-convergence": "Fort-de-France Martinique harbor",
   "nahel-cassation-requalification-2026": "courthouse France building",
   "miss-univers-2025-polemiques-olivia-yace": "beauty pageant stage",
   "ouragan-melissa-caraibes-reconstruction": "hurricane damage Caribbean",
