@@ -6,6 +6,54 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "senegal-338-milliards-obligations-cotees-brvm",
+    title: "Sénégal : 338,2 milliards de FCFA d'obligations d'État cotés à la BRVM, un pas vers la liquidité pour la diaspora",
+    standfirst:
+      "Quatre lignes obligataires souscrites à l'automne ont été admises à la cote le 29 décembre, selon la Bourse régionale des valeurs mobilières. Les petits porteurs, dont les épargnants de la diaspora, peuvent désormais les revendre avant échéance.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2026-12-30",
+    reading: 4,
+    tags: ["Diaspora bond", "BRVM", "Sénégal", "Épargne"],
+    sources: [
+      { name: "Financial Afrik - « BRVM : 338,2 milliards de FCFA d'obligations sénégalaises cotées »", url: "https://www.financialafrik.com/en/2026/12/30/brvm-338-2-billion-fcfa-of-senegalese-bonds-listed/" },
+      { name: "CNBC Africa / Reuters - « Senegal raises $582 million via regional debt market in second bond issue this year »", url: "https://www.cnbcafrica.com/2026/senegal-raises-582-million-via-regional-debt-market-in-second-bond-issue-this-year" },
+      { name: "Dabafinance - « Senegal Raises 338 Billion CFA Francs Through an Oversubscribed Bond Offering »", url: "https://dabafinance.com/en/news/senegal-raises-338-billion-cfa-francs-through-an-oversubscribed-bond-offering-2026-10-15" },
+    ],
+    body: [
+      P(`Selon l'avis n°374-2026 de la Bourse régionale des valeurs mobilières (BRVM), quatre lignes d'emprunts obligataires de l'État du Sénégal, pour un montant nominal cumulé de 338,2 milliards de FCFA (environ 548 millions de dollars), ont été admises à la cote le 29 décembre 2026 et négociées au pair, à 10 000 FCFA l'unité.`),
+      P(`Ces titres correspondent à la deuxième émission obligataire de l'État sénégalais de l'année, souscrite entre le 23 septembre et le 13 octobre 2026 pour un objectif initial de 200 milliards de FCFA. Selon l'arrangeur de l'opération, cité par Reuters, l'émission a finalement été sursouscrite à hauteur de 169,1 %, avec quatre tranches de 3, 5, 7 et 10 ans portant des coupons allant de 6,40 % à 6,95 %.`),
+      P(`Le nominal réduit de 10 000 FCFA avait déjà, lors de la souscription, pour objectif de faciliter l'accès des ménages et des Sénégalais de l'étranger à ce type de placement. Sa cotation officielle à la BRVM change la donne pour ces petits porteurs : elle ouvre un marché secondaire qui permet, en théorie, de revendre ses obligations avant leur échéance plutôt que d'attendre plusieurs années pour récupérer son capital - un frein régulièrement cité par les investisseurs de la diaspora intéressés par les émissions souveraines ouest-africaines.`),
+      P(`L'accès reste toutefois encadré : l'achat et la revente de titres à la BRVM passent obligatoirement par une société de gestion et d'intermédiation (SGI) agréée par le régulateur régional, le Conseil régional de l'épargne publique et des marchés financiers. Aucune plateforme de courtage grand public ne permet aujourd'hui d'y accéder directement depuis l'étranger.`),
+    ],
+  },
+  {
+    slug: "cour-comptes-outremer-cap-clair-convergence",
+    title: "Outre-mer : la Cour des comptes dénonce des politiques publiques « d'une faible efficacité »",
+    standfirst:
+      "Dans une note publiée le 22 décembre, la juridiction financière juge que l'État n'a atteint ni la convergence des niveaux de vie avec l'Hexagone, ni une meilleure intégration régionale des territoires ultramarins, malgré plus de 21 milliards d'euros de crédits engagés en 2025.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-30",
+    reading: 5,
+    tags: ["Outre-mer", "Cour des comptes", "Politiques publiques"],
+    sources: [
+      { name: "Outre-mer La 1ère - « Outre-mer : des aides massives à la \"faible efficacité\", juge la Cour des comptes »", url: "https://la1ere.franceinfo.fr/guadeloupe/outre-mer-des-aides-massives-a-la-faible-efficacite-juge-la-cour-des-comptes-1769834.html" },
+      { name: "Outre-mer La 1ère - « Eau, logement, sécurité : la Cour des comptes étrille l'action de l'État dans les Outre-mer »", url: "https://la1ere.franceinfo.fr/eau-logement-securite-la-cour-des-comptes-etrille-l-action-de-l-etat-dans-les-outre-mer-1769813.html" },
+      { name: "RCI - « Outre-mer : la Cour des comptes réclame \"un cap clair\" pour l'action de l'État »", url: "https://rci.fm/deuxiles/infos/Politique/Outre-mer-la-Cour-des-comptes-reclame-un-cap-clair-pour-laction-de-lEtat" },
+    ],
+    body: [
+      P(`Dans une note thématique publiée le 22 décembre 2026 - une première, selon elle, consacrée exclusivement aux territoires ultramarins - la Cour des comptes dresse un bilan sévère de l'action économique et sociale de l'État en Outre-mer. Elle constate que les deux objectifs affichés depuis des années, la convergence des niveaux de vie avec l'Hexagone et une meilleure intégration des territoires dans leur environnement régional, restent loin d'être atteints malgré les moyens engagés.`),
+      P(`Selon la juridiction financière, l'État a mobilisé 21,07 milliards d'euros de crédits budgétaires et 5,5 milliards d'euros de réductions d'impôt en faveur des Outre-mer en 2025, pour une « faible efficacité » globale. Elle pointe une action publique éclatée entre de multiples ministères et dispositifs, et une « planification tous azimuts » qu'elle juge impossible à mettre en œuvre dans les faits.`),
+      P(`La Cour critique en particulier le manque de coordination et la complexité des contrats de convergence censés structurer l'action de l'État avec chaque collectivité, ainsi que l'absence d'évaluation réelle de dispositifs fiscaux comme ceux issus de la loi pour le développement économique des Outre-mer (Lodeom). Elle illustre la dépendance de certains territoires aux transferts publics : à Mayotte, ceux-ci représentaient 75 % du PIB en 2022.`),
+      P(`Pour les diasporas ultramarines installées en Hexagone, qui suivent de près la situation économique et sociale de leurs territoires d'origine - accès à l'eau, logement, sécurité -, ce constat vient s'ajouter à une longue série de rapports critiques. La Cour appelle désormais l'État à fixer, avec chaque territoire, un cap clair et des priorités mieux territorialisées plutôt que des objectifs généraux difficiles à décliner sur le terrain.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
