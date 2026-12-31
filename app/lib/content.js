@@ -6,6 +6,102 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "cuba-frappes-americaines-reactions-antilles-decembre-2026",
+    title: "Frappe américaine sur Cuba : les Antilles françaises en première ligne de l'inquiétude",
+    standfirst:
+      "Donald Trump a annoncé le 28 décembre une frappe « de précision » contre un site militaire de La Havane. Au-delà de la condamnation quasi unanime de la classe politique française, les élus de Guadeloupe et de Martinique s'inquiètent de la proximité géographique avec Cuba.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-31",
+    reading: 4,
+    tags: ["Cuba", "Caraïbes", "Diplomatie"],
+    sources: [
+      { name: "Paris Match Belgique - « Les États-Unis lancent une frappe « de précision » contre Cuba, annonce Donald Trump »", url: "https://www.parismatch.be/actualites/monde/2026/12/28/les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-annonce-donald-trump-2XM7PXZ5CBGCXESVONEF3S2HSM/" },
+      { name: "Outremers360 - « Cuba : Emmanuel Macron déplore une action en violation du droit international »", url: "https://outremers360.com/bassin-atlantique-appli/cuba-emmanuel-macron-deplore-une-action-en-violation-du-droit-international" },
+      { name: "Al Jazeera - « Major airlines halt flights to Cuba after US air strikes »", url: "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes" },
+    ],
+    body: [
+      P(`Le 28 décembre 2026, Donald Trump a annoncé une frappe « de précision » contre un port militaire de La Havane, où les États-Unis affirment que le régime cubain fabriquait et testait des drones d'attaque. Le secrétaire à la Défense Pete Hegseth a précisé que l'opération avait été menée par des avions F-35. La Havane dénonce une violation de son intégrité territoriale et affirme ne déplorer qu'un blessé ; le gouvernement cubain a appelé à manifester devant l'ambassade américaine.`),
+      P(`La frappe a suscité une condamnation quasi unanime de la classe politique française, de Dominique de Villepin à Marine Le Pen en passant par Raphaël Glucksmann. Emmanuel Macron a jugé, sur X, que l'opération avait été « menée en violation du droit international » et a appelé Washington à la retenue - une réaction jugée trop timide par plusieurs responsables, qui réclamaient une condamnation plus ferme. Le secrétaire général de l'ONU, António Guterres, a tenu des propos similaires, invoquant la Charte des Nations unies.`),
+      P(`Pour les élus des Antilles françaises, l'inquiétude dépasse le strict constat diplomatique. Le député de Guadeloupe Élie Califer a dénoncé « cette violation du droit international », rappelant qu'aucun État ne peut s'arroger le droit d'en bombarder un autre - et que La Havane n'est pas une capitale lointaine pour les Antillais, à quelques centaines de kilomètres de la Guadeloupe et de la Martinique. Le Rassemblement national comme La France insoumise ont de leur côté demandé au gouvernement de veiller à la sécurité de la Guadeloupe, de la Martinique, de Saint-Martin et de Saint-Barthélemy en cas d'embrasement régional.`),
+      P(`Donald Trump a par ailleurs averti qu'une riposte cubaine entraînerait une réponse « d'une ampleur jamais vue ». Plusieurs grandes compagnies aériennes ont suspendu leurs vols vers Cuba dès le 28 décembre, selon Al Jazeera, une incertitude supplémentaire pour les liaisons dans un bassin caribéen déjà fragilisé par les tensions diplomatiques.`),
+    ],
+  },
+  {
+    slug: "teddy-riner-tournee-outre-mer-presidentielle-2027",
+    title: "Présidentielle 2027 : Teddy Riner part en tournée dans les Outre-mer, l'eau en priorité",
+    standfirst:
+      "Candidat depuis le 9 novembre, le décuple champion du monde de judo, né à Pointe-à-Pitre, a choisi la Guadeloupe pour son premier grand meeting de campagne, avant la Martinique et la Guyane.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2026-12-31",
+    reading: 4,
+    tags: ["Guadeloupe", "Présidentielle 2027", "Outre-mer"],
+    sources: [
+      { name: "La Libre Belgique - « Des tatamis à l'Élysée ? Teddy Riner annonce sa candidature à la présidentielle »", url: "https://www.lalibre.be/dernieres-depeches/2026/11/09/des-tatamis-a-lelysee-teddy-riner-annonce-sa-candidature-a-la-presidentielle-TN24TXUYZBDHLNYIUW4YHZJEI4/" },
+      { name: "LCP - « Plan eau, vie chère, éducation : Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe »", url: "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting" },
+      { name: "DHnet - « Teddy Riner, en Guadeloupe, défend sa candidature lors de son premier meeting »", url: "https://www.dhnet.be/dernieres-depeches/2026/12/27/teddy-riner-en-guadeloupe-defend-sa-candidature-lors-de-son-premier-meeting-DEMHNL6FIND7JEDH7B63Z7PJTQ/" },
+    ],
+    body: [
+      P(`Annoncée le 9 novembre 2026 - « Je m'appelle Teddy Riner et je suis aujourd'hui candidat à l'élection présidentielle » -, la candidature du décuple champion du monde de judo peine à décoller dans les sondages, où il était encore crédité fin décembre de moins de 2 % des intentions de vote, trois mois et demi avant le premier tour.`),
+      P(`Pour relancer sa campagne, Teddy Riner a choisi de retourner dans son île natale : né à Pointe-à-Pitre, il a tenu le 26 décembre à Gosier, en Guadeloupe, son premier grand meeting, où il a reçu un accueil chaleureux selon plusieurs médias locaux et nationaux.`),
+      P(`Il y a présenté un plan eau chiffré à 2 à 2,5 milliards d'euros pour les Outre-mer, programmé sur cinq ans et confié à un partenariat public-privé, en promettant de régler la crise de l'eau « en moins de trois ans ». Il a aussi dénoncé la vie chère - citant des packs d'eau à 10 euros ou des yaourts vendus 9,85 euros -, proposé une négociation sur dix produits essentiels, et annoncé un renforcement des contrôles terrestres, aériens et maritimes contre le narcotrafic.`),
+      P(`Sa tournée doit se poursuivre en Martinique puis en Guyane. Minoritaire dans les sondages, sa candidature met en tout cas en avant, par la voix d'une figure sportive mondialement connue et originaire des Antilles, des revendications ultramarines rarement portées jusque dans la course à l'Élysée.`),
+    ],
+  },
+  {
+    slug: "nahel-cour-appel-versailles-renvoi-meurtre-novembre-2026",
+    title: "Mort de Nahel : la cour d'appel de Versailles confirme le renvoi du policier pour meurtre",
+    standfirst:
+      "Trois ans après la mort de l'adolescent à Nanterre, la chambre de l'instruction a tranché fin novembre en faveur d'un procès pour meurtre - une décision que la défense du policier entend contester devant la Cour de cassation.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-31",
+    reading: 4,
+    tags: ["Violences policières", "Justice", "France"],
+    sources: [
+      { name: "DHnet - « Mort de Nahel : la justice confirme en appel le renvoi du policier pour meurtre »", url: "https://www.dhnet.be/dernieres-depeches/2026/11/24/mort-de-nahel-la-justice-confirme-en-appel-le-renvoi-du-policier-pour-meurtre-BGLS2WMQK5FZXIWQDTEYIPHZKY/" },
+      { name: "Euronews - « Mort de Nahel Merzouk : la justice se prononce mardi sur le renvoi du policier pour meurtre »", url: "https://fr.euronews.com/2026/11/24/mort-de-nahel-merzouk-la-justice-se-prononce-mardi-sur-le-renvoi-du-policier-pour-meurtre" },
+      { name: "TimesLIVE (AFP) - « French police officer who shot teenager will face trial for murder »", url: "https://www.timeslive.co.za/news/world/2026-11-24-french-police-officer-who-shot-teenager-will-face-trial-for-murder/" },
+    ],
+    body: [
+      P(`Le 24 novembre 2026, la chambre de l'instruction de la cour d'appel de Versailles a ordonné le renvoi du policier Florian M. devant la cour d'assises des Hauts-de-Seine pour meurtre, et non plus pour violences volontaires ayant entraîné la mort sans intention de la donner. Cette décision fait suite à l'arrêt de la Cour de cassation qui avait annulé en juin la requalification prononcée en mars par la même cour d'appel, jugée alors « non justifiée ».`),
+      P(`Le policier avait tué Nahel Merzouk, 17 ans, le 27 juin 2023 lors d'un contrôle routier à Nanterre - un tir qui avait déclenché plusieurs nuits d'émeutes dans tout le pays. Depuis, le dossier a connu plusieurs retournements sur la seule question de la qualification pénale des faits, entre meurtre et violences mortelles, avant que les juges de Versailles ne tranchent une nouvelle fois en faveur de la qualification la plus grave.`),
+      P(`La défense du policier a annoncé se pourvoir en cassation contre cette décision, ce qui retarde d'autant la tenue d'un procès : aucune date d'audience ne peut être fixée tant que la qualification des faits n'est pas définitive.`),
+      P(`Pour les familles de victimes de tirs policiers lors de refus d'obtempérer et les associations qui suivent le dossier, cette nouvelle étape judiciaire confirme que la mort de Nahel reste, plus de trois ans après les faits, l'un des cas les plus scrutés du débat sur les violences policières et leur traitement par la justice.`),
+    ],
+  },
+  {
+    slug: "bresil-quilombolas-titres-fonciers-lula-novembre-2026",
+    title: "Brésil : Lula remet de nouveaux titres fonciers aux quilombolas, au nom d'une « dette historique »",
+    standfirst:
+      "Lors d'un rassemblement pour l'égalité raciale au Palais du Planalto, le président brésilien a signé de nouveaux décrets de régularisation foncière en faveur des communautés descendantes d'esclaves marrons.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2026-12-31",
+    reading: 4,
+    tags: ["Brésil", "Afrodescendants", "Réparations"],
+    sources: [
+      { name: "Agência Gov (EBC) - « Lula entrega títulos a terras quilombolas e cita dívida gerada pela escravidão »", url: "https://agenciagov.ebc.com.br/noticias/202611/lula-participa-do-ato-brasil-pela-igualdade-racial-201co-que-me-motiva-e-saber-a-quantidade-de-avancos-que-a-gente-ainda-vai-ter201d" },
+      { name: "CUT Brasil - « Lula entrega títulos a quilombolas e reforça compromisso com a reparação histórica »", url: "https://www.cut.org.br/noticias/lula-entrega-titulos-a-quilombolas-e-reforca-compromisso-com-a-reparacao-histori-26bd/" },
+      { name: "Congresso em Foco - « Lula titula quilombos e critica abandono pós-abolição »", url: "https://www.congressoemfoco.com.br/noticia/119625/lula-titula-quilombos-e-critica-abandono-pos-abolicao--virou-inferno" },
+    ],
+    body: [
+      P(`Réuni le 30 novembre 2026 au Palácio do Planalto pour l'« Ato Brasil pela Igualdade Racial », Lula a remis 23 titres de propriété portant sur 14 territoires quilombolas répartis dans dix États, au bénéfice de 1 251 familles, selon le gouvernement brésilien. Il a par ailleurs signé 19 décrets d'intérêt social ouvrant la voie à la régularisation de plus de 38 500 hectares supplémentaires pour 1 725 familles ; l'ensemble des mesures annoncées ce jour-là doit bénéficier, au total, à 3 478 familles réparties dans 16 États.`),
+      P(`Le président a présenté cette titularisation comme une forme de réparation, affirmant en substance que chaque titre remis est une dette qui se rembourse. Selon le gouvernement, sa présidence a désormais délivré 74 titres fonciers quilombolas depuis son retour au pouvoir, pour une surface cumulée de 93 000 hectares et 8 317 familles concernées.`),
+      P(`Les quilombolas, descendants des esclaves marrons qui avaient fondé des communautés autonomes pendant la période coloniale, représentent plusieurs millions de personnes au Brésil. La Constitution de 1988 leur reconnaît un droit à la propriété collective de leurs terres traditionnelles, mais sa mise en œuvre reste lente, freinée par des intérêts agricoles et miniers concurrents.`),
+      P(`L'annonce s'inscrit dans une série de mesures en faveur de l'égalité raciale engagées par le gouvernement Lula depuis 2023 - titularisations foncières, logement social, accès au crédit -, sans toutefois inclure de dispositif de compensation financière directe pour l'esclavage, contrairement à ce que réclament certains mouvements afro-brésiliens.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
