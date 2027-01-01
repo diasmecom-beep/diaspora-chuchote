@@ -8,6 +8,102 @@ const P = (s) => s.trim();
 export const ARTICLES = [
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
+    slug: "guyane-chu-fusion-hopitaux-2027",
+    title: "Guyane : le CHU entre en vigueur, une fusion hospitalière inédite en Outre-mer",
+    standfirst:
+      "Un décret signé début décembre fusionne les trois hôpitaux du territoire en un centre hospitalier universitaire unique au 1er janvier 2027. Une étape juridique qui doit clarifier une organisation longtemps fragmentée.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2027-01-01",
+    reading: 4,
+    tags: ["Guyane", "Santé", "Outre-mer"],
+    sources: [
+      { name: "Outremers360 - « CHU de Guyane : un nouveau bâtiment de consultations et des priorités pour 2027 »", url: "https://outremers360.com/bassin-atlantique-appli/chu-de-guyane-un-nouveau-batiment-de-consultations-et-des-priorites-pour-2027" },
+      { name: "la1ère (France Info) - « Hôpitaux de Guyane : le décret officialise leur regroupement en centre hospitalier régional »", url: "https://la1ere.franceinfo.fr/guyane/hopitaux-de-guyane-le-decret-officialise-leur-regroupement-en-centre-hospitalier-regional-1588347.html" },
+      { name: "Ministère de la Santé - « Création du centre hospitalier universitaire (CHU) de Guyane »", url: "https://sante.gouv.fr/creation-du-centre-hospitalier-universitaire-chu-de-guyane-une-avancee-historique-pour-la-souverainete-sanitaire-et-academique-du-territoire" },
+    ],
+    body: [
+      P(`Le 7 décembre 2026, le Premier ministre Sébastien Lecornu a signé le décret fusionnant en un centre hospitalier universitaire unique les trois établissements de Guyane : le centre hospitalier de Cayenne, celui de l'Ouest guyanais à Saint-Laurent-du-Maroni, et celui de Kourou. L'objectif affiché par la direction est une unité juridique et opérationnelle effective au 1er janvier 2027.`),
+      P(`Le CHU de Guyane existait déjà depuis le 1er janvier 2025 sous la forme d'un groupement de coopération sanitaire, qui avait transféré vers la nouvelle structure environ 80 % des autorisations d'activité et des équipements lourds des trois hôpitaux. Le décret referme cette phase transitoire. Son directeur général, Ahmed El-Bahri, place la « souveraineté sanitaire » au cœur de sa stratégie, tout en prévenant que les effets concrets sur le terrain ne seront pas immédiats.`),
+      P(`Sur le plan financier, l'établissement affiche un déficit de l'ordre de 75 millions d'euros. Un nouveau bâtiment de consultations doit être livré à Cayenne au premier trimestre 2027, avec une ouverture espérée en février après le passage de la commission de sécurité prévu en janvier.`),
+      P(`Pour une population confrontée à des indicateurs sanitaires parmi les plus dégradés de France, cette fusion doit mettre fin à une organisation hospitalière longtemps éclatée entre trois établissements aux moyens inégaux, de Cayenne au Maroni.`),
+    ],
+  },
+  {
+    slug: "rwanda-diaspora-transferts-640-millions-2025",
+    title: "Rwanda : la diaspora devient le premier créancier du quotidien des familles",
+    standfirst:
+      "Les transferts de la diaspora rwandaise ont atteint un record de 640 millions de dollars en 2025, en hausse de 69 % depuis 2021. Plus de la moitié sert désormais à couvrir des dépenses courantes plutôt qu'à investir.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2027-01-01",
+    reading: 4,
+    tags: ["Rwanda", "Transferts de fonds", "Diaspora"],
+    sources: [
+      { name: "Le360 Afrique - « Rwanda : la diaspora devient le premier créancier du quotidien, entre filet social et pari productif »", url: "https://afrique.le360.ma/societe/rwanda-la-diaspora-devient-le-premier-creancier-du-quotidien-entre-filet-social-et-pari-productif_NRPRMIK4VJD4NPL7R4KI4ER7XU/" },
+      { name: "Financial Afrik - « Rwanda : la diaspora a transféré 640 millions USD en 2025 »", url: "https://www.financialafrik.com/2026/08/25/rwanda-la-diaspora-a-transfere-640-millions-usd-en-2025/" },
+      { name: "FIDA - « Nouveau rapport du FIDA : les envois de fonds ont presque doublé en dix ans et atteint 729 milliards d'USD en 2025 »", url: "https://www.ifad.org/fr/w/actualites/nouveau-rapport-du-fida.-les-envois-de-fonds-ont-presque-double-en-dix-ans-et-atteint-729-milliards-d-usd-en-2025" },
+    ],
+    body: [
+      P(`Selon les chiffres de la Banque nationale du Rwanda (BNR), relayés par Le360 et Financial Afrik, les transferts de fonds de la diaspora rwandaise ont atteint 640 millions de dollars en 2025 - un record, en hausse d'environ 69 % depuis 2021.`),
+      P(`Cette progression traduit un basculement d'usage. Pour une part croissante des ménages, l'argent envoyé depuis l'étranger n'est plus un appoint occasionnel mais une ressource de subsistance : selon Le360, 53 % de ces transferts servent à couvrir des dépenses de la vie courante - alimentation, loyer, santé, scolarité -, contre seulement 10 % orientés vers la création ou le développement d'une activité économique.`),
+      P(`D'autres relais de la BNR précisent qu'environ 3 % des adultes rwandais ont déclaré avoir reçu des fonds de l'étranger au cours de l'année, contre 1 % en ayant envoyé hors du pays - signe d'une diaspora numériquement restreinte, mais dont le poids financier dépasse largement sa taille démographique.`),
+      P(`Le phénomène dépasse le seul Rwanda : selon un rapport du Fonds international de développement agricole (FIDA) publié en septembre 2026, les transferts de la diaspora vers l'ensemble du continent africain ont atteint 124,2 milliards de dollars en 2025, davantage que l'aide publique au développement reçue par l'Afrique.`),
+    ],
+  },
+  {
+    slug: "caricom-royaume-uni-excuses-esclavage-sans-reparations",
+    title: "Esclavage : le Royaume-Uni s'ouvre à des excuses, la Caricom réclame des réparations",
+    standfirst:
+      "À la veille du sommet du Commonwealth fin octobre, le Premier ministre britannique Andy Burnham s'est dit « ouvert » à des excuses officielles pour la traite transatlantique - mais a exclu tout versement de réparations. La Caricom juge le geste insuffisant.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2027-01-01",
+    reading: 4,
+    tags: ["Réparations", "Caraïbes", "Royaume-Uni"],
+    sources: [
+      { name: "Al Jazeera - « Burnham opens door to formal apology for Britain's slave trade »", url: "https://www.aljazeera.com/news/2026/10/31/burnham-opens-door-to-formal-apology-for-britains-slave-trade" },
+      { name: "Al Jazeera - « Burnham 'open' to UK slavery apology, but not reparations: Why now? »", url: "https://www.aljazeera.com/news/2026/11/1/burnham-open-to-uk-slavery-apology-but-not-reparations-why-now" },
+      { name: "CTV News - « The UK's stance on its role in the slave trade is shifting, but reparations remain off the table »", url: "https://www.ctvnews.ca/world/article/the-uks-stance-on-its-role-in-the-slave-trade-is-shifting-but-reparations-remain-off-the-table/" },
+    ],
+    body: [
+      P(`À la veille du sommet du Commonwealth, fin octobre 2026, le Premier ministre britannique Andy Burnham s'est dit « ouvert » à la présentation d'excuses officielles pour le rôle de la Grande-Bretagne dans la traite transatlantique, et a proposé un « dialogue structuré » avec les pays affectés. Il a toutefois explicitement écarté toute réparation financière, estimant que les Britanniques d'aujourd'hui ne sauraient être tenus responsables de torts historiques commis sous des lois d'une autre époque.`),
+      P(`La Communauté caribéenne (Caricom) a salué cette ouverture tout en avertissant qu'elle restait insuffisante. « Une excuse est une première étape essentielle », a réagi l'organisation dans un communiqué, « mais une excuse sans réparation est incomplète. » Le Premier ministre de Sainte-Lucie, Philip J. Pierre, qui préside la Caricom, a pour sa part salué la disposition de Londres à engager ce dialogue.`),
+      P(`Le plan en dix points porté par la Caricom place en effet l'excuse officielle en première demande, suivie de programmes éducatifs et culturels, d'annulations de dette et d'une compensation financière. Le gouvernement britannique privilégie de son côté des mesures d'allègement de dette plutôt qu'un versement direct aux États caribéens.`),
+      P(`La séquence a aussi ravivé une controverse intérieure : la cheffe de l'opposition conservatrice, Kemi Badenoch, a dénoncé une démarche selon elle destinée à ouvrir la voie à des demandes d'argent, tandis que Buckingham Palace a précisé que le roi Charles III ne présenterait pas lui-même d'excuses formelles pour l'esclavage lors de son déplacement dans la région.`),
+    ],
+  },
+  {
+    slug: "benin-my-afro-origins-nationalite-afrodescendants",
+    title: "Bénin : 53 nouveaux Afro-descendants de la diaspora obtiennent la nationalité",
+    standfirst:
+      "Le 24 octobre, des personnes originaires notamment d'Haïti, de Martinique et de France ont reçu leur attestation de nationalité béninoise à Cotonou. Le programme « My Afro Origins » a multiplié les cérémonies tout au long de 2026.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2027-01-01",
+    reading: 4,
+    tags: ["Bénin", "Nationalité", "Afrodescendants"],
+    sources: [
+      { name: "APA News - « Bénin : 53 Afro-descendants acquièrent la nationalité »", url: "https://fr.apanews.net/society/benin-53-afro-descendants-acquierent-la-nationalite/" },
+      { name: "Alwihda Info - « My Afro Origins : le Bénin consolide le pont mémoriel avec sa diaspora »", url: "https://www.alwihdainfo.com/my-afro-origins-le-benin-consolide-le-pont-memoriel-avec-sa-diaspora-a147207/" },
+      { name: "Gouvernement du Bénin - « Retour aux sources : des Afro-descendants deviennent citoyens béninois »", url: "https://www.gouv.bj/article/3716/retour-sources-afro-descendants-deviennent-citoyens-beninois/" },
+    ],
+    body: [
+      P(`Le 24 octobre 2026, 53 personnes originaires notamment d'Haïti, de Martinique et de France ont reçu, au Complexe judiciaire de Cotonou, leur attestation de nationalité béninoise dans le cadre du programme « My Afro Origins », porté par le ministère béninois de la Justice et de la Législation.`),
+      P(`Ce dispositif permet à des personnes afro-descendantes, au terme de démarches de reconnexion à leurs origines, d'obtenir la nationalité béninoise sans renoncer à leur nationalité d'origine. Les cérémonies se sont multipliées tout au long de 2026 : neuf personnes, majoritairement haïtiennes, en mars ; 22 en mai ; 28 venues notamment des États-Unis et d'Haïti en juillet, à l'occasion de la Journée mondiale de lutte contre la traite des êtres humains ; puis dix nouvelles attestations en août, dont celle d'un ressortissant de Guadeloupe installé en France.`),
+      P(`Le programme s'inscrit dans une politique plus large de « retour aux sources » portée par Cotonou, qui ambitionne de faire du Bénin un point d'ancrage mémoriel pour les diasporas afro-descendantes des Caraïbes et des Amériques, dans la continuité d'initiatives comparables menées par le Ghana ou la Côte d'Ivoire.`),
+      P(`Pour les bénéficiaires, souvent engagés dans des démarches individuelles de longue haleine, l'attestation a une portée qui dépasse le cadre administratif : elle officialise un lien avec un territoire que l'histoire de la traite avait rompu, plusieurs générations plus tôt.`),
+    ],
+  },
+  {
     slug: "nahel-cassation-requalification-2026",
     title: "Mort de Nahel : la Cour de cassation annule la requalification, le procès en suspens",
     standfirst:
