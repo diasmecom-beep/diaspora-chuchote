@@ -15,7 +15,8 @@ const OUT_DIR = path.join(ROOT, "public", "veille");
 const CREDITS = path.join(ROOT, "app", "lib", "photos.json");
 const FORCE = process.argv.includes("--force");
 const ONLY = (process.argv.find((a) => a.startsWith("--only=")) || "").slice(7).split(",").filter(Boolean);
-const UA = "diaspora-chuchote/1.0 (https://diaspora-chuchote.vercel.app; diasmecom@gmail.com)";
+const CONTACT = process.env.FETCH_PHOTOS_CONTACT || "";
+const UA = `diaspora-chuchote/1.0 (https://diaspora-chuchote.vercel.app${CONTACT ? `; ${CONTACT}` : ""})`;
 
 // Termes de recherche Wikimedia Commons par slug (sinon : tags puis titre).
 const QUERIES = {
@@ -52,6 +53,8 @@ const QUERIES = {
   "video-franciser-son-prenom": "job interview office",
   "video-diaspora-bond-mode-emploi": "bank building Africa",
   "video-cours-de-danse-transmission": "African dance workshop",
+  "congo-brazzaville-suppression-visas-africains-2027": "Brazzaville Congo border",
+  "mayotte-smic-hausse-3-3-pourcent-2027": "Mayotte market street",
 };
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

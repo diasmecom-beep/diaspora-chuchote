@@ -6,6 +6,54 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "congo-brazzaville-suppression-visas-africains-2027",
+    title: "Le Congo-Brazzaville ouvre ses frontières à tous les Africains dès ce 1er janvier",
+    standfirst:
+      "La mesure annoncée en mai 2026 par Denis Sassou N'Guesso entre en vigueur aujourd'hui : les ressortissants africains n'ont plus besoin de visa pour entrer au Congo. Un système d'e-visa et d'autorisation électronique de voyage doit encadrer la mise en œuvre.",
+    volet: "politique",
+    kind: "info",
+    author: "La rédaction",
+    role: "Politique",
+    date: "2027-01-01",
+    reading: 4,
+    tags: ["Congo-Brazzaville", "Libre circulation", "Intégration africaine"],
+    sources: [
+      { name: "APA News - « Congo-Brazzaville supprimera les visas pour les Africains à partir de 2027 »", url: "https://fr.apanews.net/diplomacy/congo-brazzaville-supprimera-les-visas-pour-les-africains-a-partir-de-2027/" },
+      { name: "Africanews - « Congo throws open its borders to Africa »", url: "https://www.africanews.com/2026/05/26/congo-throws-open-its-borders-to-africa/" },
+      { name: "Koaci - « Congo : la fin des visas pour les Africains prévue au 1er janvier 2027 »", url: "https://www.koaci.com/index.php/article/2026/12/27/congo/politique/congo-la-fin-des-visas-pour-les-africains-prevue-au-1er-janvier-2027_204151.html" },
+    ],
+    body: [
+      P(`À compter de ce 1er janvier 2027, tout ressortissant d'un pays africain peut en principe entrer au Congo-Brazzaville muni de son seul passeport en cours de validité, sans formalité de visa préalable. La mesure avait été annoncée le 25 mai 2026 par le président Denis Sassou N'Guesso, en marge des Assemblées annuelles de la Banque africaine de développement réunies à Brazzaville.`),
+      P(`Le Parlement congolais a adopté le texte inscrivant cette exemption dans le droit national avant la clôture de sa session budgétaire, le 23 décembre 2026. Le Conseil des ministres a ensuite, le 28 décembre, adopté un projet de décret organisant un système national de visa électronique et d'autorisation électronique de voyage (ETA) : le premier pour les voyageurs encore soumis à obligation de visa, le second pour ceux qui en sont désormais dispensés.`),
+      P(`Les modalités pratiques - déclaration préalable en ligne, pièces exigées, éventuelles exceptions par pays - restent à préciser par les autorités congolaises à l'usage. Plusieurs médias panafricains notent que le calendrier serré entre l'adoption du décret et son entrée en vigueur laisse planer une incertitude sur l'état de préparation effectif des postes-frontières.`),
+      P(`Pour la diaspora congolaise et, plus largement, africaine, la portée symbolique dépasse le seul Congo : la mesure s'inscrit dans une série d'annonces de libre circulation sur le continent, portées comme des gestes d'intégration panafricaine, à l'heure où les visas restent pour beaucoup l'un des obstacles concrets aux allers-retours avec le pays d'origine.`),
+    ],
+  },
+  {
+    slug: "mayotte-smic-hausse-3-3-pourcent-2027",
+    title: "À Mayotte, le Smic augmente de 3,3 % pour se rapprocher du niveau hexagonal",
+    standfirst:
+      "Un décret publié fin décembre relève le salaire minimum mahorais à 10,03 euros brut de l'heure à compter de ce 1er janvier, contre 9,71 euros. Une hausse que le gouvernement présente comme un pas vers l'alignement avec la France hexagonale, où le Smic reste stable.",
+    volet: "emploi",
+    kind: "info",
+    author: "La rédaction",
+    role: "Emploi",
+    date: "2027-01-01",
+    reading: 3,
+    tags: ["Mayotte", "Smic", "Outre-mer"],
+    sources: [
+      { name: "Légisocial - « Mayotte : le Smic augmente de 3,30 % au 1er janvier 2027 »", url: "https://www.legisocial.fr/actualites-sociales/8311-mayotte-smic-augmente-330-1er-janvier-2027.html" },
+      { name: "MoneyVox - « Smic : le salaire minimum en hausse de 3,30 % au 1er janvier 2027 à Mayotte »", url: "https://www.moneyvox.fr/votre-argent/actualites/111795/smic-le-salaire-minimum-en-hausse-de-3-30-au-1er-janvier-2027-a-mayotte" },
+      { name: "Outremers360 - « Le décret revalorisant le Smic à Mayotte présenté en Conseil des ministres »", url: "https://outremers360.com/bassin-indien-appli/le-decret-revalorisant-le-smic-a-mayotte-presente-en-conseil-des-ministres" },
+    ],
+    body: [
+      P(`Le décret n° 2026-1196, daté du 17 décembre 2026 et publié au Journal officiel le lendemain, fixe à 10,03 euros brut le taux horaire du salaire minimum de croissance applicable à Mayotte à compter du 1er janvier 2027, contre 9,71 euros depuis le 1er décembre. Pour un temps plein de 35 heures hebdomadaires, le mensuel brut passe de 1 472,68 à 1 521,22 euros, soit une hausse de 3,30 %.`),
+      P(`Le gouvernement justifie ce relèvement par la volonté de rapprocher progressivement le Smic mahorais de celui de la France hexagonale : selon le ministère du Travail, cette revalorisation porte le Smic net mahorais à 90 % du Smic net applicable dans l'Hexagone. Ni le décret ni le communiqué ministériel ne publient toutefois de montant net en euros pour Mayotte.`),
+      P(`Partout ailleurs - Hexagone, Guadeloupe, Martinique, Guyane, La Réunion, Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon - le Smic reste inchangé au 1er janvier, à 12,51 euros brut de l'heure : la revalorisation annuelle de 1,6 % y avait été anticipée dès le 1er décembre 2026. Mayotte est donc, cette année, le seul territoire concerné par une hausse au 1er janvier, la prochaine revalorisation générale n'étant attendue qu'en 2028.`),
+      P(`L'écart entre les deux Smic reste net malgré ce geste : à 10,03 euros, le taux horaire mahorais demeure inférieur de près d'un cinquième à celui appliqué dans le reste du territoire français, dans un département où le coût de la vie et l'accès à l'emploi formel restent des sujets sensibles pour une partie importante de la population, diaspora comorienne comprise.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
