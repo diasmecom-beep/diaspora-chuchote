@@ -6,6 +6,125 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "benimana-rwanda-oscars-2027-selection",
+    title: "Oscars 2027 : le film rwandais Ben'Imana, seul représentant africain en lice",
+    standfirst:
+      "Primé à Cannes, le premier long métrage de la réalisatrice Marie-Clémentine Dusabejambo est devenu, le 15 décembre, la première soumission rwandaise aux Oscars à figurer sur la liste restreinte du meilleur film international.",
+    volet: "culture",
+    kind: "info",
+    author: "La rédaction",
+    role: "Culture",
+    date: "2027-01-02",
+    reading: 4,
+    tags: ["Rwanda", "Cinéma", "Oscars", "Diaspora"],
+    sources: [
+      { name: "The New Times (Rwanda) - « Ben'Imana takes step closer to 2027 Oscars »", url: "https://www.newtimes.co.rw/article/41273/entertainment/cinema/benimana-takes-step-closer-to-2027-oscars" },
+      { name: "Khaleej Times - « Oscars 2027: Rwanda enters 'International Feature Race' category for the first time »", url: "https://www.khaleejtimes.com/entertainment/oscars-2027-rwanda-enters-international-feature-race-category-first-time" },
+      { name: "TheWrap - « How Rwandan Director Dealt With 'Truths Beyond Human Imagination' in 'Ben'Imana' »", url: "https://thewrap.com/industry-news/awards/ben-imana-director-interview-marie-clementine-dusabejambo" },
+    ],
+    body: [
+      P(`Le 15 décembre 2026, l'Académie des arts et des sciences du cinéma a publié la liste restreinte de quinze films en lice pour l'Oscar du meilleur film international : « Ben'Imana » y figure comme unique représentant africain. C'est la toute première fois que le Rwanda soumet un film aux Oscars.`),
+      P(`Le long métrage, tourné en grande partie en kinyarwanda, se déroule en 2012, dix-huit ans après le génocide des Tutsi. Il suit Vénéranda, une survivante convaincue par la valeur des tribunaux communautaires pour avancer vers la justice et la réconciliation, dont les convictions sont mises à l'épreuve par la grossesse inattendue de sa fille. Isabelle Kabano y tient le rôle principal, aux côtés de Clémentine U. Nyirinkindi et Kesia Kelly Nishimwe ; le film est coproduit avec le Gabon et la Côte d'Ivoire.`),
+      P(`Présenté à Cannes en mai 2026, il y avait remporté la Caméra d'or, récompensant le meilleur premier film toutes sections confondues, ainsi que le prix de la Fipresci. Il avait ensuite été distingué meilleur film international aux Gotham Awards.`),
+      P(`Les cinq nommés de la catégorie seront annoncés le 21 janvier 2027, avant la cérémonie du 14 mars. Les films africains restent rares à ce stade de la compétition : lors de l'édition précédente, seule la Tunisie, avec « La Voix de Hind Rajab » de Kaouther Ben Hania, avait décroché une nomination dans cette catégorie pour le continent.`),
+    ],
+  },
+  {
+    slug: "petitot-martinique-cassation-rejuge-basse-terre",
+    title: "Martinique : la Cour de cassation annule la condamnation du leader du mouvement anti-vie chère",
+    standfirst:
+      "Rodrigue Petitot, figure de la mobilisation contre la vie chère en Martinique, avait été condamné en appel à un an de prison pour une intrusion dans la résidence préfectorale en 2024. La haute juridiction a cassé la décision pour un vice de procédure : il sera rejugé à Basse-Terre.",
+    volet: "societe",
+    kind: "info",
+    author: "La rédaction",
+    role: "Société",
+    date: "2027-01-02",
+    reading: 4,
+    tags: ["Martinique", "Vie chère", "Justice", "Outre-mer"],
+    sources: [
+      { name: "RCI - « Intrusion à la résidence préfectorale : la cour de cassation désavoue la cour d'appel, Rodrigue Petitot sera rejugé »", url: "https://rci.fm/deuxiles/infos/Justice/Intrusion-la-prefecture-la-cour-de-cassation-desavoue-la-cour-dappel-Rodrigue-Petitot" },
+      { name: "RCI - « Rodrigue Petitot bientôt rejugé en Guadeloupe : « L'affaire a été mal jugée », selon ses avocats »", url: "https://rci.fm/node/5584215" },
+      { name: "Le Club des juristes - « Menaces envers le préfet : Rodrigue Petitot condamné à un an de prison avec sursis »", url: "https://www.leclubdesjuristes.com/en-bref/menaces-envers-le-prefet-rodrigue-petitot-condamne-a-un-an-de-prison-avec-sursis-8945/" },
+    ],
+    body: [
+      P(`Le 6 octobre 2026, la Cour de cassation a annulé l'arrêt rendu le 21 août 2025 par la cour d'appel de Fort-de-France, qui avait condamné Rodrigue Petitot, figure du mouvement contre la vie chère en Martinique, à douze mois de prison ferme aménageables sous bracelet électronique.`),
+      P(`Les faits remontent au 11 novembre 2024 : Rodrigue Petitot s'était introduit sans autorisation dans la résidence du préfet de Martinique, avec trois autres militants, pendant une réunion avec le ministre des Outre-mer. Le tribunal correctionnel de Fort-de-France l'avait d'abord condamné, le 24 janvier 2025, à un an de prison avec sursis, estimant que ces faits ne relevaient pas d'une action militante protégée.`),
+      P(`La cassation repose sur un motif de procédure : les dispositions civiles du dossier étant devenues définitives, les parties civiles n'étaient plus parties à la procédure d'appel, de sorte que leur prise de parole à l'audience était irrégulière. La Cour de cassation ne s'est pas prononcée sur le fond et n'a pas examiné les autres moyens soulevés par la défense.`),
+      P(`L'affaire sera rejugée devant la cour d'appel de Basse-Terre, en Guadeloupe, sans qu'une date d'audience soit encore fixée. Pour les avocats de Rodrigue Petitot, cité à la tête du Rpprac lors des mobilisations de 2024 contre la vie chère, « l'affaire a été mal jugée ». Il fait par ailleurs l'objet d'autres procédures distinctes : une condamnation à dix mois de prison aménageable en décembre 2024 pour menaces envers des élus, et une relaxe en août 2025 dans un dossier d'incitation aux émeutes.`),
+    ],
+  },
+  {
+    slug: "africa-aipreneur-prize-2027-candidatures",
+    title: "Intelligence artificielle : un concours doté de 900 000 dollars pour les startups africaines",
+    standfirst:
+      "Cassava Technologies et la fondation AISCA ont ouvert les candidatures de l'« Africa AiPreneur Prize », jusqu'au 22 janvier, pour récompenser dix start-up africaines de l'IA lors d'une finale à Kigali en mars.",
+    volet: "innovation",
+    kind: "info",
+    author: "La rédaction",
+    role: "Innovation",
+    date: "2027-01-02",
+    reading: 3,
+    tags: ["Intelligence artificielle", "Startups", "Rwanda", "Financement"],
+    sources: [
+      { name: "The New Times (Rwanda) - « Kigali to host African AI startup competition offering $900,000 in prizes »", url: "https://www.newtimes.co.rw/article/41252/news/technology/kigali-to-host-african-ai-startup-competition-offering-900000-in-prizes" },
+      { name: "TechTrendsKE - « Cassava and AISCA launch US$300,000 Africa AiPreneur Prize for AI startups »", url: "https://techtrendske.co.ke/2026/12/15/cassava-aisca-africa-aipreneur-prize-ai-startups/" },
+      { name: "Opportunities For Africans - « The Cassava Technologies / AISCA Africa AiPreneur Prize 2027 »", url: "https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027/" },
+    ],
+    body: [
+      P(`Lancé le 15 décembre 2026 par Cassava Technologies, le groupe technologique du milliardaire zimbabwéen Strive Masiyiwa, et par la fondation AISCA (AI Skills and Compute Africa Foundation), l'« Africa AiPreneur Prize » cible les entreprises qui développent des solutions d'intelligence artificielle sur le continent, dans des domaines comme la santé, l'agriculture, l'éducation, l'inclusion financière, le climat, la protection sociale ou les industries créatives.`),
+      P(`Dix finalistes seront sélectionnés pour présenter leur projet lors d'une finale prévue à Kigali le 22 mars 2027. Le lauréat recevra 200 000 dollars en numéraire et 100 000 dollars de ressources de calcul informatique offertes par Cassava ; le deuxième, 50 000 dollars et des crédits Cassava ; les huit autres finalistes se partageront 10 000 dollars chacun ainsi que des crédits complémentaires - soit une enveloppe totale avoisinant 900 000 dollars selon plusieurs médias spécialisés.`),
+      P(`L'AISCA, fondation lancée à Kigali avec un financement d'amorçage de Cassava Technologies, dit vouloir combler le déficit d'accès aux capacités de calcul qui freine le développement de l'intelligence artificielle sur le continent. Les candidatures, ouvertes aux entreprises africaines en français comme en anglais, doivent être déposées en ligne avant le 22 janvier 2027.`),
+    ],
+  },
+  {
+    slug: "nigeria-infirmiers-royaume-uni-recul-recrutement-2026",
+    title: "Royaume-Uni : le recrutement d'infirmiers nigérians recule fortement",
+    standfirst:
+      "Selon le régulateur britannique des professions infirmières, les arrivées de personnel formé au Nigeria ont chuté de près d'un tiers en un an, alors que le pays reste sur la liste de l'OMS où le recrutement actif est déconseillé.",
+    volet: "emploi",
+    kind: "info",
+    author: "La rédaction",
+    role: "Emploi",
+    date: "2027-01-02",
+    reading: 4,
+    tags: ["Nigeria", "Royaume-Uni", "Santé", "Migrations qualifiées"],
+    sources: [
+      { name: "Nursing and Midwifery Council - rapport de données 2026", url: "https://www.nmc.org.uk/globalassets/sitedocuments/data-reports/2026/0184ca-data-report-uk-web.pdf" },
+      { name: "BusinessDay Nigeria - « UK's gain, Nigeria's pain as nurses' migration hits 9-year high »", url: "https://businessday.ng/news/article/uks-gain-nigerias-pain-as-nurses-migration-hits-9-years-high/" },
+      { name: "Dubawa - vérification sur les chiffres d'émigration des infirmiers nigérians", url: "https://dubawa.org/nannm-chairpersons-comment-on-16000-nurses-leaving-nigeria-misinterpreted/" },
+    ],
+    body: [
+      P(`Le dernier rapport annuel du Nursing and Midwifery Council (NMC), le régulateur des professions infirmières au Royaume-Uni, qui couvre la période d'avril 2025 à mars 2026, confirme que le Nigeria demeure la deuxième source de recrutement infirmier international du pays, derrière l'Inde - mais avec un net recul : 1 614 nouveaux inscrits formés au Nigeria, contre 2 363 l'année précédente, soit une baisse de 31,7 %.`),
+      P(`Ce repli s'inscrit dans une contraction plus large du recrutement international britannique : le nombre total de nouveaux professionnels étrangers inscrits au registre est passé de 29 628 à 20 671 sur la période. Le Nigeria et le Ghana figurent tous deux sur la « liste rouge » de l'Organisation mondiale de la santé, qui déconseille le recrutement actif dans les pays confrontés aux pénuries de personnel de santé les plus graves.`),
+      P(`Le sujet reste sensible au Nigeria, où circulent des chiffres parfois amplifiés : le site de vérification Dubawa a jugé trompeuse une affirmation virale selon laquelle plus de 16 000 infirmiers nigérians auraient quitté le pays pour le Royaume-Uni en 2025 seulement - ce chiffre du NMC (16 156 inscrits au registre formés au Nigeria, au 30 septembre 2025) correspondant en réalité à un cumul sur plusieurs années, et non à une seule.`),
+      P(`Le débat illustre une tension durable pour la diaspora infirmière nigériane : d'un côté, un système de santé britannique resté structurellement dépendant du personnel formé à l'étranger ; de l'autre, des autorités et des syndicats nigérians qui s'inquiètent d'un exode continu de professionnels qualifiés, malgré des restrictions censées protéger les systèmes de santé les plus fragiles.`),
+    ],
+  },
+  {
+    slug: "afrique-du-sud-wef-reunion-speciale-reportee-2028",
+    title: "Le retour du Forum économique mondial en Afrique du Sud reporté à 2028",
+    standfirst:
+      "Annoncée pour 2027, la réunion spéciale du WEF que devait accueillir l'Afrique du Sud se tiendra finalement au Cap en mars 2028, selon le Trésor national sud-africain - nouveau report pour la présence africaine dans l'agenda du Forum.",
+    volet: "economie",
+    kind: "info",
+    author: "La rédaction",
+    role: "Économie",
+    date: "2027-01-02",
+    reading: 3,
+    tags: ["Afrique du Sud", "Forum économique mondial", "Diplomatie économique"],
+    sources: [
+      { name: "SAnews.gov.za - « SA to host WEF special meeting in 2028 »", url: "https://www.sanews.gov.za/south-africa/sa-host-wef-special-meeting-2028" },
+      { name: "SAnews.gov.za - « SA to host WEF Special Davos Meeting in 2027 »", url: "https://www.sanews.gov.za/south-africa/sa-host-wef-special-davos-meeting-2027" },
+      { name: "AllAfrica - « South Africa: SA to Host Special WEF Summit in 2027 »", url: "https://allafrica.com/stories/202601260725.html" },
+    ],
+    body: [
+      P(`En janvier 2026, lors de la réunion annuelle de Davos, l'Afrique du Sud avait annoncé qu'elle accueillerait en 2027 une réunion spéciale du Forum économique mondial (WEF) - un « Spring Davos » organisé pour la première fois sur le continent, Johannesburg et Le Cap étant alors évoquées comme villes hôtes possibles. Le gouvernement avait dès l'origine précisé qu'il s'agissait de cette réunion spéciale, et non du retour du sommet Afrique du WEF, interrompu depuis plusieurs années.`),
+      P(`Selon un communiqué du Trésor national sud-africain publié le 2 novembre 2026, la rencontre a finalement été reportée : elle se tiendra au Cap du 27 au 31 mars 2028, après des ajustements apportés au calendrier international des réunions du Forum.`),
+      P(`Pour Pretoria, qui a présidé le G20 en 2025, l'accueil de cet événement reste présenté comme une occasion de mettre en avant le rôle du pays - et plus largement du continent - dans les discussions économiques mondiales, à un moment où la présence africaine au rendez-vous annuel de Davos, prévu du 18 au 22 janvier 2027, demeure jugée marginale par plusieurs commentateurs du continent.`),
+      P(`Ce nouveau report illustre la difficulté à caler un agenda diplomatique économique africain sur le calendrier resserré des grandes instances internationales, alors que plusieurs rendez-vous - sommet Afrique du WEF, réunions du G20, forums d'investissement régionaux - se chevauchent déjà sur les prochaines années.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",

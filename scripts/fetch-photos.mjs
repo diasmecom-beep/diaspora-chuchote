@@ -15,10 +15,16 @@ const OUT_DIR = path.join(ROOT, "public", "veille");
 const CREDITS = path.join(ROOT, "app", "lib", "photos.json");
 const FORCE = process.argv.includes("--force");
 const ONLY = (process.argv.find((a) => a.startsWith("--only=")) || "").slice(7).split(",").filter(Boolean);
-const UA = "diaspora-chuchote/1.0 (https://diaspora-chuchote.vercel.app; diasmecom@gmail.com)";
+const CONTACT = process.env.FETCH_PHOTOS_CONTACT || "";
+const UA = `diaspora-chuchote/1.0 (https://diaspora-chuchote.vercel.app${CONTACT ? "; " + CONTACT : ""})`;
 
 // Termes de recherche Wikimedia Commons par slug (sinon : tags puis titre).
 const QUERIES = {
+  "benimana-rwanda-oscars-2027-selection": "Kigali film screening cinema",
+  "petitot-martinique-cassation-rejuge-basse-terre": "Fort-de-France courthouse Martinique",
+  "africa-aipreneur-prize-2027-candidatures": "Kigali technology conference",
+  "nigeria-infirmiers-royaume-uni-recul-recrutement-2026": "nurse hospital ward UK",
+  "afrique-du-sud-wef-reunion-speciale-reportee-2028": "Cape Town convention centre",
   "nahel-cassation-requalification-2026": "courthouse France building",
   "miss-univers-2025-polemiques-olivia-yace": "beauty pageant stage",
   "ouragan-melissa-caraibes-reconstruction": "hurricane damage Caribbean",
