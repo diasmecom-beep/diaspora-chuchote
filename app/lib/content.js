@@ -6,6 +6,55 @@
 const P = (s) => s.trim();
 
 export const ARTICLES = [
+  {
+    slug: "kenya-stade-raila-odinga-can-2027-bayern-ajax",
+    title: "Kenya : le Bayern Munich et l'Ajax inaugurent le futur stade de la CAN 2027 à Nairobi",
+    standfirst:
+      "Le président kényan William Ruto a confirmé un match amical entre les deux clubs européens, le 5 janvier, pour l'ouverture du stade de 60 000 places qui doit accueillir une partie de la Coupe d'Afrique des Nations 2027.",
+    volet: "sport",
+    kind: "info",
+    author: "La rédaction",
+    role: "Sport",
+    date: "2027-01-02",
+    reading: 4,
+    tags: ["CAN 2027", "Kenya", "Football", "Infrastructures"],
+    sources: [
+      { name: "Kenyans.co.ke - « Bayern Munich, Ajax to Play at Talanta Stadium Opening on January 5, Ruto Announces »", url: "https://kenyans.co.ke/news/128966-bayern-munich-ajax-play-talanta-stadium-opening-january-5-ruto-announces" },
+      { name: "Eastleigh Voice - « Nigeria's football legend Kanu, Ronald de Boer and Roy Makaay to attend Talanta stadium inauguration »", url: "https://eastleighvoice.co.ke/football/439539/nigerias-football-legend-kanu-ronald-de-boer-and-roy-makaay-to-attend-talanta-stadium-inauguration" },
+      { name: "CAF Online - « La CAF précise les modalités du tirage au sort du tour préliminaire des éliminatoires de la TotalEnergies CAF CAN 2027 »", url: "https://www.cafonline.com/fr/infos/la-caf-precise-les-modalites-du-tirage-au-sort-du-tour-preliminaire-des-eliminatoires-de-la-totalenergies-caf-can-2027/" },
+      { name: "Citizen Digital - « President Ruto heeds call to name Talanta Stadium after Raila Odinga »", url: "https://www.citizen.digital/news/president-ruto-heeds-call-to-name-talanta-stadium-after-raila-odinga-n374381" },
+    ],
+    body: [
+      P(`Le 5 janvier, le stade flambant neuf de Nairobi, doté de 60 000 places, doit être inauguré par un match amical entre le Bayern Munich et l'Ajax Amsterdam. L'annonce a été faite par le président kényan William Ruto, qui présente cette rencontre entre deux clubs historiques comme la vitrine d'une infrastructure conçue pour accueillir une partie de la Coupe d'Afrique des Nations (CAN) 2027.`),
+      P(`Initialement baptisé Talanta, l'édifice a été rebaptisé Raila Odinga International Stadium, en hommage à l'ancien Premier ministre et figure de l'opposition, mort fin 2025. Le changement de nom, réclamé par plusieurs élus dont le gouverneur de Nairobi, avait été accepté par le président Ruto à la mi-décembre 2025.`),
+      P(`Plusieurs anciens internationaux doivent assister à l'inauguration, parmi lesquels le Nigérian Kanu et les Néerlandais Ronald de Boer et Roy Makaay, selon Talanta Sports City. Le stade doit ensuite servir de décor à une partie de la CAN 2027, que le Kenya coorganise avec l'Ouganda et la Tanzanie du 19 juin au 17 juillet, avec 24 sélections réparties en six groupes.`),
+      P(`L'annonce suscite des réactions partagées au Kenya : si l'infrastructure est saluée, une partie du public et des commentateurs sportifs regrettent qu'aucun club kényan n'ait été associé au match d'ouverture, plaidant pour une mise en valeur du football local. Pour les diasporas africaines, souvent mobilisées autour des compétitions continentales, cette inauguration marque une étape avant le rendez-vous de l'été.`),
+    ],
+  },
+  {
+    slug: "carnaval-2027-guadeloupe-saison-ouverture",
+    title: "Carnaval 2027 : la saison s'ouvre en Guadeloupe ce week-end",
+    standfirst:
+      "Du 3 janvier au 9 février, la Guadeloupe entre dans sa tradition la plus attendue. France Télévisions déploie un dispositif spécial pour suivre défilés et groupes à peau dans les rues de l'archipel.",
+    volet: "culture",
+    kind: "info",
+    author: "La rédaction",
+    role: "Culture",
+    date: "2027-01-02",
+    reading: 3,
+    tags: ["Carnaval", "Guadeloupe", "Culture", "Outre-mer"],
+    sources: [
+      { name: "France Télévisions (francetvpro.fr) - Dossier de presse « Carnaval 2027 »", url: "https://www.francetvpro.fr/contenu-de-presse/79742060" },
+      { name: "JDS.fr - « Carnaval de Guadeloupe 2027 : la fête créole de Pointe-à-Pitre »", url: "https://www.jds.fr/les-abymes/manifestations/carnaval/carnaval-de-guadeloupe-2027-1598494_A" },
+      { name: "Air Caraïbes - « Carnaval de Guadeloupe, la fête incontournable des Antilles »", url: "https://www.aircaraibes.com/nos-destinations/guide-guadeloupe/agenda/carnaval-de-guadeloupe-la-fete-incontournable-des-antilles" },
+    ],
+    body: [
+      P(`La saison du Carnaval 2027 démarre ce week-end en Guadeloupe, avec un premier rendez-vous radiophonique prévu dimanche 3 janvier, de 18h à 21h, depuis Pointe-à-Pitre. Jusqu'au 9 février, défilés, groupes à peau et groupes à pied doivent se succéder dans les rues de l'archipel, selon le dispositif annoncé par Guadeloupe La 1ère.`),
+      P(`Le calendrier prévoit une montée en intensité jusqu'aux Jours gras, du 7 au 9 février, avant le traditionnel « Vaval brûlé » du Mercredi des Cendres, le 10 février, qui referme la saison.`),
+      P(`Pour les Guadeloupéens installés hors du territoire, le Carnaval reste l'un des repères culturels les plus suivis à distance, via les retransmissions télévisées et radiophoniques et les réseaux sociaux.`),
+      P(`Porté par les fédérations locales et présenté comme la « fête incontournable des Antilles », le Carnaval structure une bonne partie du calendrier culturel et touristique de l'archipel pendant près de six semaines, jusqu'au Mercredi des Cendres.`),
+    ],
+  },
   // ─────────────────────  ACTUALITÉ AFRODESCENDANTE  ─────────────────────
   {
     slug: "nahel-cassation-requalification-2026",
